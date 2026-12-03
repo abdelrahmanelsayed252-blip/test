@@ -1,4 +1,15 @@
-# How this site is deployed
+# How company pages are served (Dec 2026)
+
+Company pages now live at https://worldofabdelrahman.com/apply/<slug>, rendered by the Cloudflare Worker "apply-pages" (route worldofabdelrahman.com/apply/*) in the same look as the portfolio site. The Worker reads apply/<slug>.json from THIS repo's main branch (raw.githubusercontent.com), so a push is live in about a minute. No deploy for new pages or expiries.
+
+- Use https://worldofabdelrahman.com/apply/<slug> in every message. Do NOT use abdelrahmanelsayed.vercel.app links anymore (old pages there keep working for links already sent).
+- Check a new page with WebFetch on https://worldofabdelrahman.com/apply/<slug>: it must show the company name. A missing page shows "This page is no longer here." (404).
+- Pages never show a photo of Abdelrahman. Images come from /w/<name>.jpg on worldofabdelrahman.com (the same names as the w/ folder here).
+- apply.html, index.html and vercel.json below are the OLD Vercel setup; never edit them.
+
+---
+
+# Old setup (Vercel, kept only for links already sent)
 
 Domain: https://abdelrahmanelsayed.vercel.app (Vercel project abdelrahman-elsayed, team_X4ldoYphcuyvyC50EY0oIJzB, prj_yzDBjujg302EeDSDe7erAQ9RUl3l)
 
@@ -11,7 +22,7 @@ Start every new page from a file in templates/ (job-web-event, job-ai-realestate
 ## Add a company page (NO Vercel deploy needed)
 1. Copy a file from templates/ to apply/<slug>.json and rewrite every "en" and "ar" string for that company. No CV anywhere on pages.
 2. Validate the JSON, commit, `git pull --rebase origin main`, push to main. That's it.
-3. /data/<slug>.json is served live from GitHub (raw.githubusercontent.com, main branch) through the vercel.json rewrite, so the page https://abdelrahmanelsayed.vercel.app/apply/<slug> works within about 1-5 minutes of the push. Check it with Vercel web_fetch_vercel_url on https://abdelrahmanelsayed.vercel.app/data/<slug>.json (expect 200) before using the link.
+3. /data/<slug>.json is served live from GitHub (raw.githubusercontent.com, main branch) through the vercel.json rewrite, and it is live at https://worldofabdelrahman.com/apply/<slug> within about a minute. Check it with WebFetch (it must show the company name) before using the link.
 4. Do NOT call Vercel create_deployment and do NOT edit vercel.json for new pages or expiries.
 
 ## When a Vercel deploy IS needed
