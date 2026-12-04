@@ -1,0 +1,128 @@
+{
+ "slug": "private-perfume",
+ "company": "Private Perfume",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Private Perfume | Abdelrahman Elsayed",
+  "tag": "Prepared for Private Perfume · Al Qurum, Muscat",
+  "eyebrow": "Collaboration · Product visuals",
+  "h1": "Every bottle and bakhoor <em>deserves its own scene.</em>",
+  "lead": "Hi Private Perfume team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and reels for Gulf brands. Your store already sells Men, Women, Unisex, Oud, Bakhoor and Gift Sets online, so the product images do most of the selling. I made this page with a few ideas for Private Perfume.",
+  "why_title": "What I could do for Private Perfume",
+  "why": [
+   {
+    "h": "AI bottle and oud scenes",
+    "p": "Each bottle, oud and bakhoor in a premium scene that matches its notes, made in under an hour and finished by hand."
+   },
+   {
+    "h": "Gift set campaigns",
+    "p": "Key visuals for gift sets and seasons, carried across the store, posts and stories."
+   },
+   {
+    "h": "Short scent reels",
+    "p": "Motion reels that show a scent in a few seconds, in Arabic and English."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own work."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Private Perfume. I saw your page.",
+  "mail_subject": "Collaboration idea for Private Perfume"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ برايفت بيرفيوم · القرم، مسقط",
+  "eyebrow": "تعاون · صور المنتجات",
+  "h1": "كل عطر وكل بخور <em>يستحق مشهده الخاص.</em>",
+  "lead": "أهلاً فريق برايفت بيرفيوم، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات وريلز بالذكاء الاصطناعي لعلامات خليجية. متجركم يبيع العطور الرجالية والنسائية والمشتركة والعود والبخور وأطقم الهدايا إلكترونياً، لذلك صور المنتجات هي من يبيع. جهزت لكم هذه الصفحة بأفكار لبرايفت بيرفيوم.",
+  "why_title": "ماذا أستطيع أن أقدم لـ برايفت بيرفيوم",
+  "why": [
+   {
+    "h": "مشاهد للعطور والعود بالذكاء الاصطناعي",
+    "p": "كل عطر وعود وبخور في مشهد فاخر يناسب نفحاته، يُنجز في أقل من ساعة ويكتمل يدوياً."
+   },
+   {
+    "h": "حملات أطقم الهدايا",
+    "p": "صور رئيسية لأطقم الهدايا والمواسم، على المتجر والمنشورات والستوريز."
+   },
+   {
+    "h": "ريلز عطور قصيرة",
+    "p": "ريلز متحركة تُظهر العطر في ثوانٍ، بالعربية والإنجليزية."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على أعمالكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك برايفت بيرفيوم. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "AI product visuals · Skincare",
+   "en_cap": "Clean, premium product scenes made with AI.",
+   "ar_title": "صور منتجات بالذكاء الاصطناعي · عناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة وراقية بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Offers",
+   "en_cap": "Offer posts that read in two seconds.",
+   "ar_title": "تصميم سوشيال · عروض",
+   "ar_cap": "بوستات عروض تُقرأ في ثانيتين."
+  }
+ ],
+ "kind": "client"
+}

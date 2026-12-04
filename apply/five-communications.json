@@ -1,0 +1,127 @@
+{
+ "slug": "five-communications",
+ "company": "FIVE Communications",
+ "default_lang": "en",
+ "country_en": "UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For FIVE Communications | Graphic Designer + AI, Abdelrahman Elsayed",
+  "tag": "Prepared for FIVE Communications · Dubai",
+  "eyebrow": "Application · Graphic Designer + AI",
+  "h1": "Brand systems that scale, <em>with AI built into the workflow.</em>",
+  "lead": "Hi FIVE team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for brands in Saudi Arabia, the UAE, Oman and Qatar. Your Graphic Designer + AI role asks for brand identities, design systems and generative AI workflows, which is how I work every day, so I made this page for you.",
+  "why_title": "What I'd bring to FIVE Communications",
+  "why": [
+   {
+    "h": "Identities and guidelines",
+    "p": "Full identities like Gamela, CARLY, IVY and Khayrat Al-Ahsa: logo, palette, type, guidelines and applications in Arabic and English."
+   },
+   {
+    "h": "Generative AI in production",
+    "p": "Product scenes in under an hour with Midjourney, Flux Kontext, Magnific and Firefly, and AI video ads made with Veo 3, Kling and ElevenLabs for Gulf clients."
+   },
+   {
+    "h": "Design and build",
+    "p": "Figma for the system, and I build working sites myself with Claude Code, like the live Pancakes Coffee site."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Brief",
+    "p": "Agree the brand, the audience and what the first month should deliver."
+   },
+   {
+    "h": "First pieces",
+    "p": "A first set of designs and videos in your style within days."
+   },
+   {
+    "h": "Steady output",
+    "p": "A weekly rhythm of posts, reels and campaign pieces."
+   },
+   {
+    "h": "Review",
+    "p": "Check what worked and adjust the next round."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is FIVE Communications. I saw your page.",
+  "mail_subject": "FIVE Communications - Graphic Designer + AI"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ فايف كوميونيكيشنز · دبي",
+  "eyebrow": "طلب توظيف · مصمم جرافيك + ذكاء اصطناعي",
+  "h1": "هويات تكبر مع العلامة، <em>والذكاء الاصطناعي جزء من سير العمل.</em>",
+  "lead": "أهلاً فريق فايف، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية في السعودية والإمارات وعُمان وقطر. إعلانكم عن وظيفة مصمم جرافيك + ذكاء اصطناعي يطلب هويات وأنظمة تصميم وسير عمل بالذكاء الاصطناعي التوليدي، وهذا أسلوب عملي اليومي، فجهزت لكم هذه الصفحة.",
+  "why_title": "ماذا أضيف لـ فايف كوميونيكيشنز",
+  "why": [
+   {
+    "h": "هويات وأدلة استخدام",
+    "p": "هويات كاملة مثل جميلة وكارلي وآيفي وخيرات الأحساء: الشعار والألوان والخطوط والدليل والتطبيقات بالعربية والإنجليزية."
+   },
+   {
+    "h": "ذكاء اصطناعي توليدي في الإنتاج",
+    "p": "مشاهد منتجات في أقل من ساعة عبر Midjourney وFlux Kontext وMagnific وFirefly، وإعلانات فيديو بالذكاء الاصطناعي عبر Veo 3 وKling وElevenLabs لعملاء خليجيين."
+   },
+   {
+    "h": "تصميم وتنفيذ",
+    "p": "أبني النظام على فيغما، وأنفذ المواقع بنفسي باستخدام Claude Code، مثل موقع Pancakes Coffee المنشور."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الموجز",
+    "p": "نتفق على العلامة والجمهور وما يجب أن يقدمه الشهر الأول."
+   },
+   {
+    "h": "الأعمال الأولى",
+    "p": "مجموعة أولى من التصاميم والفيديوهات بأسلوبكم خلال أيام."
+   },
+   {
+    "h": "إنتاج منتظم",
+    "p": "إيقاع أسبوعي من المنشورات والريلز وأعمال الحملات."
+   },
+   {
+    "h": "مراجعة",
+    "p": "نراجع ما نجح ونطوّر الدفعة التالية."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك فايف كوميونيكيشنز. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "A full brand identity, from logo to applications.",
+   "ar_title": "هوية · Gamela",
+   "ar_cap": "هوية بصرية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  },
+  {
+   "src": "skincare",
+   "en_title": "AI product visuals · Skincare",
+   "en_cap": "Clean, premium product scenes made with AI.",
+   "ar_title": "صور منتجات بالذكاء الاصطناعي · عناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة وراقية بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ai-zone",
+   "en_title": "AI video · Ozone International",
+   "en_cap": "UGC-style ads made with AI for a UAE brand.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Ozone International",
+   "ar_cap": "إعلانات بأسلوب UGC بالذكاء الاصطناعي لعلامة إماراتية."
+  }
+ ]
+}

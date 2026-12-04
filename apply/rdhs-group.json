@@ -1,0 +1,127 @@
+{
+ "slug": "rdhs-group",
+ "company": "RDHS Group",
+ "default_lang": "en",
+ "country_en": "UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For RDHS Group | Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for RDHS Group · UAE",
+  "eyebrow": "Application · Graphic Designer",
+  "h1": "Hospitality visuals <em>that fill tables and rooms.</em>",
+  "lead": "Hi RDHS team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for brands in Saudi Arabia, the UAE, Oman and Qatar. I work in-house at Pancakes Coffee, a Gulf coffee brand, so the hospitality marketing in your Graphic Designer role is my daily work. I made this page for you.",
+  "why_title": "What I'd bring to RDHS Group",
+  "why": [
+   {
+    "h": "Hospitality, day to day",
+    "p": "Social posts, menus, offers and in-store pieces for Pancakes Coffee since October 2024."
+   },
+   {
+    "h": "AI product scenes",
+    "p": "Each dish or drink in a fresh scene, made in under an hour and finished by hand."
+   },
+   {
+    "h": "Digital and print",
+    "p": "Posts, stories, motion reels and print in Arabic and English, in one consistent look."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Brief",
+    "p": "Agree the brand, the audience and what the first month should deliver."
+   },
+   {
+    "h": "First pieces",
+    "p": "A first set of designs and videos in your style within days."
+   },
+   {
+    "h": "Steady output",
+    "p": "A weekly rhythm of posts, reels and campaign pieces."
+   },
+   {
+    "h": "Review",
+    "p": "Check what worked and adjust the next round."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is RDHS Group. I saw your page.",
+  "mail_subject": "RDHS Group - Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مجموعة آر دي إتش إس · الإمارات",
+  "eyebrow": "طلب توظيف · مصمم جرافيك",
+  "h1": "تصاميم ضيافة <em>تملأ الطاولات والغرف.</em>",
+  "lead": "أهلاً فريق آر دي إتش إس، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية في السعودية والإمارات وعُمان وقطر. أعمل داخلياً مع Pancakes Coffee، وهي علامة قهوة خليجية، لذلك تسويق الضيافة في وظيفة مصمم الجرافيك هو عملي اليومي. جهزت لكم هذه الصفحة.",
+  "why_title": "ماذا أضيف لـ مجموعة آر دي إتش إس",
+  "why": [
+   {
+    "h": "الضيافة يومياً",
+    "p": "منشورات وقوائم وعروض ومطبوعات داخل الفروع لـ Pancakes Coffee منذ أكتوبر 2024."
+   },
+   {
+    "h": "مشاهد منتجات بالذكاء الاصطناعي",
+    "p": "كل طبق أو مشروب في مشهد جديد، يُنجز في أقل من ساعة ويكتمل يدوياً."
+   },
+   {
+    "h": "رقمي ومطبوع",
+    "p": "منشورات وستوريز وريلز متحركة ومطبوعات بالعربية والإنجليزية بأسلوب واحد."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الموجز",
+    "p": "نتفق على العلامة والجمهور وما يجب أن يقدمه الشهر الأول."
+   },
+   {
+    "h": "الأعمال الأولى",
+    "p": "مجموعة أولى من التصاميم والفيديوهات بأسلوبكم خلال أيام."
+   },
+   {
+    "h": "إنتاج منتظم",
+    "p": "إيقاع أسبوعي من المنشورات والريلز وأعمال الحملات."
+   },
+   {
+    "h": "مراجعة",
+    "p": "نراجع ما نجح ونطوّر الدفعة التالية."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك مجموعة آر دي إتش إس. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Offers",
+   "en_cap": "Offer posts that read in two seconds.",
+   "ar_title": "تصميم سوشيال · عروض",
+   "ar_cap": "بوستات عروض تُقرأ في ثانيتين."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ]
+}

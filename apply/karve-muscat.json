@@ -1,0 +1,128 @@
+{
+ "slug": "karve-muscat",
+ "company": "KARVE",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For KARVE | Abdelrahman Elsayed",
+  "tag": "Prepared for KARVE · Muscat",
+  "eyebrow": "Collaboration · Launch content",
+  "h1": "Fifty minutes, felt <em>before the doors open.</em>",
+  "lead": "Hi KARVE team, I'm Abdelrahman, a graphic and motion designer who makes reels and social content for Gulf brands. KARVE Muscat is opening soon with founding memberships and 50-minute Transformer classes, and the weeks before opening are when the content matters most. I made this page with a few ideas for KARVE.",
+  "why_title": "What I could do for KARVE",
+  "why": [
+   {
+    "h": "Countdown reels",
+    "p": "Short motion reels that explain the Transformer format and count down to opening day."
+   },
+   {
+    "h": "Founding member push",
+    "p": "Posts and stories for Unlimited, Define and Maintain, plus the 7 Day All Access pass, in English and Arabic."
+   },
+   {
+    "h": "AI studio scenes",
+    "p": "AI-built scenes of the studio mood while the space is still being finished, made in under an hour and finished by hand."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own work."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is KARVE. I saw your page.",
+  "mail_subject": "Collaboration idea for KARVE"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ كارف · مسقط",
+  "eyebrow": "تعاون · محتوى الافتتاح",
+  "h1": "خمسون دقيقة تُحَسّ <em>قبل أن تُفتح الأبواب.</em>",
+  "lead": "أهلاً فريق كارف، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج الريلز ومحتوى السوشيال لعلامات خليجية. كارف مسقط يفتتح قريباً مع عضويات التأسيس وحصص Transformer لمدة 50 دقيقة، والأسابيع التي تسبق الافتتاح هي الأهم للمحتوى. جهزت لكم هذه الصفحة بأفكار لكارف.",
+  "why_title": "ماذا أستطيع أن أقدم لـ كارف",
+  "why": [
+   {
+    "h": "ريلز العد التنازلي",
+    "p": "ريلز متحركة قصيرة تشرح أسلوب Transformer وتعد الأيام حتى الافتتاح."
+   },
+   {
+    "h": "حملة عضويات التأسيس",
+    "p": "منشورات وستوريز لباقات Unlimited وDefine وMaintain وبطاقة الأيام السبعة، بالإنجليزية والعربية."
+   },
+   {
+    "h": "مشاهد للاستوديو بالذكاء الاصطناعي",
+    "p": "مشاهد تعكس أجواء الاستوديو قبل اكتمال المكان، تُنجز في أقل من ساعة وتكتمل يدوياً."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على أعمالكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك كارف. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Monthly content",
+   "en_cap": "One consistent look across the month.",
+   "ar_title": "تصميم سوشيال · محتوى شهري",
+   "ar_cap": "أسلوب واحد ثابت طوال الشهر."
+  }
+ ],
+ "kind": "client"
+}

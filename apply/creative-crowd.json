@@ -1,0 +1,127 @@
+{
+ "slug": "creative-crowd",
+ "company": "Creative Crowd",
+ "default_lang": "en",
+ "country_en": "UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For Creative Crowd | Midweight Designer / Creative, Abdelrahman Elsayed",
+  "tag": "Prepared for Creative Crowd · Dubai",
+  "eyebrow": "Application · Midweight Designer / Creative",
+  "h1": "Campaign ideas that work <em>on a feed and in a room.</em>",
+  "lead": "Hi Creative Crowd team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for brands in Saudi Arabia, the UAE, Oman and Qatar. Your Midweight Designer / Creative role for a Dubai experiential agency asks for social and digital design, campaign concepts and support on motion and interactive ideas, so I made this page for you.",
+  "why_title": "What I'd bring to Creative Crowd",
+  "why": [
+   {
+    "h": "Concepts carried everywhere",
+    "p": "Key visuals like the Saudi National Day and delivery campaigns, carried across posts, stories, ads and screens."
+   },
+   {
+    "h": "Motion and AI video",
+    "p": "Reels in After Effects, plus an AI podcast host for the Siredo 2026 real estate exhibition and talking-character ads in Gulf dialect."
+   },
+   {
+    "h": "Interactive pieces I build",
+    "p": "Live Arabic/English sites and simple web tools I build with Claude Code, useful for activations and event pages."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Brief",
+    "p": "Agree the brand, the audience and what the first month should deliver."
+   },
+   {
+    "h": "First pieces",
+    "p": "A first set of designs and videos in your style within days."
+   },
+   {
+    "h": "Steady output",
+    "p": "A weekly rhythm of posts, reels and campaign pieces."
+   },
+   {
+    "h": "Review",
+    "p": "Check what worked and adjust the next round."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Creative Crowd. I saw your page.",
+  "mail_subject": "Creative Crowd - Midweight Designer / Creative"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ كرييتف كراود · دبي",
+  "eyebrow": "طلب توظيف · مصمم / مبدع بمستوى متوسط",
+  "h1": "أفكار حملات تنجح <em>على الشاشة وفي المكان.</em>",
+  "lead": "أهلاً فريق كرييتف كراود، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية في السعودية والإمارات وعُمان وقطر. وظيفة المصمم المبدع لوكالة تجارب تفاعلية في دبي تطلب تصميماً رقمياً وأفكار حملات ودعماً في الموشن والأفكار التفاعلية، فجهزت لكم هذه الصفحة.",
+  "why_title": "ماذا أضيف لـ كرييتف كراود",
+  "why": [
+   {
+    "h": "فكرة واحدة في كل مكان",
+    "p": "صور رئيسية مثل حملة اليوم الوطني السعودي وحملة التوصيل، ممتدة على المنشورات والستوريز والإعلانات والشاشات."
+   },
+   {
+    "h": "موشن وفيديو بالذكاء الاصطناعي",
+    "p": "ريلز على After Effects، ومقدم بودكاست بالذكاء الاصطناعي لمعرض سيريدو 2026 العقاري، وإعلانات بشخصيات تتحدث باللهجة الخليجية."
+   },
+   {
+    "h": "أعمال تفاعلية أنفذها بنفسي",
+    "p": "مواقع عربية وإنجليزية وأدوات ويب بسيطة أبنيها باستخدام Claude Code، مناسبة للفعاليات وصفحات الحملات."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الموجز",
+    "p": "نتفق على العلامة والجمهور وما يجب أن يقدمه الشهر الأول."
+   },
+   {
+    "h": "الأعمال الأولى",
+    "p": "مجموعة أولى من التصاميم والفيديوهات بأسلوبكم خلال أيام."
+   },
+   {
+    "h": "إنتاج منتظم",
+    "p": "إيقاع أسبوعي من المنشورات والريلز وأعمال الحملات."
+   },
+   {
+    "h": "مراجعة",
+    "p": "نراجع ما نجح ونطوّر الدفعة التالية."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك كرييتف كراود. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ]
+}
