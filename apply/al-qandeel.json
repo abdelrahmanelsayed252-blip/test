@@ -1,0 +1,128 @@
+{
+ "slug": "al-qandeel",
+ "company": "Al Qandeel",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Al Qandeel | Abdelrahman Elsayed",
+  "tag": "Prepared for Al Qandeel Real Estate",
+  "eyebrow": "Collaboration · Launch visuals",
+  "h1": "Let buyers live in Al Ilam Heights <em>before handover.</em>",
+  "lead": "Hi Al Qandeel team, I'm Abdelrahman, a graphic and motion designer who makes AI property visuals and video for Gulf brands. I made this page with a few ideas for the 38 private villas at Al Ilam Heights.",
+  "why_title": "What I could do for Al Qandeel",
+  "why": [
+   {
+    "h": "Lifestyle scenes from your renders",
+    "p": "Families in the garden, evenings by the pool, a first morning in the new villa, built from your own renders and finished by hand in Photoshop."
+   },
+   {
+    "h": "Launch reels for Al Ilam Heights",
+    "p": "Short motion reels that walk through the gated community, made for Instagram, ads and the screens in your Al Shatti office. I made an AI podcast host for a Saudi real estate exhibition (Siredo 2026)."
+   },
+   {
+    "h": "One look for every listing",
+    "p": "Posts, stories and brochure pages that carry 40 years of trust in one clean look, from rentals to new launches."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on Al Ilam Heights, the buyer and the launch plan."
+   },
+   {
+    "h": "A first scene",
+    "p": "One lifestyle scene or short reel made from your own renders."
+   },
+   {
+    "h": "Launch kit",
+    "p": "Posts, stories, ads and brochure pages in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "New visuals every week until the villas are sold."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Al Qandeel. I saw your page.",
+  "mail_subject": "Collaboration idea for Al Qandeel"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ القنديل للخدمات العقارية",
+  "eyebrow": "تعاون · صور الإطلاق",
+  "h1": "دعوا المشترين يعيشون في مرتفعات العلم <em>قبل التسليم.</em>",
+  "lead": "أهلاً فريق القنديل، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات عقارية بالذكاء الاصطناعي لعلامات تجارية خليجية. جهزت لكم هذه الصفحة بأفكار لفلل مرتفعات العلم الخاصة الـ38.",
+  "why_title": "ماذا أستطيع أن أقدم لـ القنديل",
+  "why": [
+   {
+    "h": "مشاهد حياة من رندراتكم",
+    "p": "عائلات في الحديقة، وأمسيات بجانب المسبح، وأول صباح في الفيلا الجديدة، من رندراتكم نفسها مع لمسات يدوية على فوتوشوب."
+   },
+   {
+    "h": "ريلز إطلاق مرتفعات العلم",
+    "p": "ريلز موشن قصيرة تتجول في المجمع السكني المغلق، للإنستغرام والإعلانات وشاشات مكتبكم في الشاطئ. صممت مقدّم بودكاست بالذكاء الاصطناعي لمعرض عقاري سعودي (سيريدو 2026)."
+   },
+   {
+    "h": "شكل واحد لكل العروض",
+    "p": "بوستات وستوريز وصفحات بروشور تحمل ثقة أربعين عاماً بشكل واحد واضح، من الإيجارات إلى المشاريع الجديدة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن مرتفعات العلم والمشتري وخطة الإطلاق."
+   },
+   {
+    "h": "مشهد أول",
+    "p": "مشهد حياة واحد أو ريل قصير من رندراتكم."
+   },
+   {
+    "h": "حزمة الإطلاق",
+    "p": "بوستات وستوريز وإعلانات وصفحات بروشور بنفس الشكل."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "صور جديدة كل أسبوع حتى تُباع الفلل."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك القنديل. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  }
+ ],
+ "kind": "client"
+}

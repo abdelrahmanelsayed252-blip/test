@@ -1,0 +1,128 @@
+{
+ "slug": "enfield-royal-oman",
+ "company": "Enfield Royal Clinics",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Enfield Royal Clinics Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for Enfield Royal Clinics Oman",
+  "eyebrow": "Collaboration · Clinic content",
+  "h1": "Show patients the result <em>before they book.</em>",
+  "lead": "Hi Enfield Royal team, I'm Abdelrahman, a graphic and motion designer who makes social content and AI video for Gulf brands. I made this page with a few ideas for your Al Sarooj clinic, from dental to skin and hair.",
+  "why_title": "What I could do for Enfield Royal Clinics",
+  "why": [
+   {
+    "h": "Explainer reels per treatment",
+    "p": "Short motion reels that explain implants, braces or laser in 20 seconds, in English and Arabic, so patients arrive with fewer questions."
+   },
+   {
+    "h": "AI video with a friendly host",
+    "p": "Talking-character videos in Gulf dialect, like the ones I made for a Saudi financing company, for offers and FAQs."
+   },
+   {
+    "h": "A simple booking page",
+    "p": "A fast page per treatment that sends patients straight to WhatsApp or the form, built and kept live by me."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the treatments you want to grow in Muscat."
+   },
+   {
+    "h": "A first reel",
+    "p": "One explainer reel for one treatment."
+   },
+   {
+    "h": "Monthly content",
+    "p": "Posts, stories and reels in one look."
+   },
+   {
+    "h": "Steady growth",
+    "p": "New content every week around your offers."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Enfield Royal Clinics Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for Enfield Royal Clinics Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ عيادات إنفيلد رويال عُمان",
+  "eyebrow": "تعاون · محتوى العيادة",
+  "h1": "أروا المراجعين النتيجة <em>قبل أن يحجزوا.</em>",
+  "lead": "أهلاً فريق إنفيلد رويال، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج محتوى سوشيال وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. جهزت لكم هذه الصفحة بأفكار لعيادتكم في الصاروج، من الأسنان إلى البشرة والشعر.",
+  "why_title": "ماذا أستطيع أن أقدم لـ عيادات إنفيلد رويال",
+  "why": [
+   {
+    "h": "ريلز تشرح كل علاج",
+    "p": "ريلز موشن قصيرة تشرح الزراعة أو التقويم أو الليزر في 20 ثانية، بالعربية والإنجليزية، ليصل المراجع وأسئلته أقل."
+   },
+   {
+    "h": "فيديو بالذكاء الاصطناعي بمقدّم ودود",
+    "p": "فيديوهات بشخصيات متحدثة باللهجة الخليجية، مثل التي صممتها لشركة تمويل سعودية، للعروض والأسئلة الشائعة."
+   },
+   {
+    "h": "صفحة حجز بسيطة",
+    "p": "صفحة سريعة لكل علاج توصل المراجع مباشرة إلى الواتساب أو النموذج، أبنيها وأتابعها بنفسي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العلاجات التي تريدون تنميتها في مسقط."
+   },
+   {
+    "h": "ريل أول",
+    "p": "ريل شرح واحد لعلاج واحد."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "بوستات وستوريز وريلز بشكل واحد."
+   },
+   {
+    "h": "نمو منتظم",
+    "p": "محتوى جديد كل أسبوع حسب عروضكم."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك عيادات إنفيلد رويال عُمان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ai-zone",
+   "en_title": "AI video · Ozone International UAE",
+   "en_cap": "UGC-style AI ads made without a shoot.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Ozone International",
+   "ar_cap": "إعلانات بأسلوب UGC بدون تصوير."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  }
+ ],
+ "kind": "client"
+}

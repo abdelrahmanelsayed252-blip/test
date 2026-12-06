@@ -1,0 +1,128 @@
+{
+ "slug": "sculpt-muscat",
+ "company": "Sculpt",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Sculpt | Abdelrahman Elsayed",
+  "tag": "Prepared for Sculpt",
+  "eyebrow": "Collaboration · Studio content",
+  "h1": "Make the reformer feel <em>calm before the first class.</em>",
+  "lead": "Hi Sculpt team, I'm Abdelrahman, a graphic and motion designer who makes social content and short video for Gulf brands. I made this page with a few ideas for your Al Hail North studio, from Hello Reformer to Postnatal Pilates.",
+  "why_title": "What I could do for Sculpt",
+  "why": [
+   {
+    "h": "Reels that answer first-timer worries",
+    "p": "Short motion reels that show what a Hello Reformer class looks like, so a new member walks in already knowing the room."
+   },
+   {
+    "h": "A clear story for Postnatal Pilates",
+    "p": "A small series of posts and stories for your postnatal classes and the Sunday diastasis recti check, in your calm, soft look."
+   },
+   {
+    "h": "Sculpt Bar and shop visuals",
+    "p": "AI product scenes for the bar menu and the shop, each made in under an hour, the way I make them for Pancakes Coffee."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your classes, members and what you want to fill next."
+   },
+   {
+    "h": "A first reel",
+    "p": "One short reel or story set for one class."
+   },
+   {
+    "h": "Monthly content",
+    "p": "Posts, stories and reels in one look, planned with you."
+   },
+   {
+    "h": "Steady growth",
+    "p": "New content every week around your schedule and offers."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Sculpt. I saw your page.",
+  "mail_subject": "Collaboration idea for Sculpt"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ سكلبت",
+  "eyebrow": "تعاون · محتوى الاستوديو",
+  "h1": "اجعلوا جهاز الريفورمر مألوفاً <em>قبل الحصة الأولى.</em>",
+  "lead": "أهلاً فريق سكلبت، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج محتوى سوشيال وفيديوهات قصيرة لعلامات تجارية خليجية. جهزت لكم هذه الصفحة بأفكار لاستوديو الحيل الشمالية، من حصة Hello Reformer إلى بيلاتس ما بعد الولادة.",
+  "why_title": "ماذا أستطيع أن أقدم لـ سكلبت",
+  "why": [
+   {
+    "h": "ريلز تطمئن العضوات الجديدات",
+    "p": "ريلز موشن قصيرة تُظهر كيف تبدو حصة Hello Reformer، فتدخل العضوة الجديدة وهي تعرف المكان مسبقاً."
+   },
+   {
+    "h": "قصة واضحة لبيلاتس ما بعد الولادة",
+    "p": "سلسلة بوستات وستوريز لحصص ما بعد الولادة وفحص انفصال عضلات البطن يوم الأحد، بنفس أسلوبكم الهادئ."
+   },
+   {
+    "h": "صور سكلبت بار والمتجر",
+    "p": "مشاهد منتجات بالذكاء الاصطناعي لقائمة البار والمتجر، كل مشهد في أقل من ساعة، كما أصنعها لـ بانكيكس كوفي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الحصص والعضوات وما تريدون ملأه أولاً."
+   },
+   {
+    "h": "ريل أول",
+    "p": "ريل قصير أو مجموعة ستوريز لحصة واحدة."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "بوستات وستوريز وريلز بشكل واحد، نخطط لها معاً."
+   },
+   {
+    "h": "نمو منتظم",
+    "p": "محتوى جديد كل أسبوع حسب جدولكم وعروضكم."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك سكلبت. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short motion pieces made for reels and screens.",
+   "ar_title": "موشن · بانكيكس كوفي",
+   "ar_cap": "مقاطع موشن قصيرة للريلز والشاشات."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built for social first.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة للسوشيال أولاً."
+  }
+ ],
+ "kind": "client"
+}

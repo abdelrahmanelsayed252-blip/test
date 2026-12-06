@@ -1,0 +1,128 @@
+{
+ "slug": "sura-roastery",
+ "company": "Sura Roastery",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Sura Roastery | Abdelrahman Elsayed",
+  "tag": "Prepared for Sura Roastery",
+  "eyebrow": "Collaboration · Website and visuals",
+  "h1": "Let the beans tell <em>where they came from.</em>",
+  "lead": "Hi Sura team, I'm Abdelrahman, a graphic and motion designer who also builds websites. I made this page with a few ideas for your origins, from Ethiopia Jana to Colombia Najd.",
+  "why_title": "What I could do for Sura Roastery",
+  "why": [
+   {
+    "h": "A new Arabic and English shop",
+    "p": "A fast site that feels like a roastery, with a page for each origin, its farm and its taste notes, easy to order from on a phone. The live Pancakes Coffee site is one I built."
+   },
+   {
+    "h": "A visual for every origin",
+    "p": "AI product scenes for each bag, Huila hills behind Colombia Passion Fruit, Guji for Ethiopia Samer, each made in under an hour and finished by hand."
+   },
+   {
+    "h": "Reels from roast to cup",
+    "p": "Short motion reels for Instagram that show the roast, the pour and the story of each new lot."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your origins, your buyers and where they order."
+   },
+   {
+    "h": "A first visual",
+    "p": "One product scene or a homepage draft for one origin."
+   },
+   {
+    "h": "Shop and content",
+    "p": "The site plus posts and reels in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "New visuals for every new lot."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Sura Roastery. I saw your page.",
+  "mail_subject": "Collaboration idea for Sura Roastery"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ سُرى للتحميص",
+  "eyebrow": "تعاون · موقع وصور",
+  "h1": "دعوا الحبوب تحكي <em>من أين جاءت.</em>",
+  "lead": "أهلاً فريق سُرى، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع أيضاً. جهزت لكم هذه الصفحة بأفكار لمحاصيلكم، من إثيوبيا جانا إلى كولومبيا نجد.",
+  "why_title": "ماذا أستطيع أن أقدم لـ سُرى للتحميص",
+  "why": [
+   {
+    "h": "متجر جديد بالعربية والإنجليزية",
+    "p": "موقع سريع بروح المحمصة، بصفحة لكل محصول ومزرعته ونكهاته، سهل الطلب من الجوال. موقع بانكيكس كوفي المباشر من أعمالي."
+   },
+   {
+    "h": "صورة لكل محصول",
+    "p": "مشاهد منتجات بالذكاء الاصطناعي لكل كيس، تلال هويلا خلف كولومبيا باشن فروت، وغوجي لإثيوبيا سامر، كل مشهد في أقل من ساعة مع لمسات يدوية."
+   },
+   {
+    "h": "ريلز من التحميص إلى الكوب",
+    "p": "ريلز موشن قصيرة للإنستغرام تُظهر التحميص والصب وقصة كل محصول جديد."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن محاصيلكم وعملائكم وطريقة طلبهم."
+   },
+   {
+    "h": "صورة أولى",
+    "p": "مشهد منتج واحد أو مسودة صفحة رئيسية لمحصول واحد."
+   },
+   {
+    "h": "المتجر والمحتوى",
+    "p": "الموقع مع بوستات وريلز بشكل واحد."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "صور جديدة لكل محصول جديد."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك سُرى للتحميص. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · بانكيكس كوفي",
+   "ar_cap": "كل مشهد يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short motion pieces made for reels and screens.",
+   "ar_title": "موشن · بانكيكس كوفي",
+   "ar_cap": "مقاطع موشن قصيرة للريلز والشاشات."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social posts · Gulf brand",
+   "en_cap": "A steady feed in one recognisable look.",
+   "ar_title": "بوستات سوشيال · علامة خليجية",
+   "ar_cap": "محتوى منتظم بأسلوب واحد يسهل تمييزه."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  }
+ ],
+ "kind": "client"
+}
