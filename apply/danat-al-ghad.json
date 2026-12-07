@@ -1,0 +1,128 @@
+{
+ "slug": "danat-al-ghad",
+ "company": "Danat Al Ghad",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Danat Al Ghad | Abdelrahman Elsayed",
+  "tag": "Prepared for Danat Al Ghad",
+  "eyebrow": "Collaboration · Property visuals and reels",
+  "h1": "Buyers abroad can't walk Al Mouj, <em>so show them the life there.</em>",
+  "lead": "Hi Danat Al Ghad team, I'm Abdelrahman, a graphic and motion designer who works with Gulf real estate brands and produces AI property visuals. I looked at your listings, from the Tombazis villa to Azura and Sky Park, and made this page with a few ideas.",
+  "why_title": "What I could do for Danat Al Ghad",
+  "why": [
+   {
+    "h": "AI lifestyle scenes",
+    "p": "Each listing shown with the life around it, the sea, the marina and the evening, finished by hand."
+   },
+   {
+    "h": "Launch reels",
+    "p": "Short motion videos per project in Arabic, English and Russian captions for your investor audience."
+   },
+   {
+    "h": "A landing page per project",
+    "p": "One fast page for each project with a WhatsApp button, ready for ads and links."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the listings you want to move first."
+   },
+   {
+    "h": "A first sample",
+    "p": "Lifestyle scenes or one reel for a single listing."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look, in Arabic and English."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page for Danat Al Ghad and I'd like to talk",
+  "mail_subject": "Property visual ideas for Danat Al Ghad"
+ },
+ "ar": {
+  "tag": "مُعدّة لدانة الغد العقارية",
+  "eyebrow": "تعاون · صور عقارية وريلز",
+  "h1": "المستثمر في الخارج لا يستطيع زيارة الموج، <em>فلنُرِه الحياة هناك.</em>",
+  "lead": "أهلاً فريق دانة الغد، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل مع علامات عقارية خليجية وأنتج صوراً عقارية بالذكاء الاصطناعي. اطلعت على عروضكم، من فيلا تومبازيس إلى أزورا وسكاي بارك، وجهزت هذه الصفحة بأفكار مقترحة.",
+  "why_title": "ماذا أستطيع أن أقدم لدانة الغد",
+  "why": [
+   {
+    "h": "مشاهد حياة بالذكاء الاصطناعي",
+    "p": "كل عقار مع الحياة من حوله، البحر والمرسى والمساء، مكتمل يدوياً."
+   },
+   {
+    "h": "ريلز إطلاق",
+    "p": "فيديوهات موشن قصيرة لكل مشروع مع ترجمة بالعربية والإنجليزية والروسية لجمهور المستثمرين."
+   },
+   {
+    "h": "صفحة هبوط لكل مشروع",
+    "p": "صفحة سريعة لكل مشروع مع زر واتساب، جاهزة للإعلانات والروابط."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العقارات التي تريدون تسويقها أولاً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "مشاهد حياة أو ريل واحد لعقار واحد."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب، بالعربية والإنجليزية."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على صفحة دانة الغد وأود أن نتحدث"
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Saudi National Day",
+   "en_cap": "A national day campaign built around the menu.",
+   "ar_title": "صورة رئيسية · اليوم الوطني السعودي",
+   "ar_cap": "حملة لليوم الوطني مبنية على القائمة."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI presenter · Gulf dialect",
+   "en_cap": "Talking-character ads for a Saudi financing company.",
+   "ar_title": "مقدّم بالذكاء الاصطناعي · لهجة خليجية",
+   "ar_cap": "إعلانات بشخصيات متحدثة لشركة تمويل سعودية."
+  }
+ ],
+ "kind": "client"
+}

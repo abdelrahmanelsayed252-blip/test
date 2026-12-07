@@ -1,0 +1,128 @@
+{
+ "slug": "amin-perfumes",
+ "company": "Amin Perfumes",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Amin Perfumes | Abdelrahman Elsayed",
+  "tag": "Prepared for Amin Perfumes",
+  "eyebrow": "Collaboration · Product visuals and reels",
+  "h1": "A scent can't be smelled online, <em>so it has to be seen.</em>",
+  "lead": "Hi Amin team, I'm Abdelrahman, a graphic and motion designer who also produces AI product visuals. I looked at your Maison de Parfum in Al Khoud, from Musc Nurāsana to your sample vials, and made this page with a few ideas.",
+  "why_title": "What I could do for Amin Perfumes",
+  "why": [
+   {
+    "h": "AI bottle scenes",
+    "p": "Each fragrance placed in a scene that matches its notes, finished by hand so it looks designed."
+   },
+   {
+    "h": "Short scent reels",
+    "p": "Motion videos for new arrivals, samples and delivery offers, ready for Instagram."
+   },
+   {
+    "h": "One clear store look",
+    "p": "Banners and posts in the same style, with one delivery message everywhere."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the fragrances you want to push this season."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few bottle scenes or one reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look, in Arabic and English."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page for Amin Perfumes and I'd like to talk",
+  "mail_subject": "Product visual ideas for Amin Perfumes"
+ },
+ "ar": {
+  "tag": "مُعدّة لعطور أمين",
+  "eyebrow": "تعاون · صور منتجات وريلز",
+  "h1": "العطر لا يُشم عبر الشاشة، <em>لذلك يجب أن يُرى.</em>",
+  "lead": "أهلاً فريق عطور أمين، معكم عبدالرحمن، مصمم جرافيك وموشن وأنتج صور منتجات بالذكاء الاصطناعي. اطلعت على متجركم في الخوض، من Musc Nurāsana إلى عينات التجربة، وجهزت هذه الصفحة بأفكار مقترحة.",
+  "why_title": "ماذا أستطيع أن أقدم لعطور أمين",
+  "why": [
+   {
+    "h": "مشاهد للزجاجات بالذكاء الاصطناعي",
+    "p": "كل عطر في مشهد يناسب مكوناته، مكتمل يدوياً ليظهر مصمماً باحتراف."
+   },
+   {
+    "h": "ريلز قصيرة للعطور",
+    "p": "فيديوهات موشن للوافد الجديد والعينات وعروض التوصيل، جاهزة لإنستغرام."
+   },
+   {
+    "h": "أسلوب واحد للمتجر",
+    "p": "بانرات وبوستات بنفس الأسلوب، ورسالة توصيل واحدة في كل مكان."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العطور التي تريدون التركيز عليها هذا الموسم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة مشاهد للزجاجات أو ريل واحد مبني على منتجاتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب، بالعربية والإنجليزية."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على صفحة عطور أمين وأود أن نتحدث"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  }
+ ],
+ "kind": "client"
+}

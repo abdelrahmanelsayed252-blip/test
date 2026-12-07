@@ -1,0 +1,128 @@
+{
+ "slug": "mahbobeh-physio",
+ "company": "Physiotherapy Muscat",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Physiotherapy Muscat | Abdelrahman Elsayed",
+  "tag": "Prepared for Physiotherapy Muscat",
+  "eyebrow": "Collaboration · Website and booking",
+  "h1": "Patients in pain want <em>one tap to book.</em>",
+  "lead": "Hi Dr Mahbobeh, I'm Abdelrahman, a graphic and motion designer who also builds websites. I looked at your clinic in Azaiba, from shock wave and dry needling to home visits, and made this page with a few ideas.",
+  "why_title": "What I could do for your clinic",
+  "why": [
+   {
+    "h": "A new, fast website",
+    "p": "A clean Arabic and English site that explains each treatment simply and works well on a phone."
+   },
+   {
+    "h": "A real booking page",
+    "p": "A short form for clinic visits, home visits and online consultations, so patients book without calling."
+   },
+   {
+    "h": "Short treatment reels",
+    "p": "Motion videos that show what laser, shock wave or cupping feel like, so new patients arrive less worried."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your treatments and the patients you want more of."
+   },
+   {
+    "h": "A first sample",
+    "p": "A one-page booking page or one treatment reel built for your clinic."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look, in Arabic and English."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page for Physiotherapy Muscat and I'd like to talk",
+  "mail_subject": "Website and booking ideas for Physiotherapy Muscat"
+ },
+ "ar": {
+  "tag": "مُعدّة لعيادة العلاج الطبيعي مسقط",
+  "eyebrow": "تعاون · موقع إلكتروني وحجز",
+  "h1": "المريض المتألم يريد <em>الحجز بلمسة واحدة.</em>",
+  "lead": "أهلاً دكتورة محبوبة، معكِ عبدالرحمن، مصمم جرافيك وموشن وأبني المواقع الإلكترونية أيضاً. اطلعت على عيادتكم في العذيبة، من الموجات التصادمية والإبر الجافة إلى الزيارات المنزلية، وجهزت هذه الصفحة بأفكار مقترحة.",
+  "why_title": "ماذا أستطيع أن أقدم لعيادتكم",
+  "why": [
+   {
+    "h": "موقع جديد وسريع",
+    "p": "موقع بالعربية والإنجليزية يشرح كل علاج ببساطة ويعمل بسلاسة على الجوال."
+   },
+   {
+    "h": "صفحة حجز فعلية",
+    "p": "نموذج قصير لزيارة العيادة أو الزيارة المنزلية أو الاستشارة عن بُعد، ليحجز المريض دون اتصال."
+   },
+   {
+    "h": "فيديوهات قصيرة للعلاجات",
+    "p": "موشن يوضح جلسة الليزر أو الموجات التصادمية أو الحجامة، ليأتي المريض الجديد مطمئناً."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن علاجاتكم والمرضى الذين تريدون الوصول إليهم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "صفحة حجز واحدة أو فيديو لعلاج واحد مصمم لعيادتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب، بالعربية والإنجليزية."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على صفحة العلاج الطبيعي مسقط وأود أن نتحدث"
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Monthly content",
+   "en_cap": "One consistent look across the month.",
+   "ar_title": "تصميم سوشيال · محتوى شهري",
+   "ar_cap": "أسلوب واحد ثابت طوال الشهر."
+  }
+ ],
+ "kind": "client"
+}

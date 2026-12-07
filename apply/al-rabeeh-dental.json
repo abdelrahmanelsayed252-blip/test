@@ -1,0 +1,128 @@
+{
+ "slug": "al-rabeeh-dental",
+ "company": "Al Rabeeh Dental Center",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Al Rabeeh Dental Center | Abdelrahman Elsayed",
+  "tag": "Prepared for Al Rabeeh Dental Center",
+  "eyebrow": "Collaboration · Social content and reels",
+  "h1": "Fifteen years of smiles, <em>ready to be seen.</em>",
+  "lead": "Hi Al Rabeeh team, I'm Abdelrahman, a graphic and motion designer who also produces AI visuals and builds websites. I looked at your two branches in Al Khoud and Maabilah, from aligners to veneers, and made this page with a few ideas.",
+  "why_title": "What I could do for Al Rabeeh",
+  "why": [
+   {
+    "h": "Treatment reels",
+    "p": "Short motion videos that explain aligners, implants and whitening in Arabic and English."
+   },
+   {
+    "h": "One look for both branches",
+    "p": "Posts and stories in the same style, so Al Khoud and Maabilah feel like one clinic."
+   },
+   {
+    "h": "A tidier website",
+    "p": "Clear hours, real patient reviews and a booking form that stays simple on a phone."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the treatments you want to grow."
+   },
+   {
+    "h": "A first sample",
+    "p": "One treatment reel and a few posts built around your clinic."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look, in Arabic and English."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page for Al Rabeeh Dental Center and I'd like to talk",
+  "mail_subject": "Content ideas for Al Rabeeh Dental Center"
+ },
+ "ar": {
+  "tag": "مُعدّة لمركز الربيع لطب الأسنان",
+  "eyebrow": "تعاون · محتوى سوشيال وريلز",
+  "h1": "سنوات من الابتسامات، <em>تستحق أن تُرى.</em>",
+  "lead": "أهلاً فريق مركز الربيع، معكم عبدالرحمن، مصمم جرافيك وموشن وأنتج صوراً بالذكاء الاصطناعي وأبني المواقع أيضاً. اطلعت على فرعيكم في الخوض والمعبيلة، من تقويم الأسنان الشفاف إلى القشور، وجهزت هذه الصفحة بأفكار مقترحة.",
+  "why_title": "ماذا أستطيع أن أقدم لمركز الربيع",
+  "why": [
+   {
+    "h": "ريلز للعلاجات",
+    "p": "فيديوهات موشن قصيرة تشرح التقويم الشفاف والزراعة والتبييض بالعربية والإنجليزية."
+   },
+   {
+    "h": "أسلوب واحد للفرعين",
+    "p": "بوستات وستوريز بنفس الأسلوب، ليظهر فرعا الخوض والمعبيلة كمركز واحد."
+   },
+   {
+    "h": "موقع أكثر ترتيباً",
+    "p": "مواعيد واضحة وآراء مرضى حقيقية ونموذج حجز سهل على الجوال."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العلاجات التي تريدون تنميتها."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل لعلاج واحد وعدة بوستات مبنية على مركزكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب، بالعربية والإنجليزية."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على صفحة مركز الربيع لطب الأسنان وأود أن نتحدث"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "Logo, colours and type that work at every size.",
+   "ar_title": "هوية · جميلة",
+   "ar_cap": "شعار وألوان وخطوط تعمل بكل المقاسات."
+  }
+ ],
+ "kind": "client"
+}
