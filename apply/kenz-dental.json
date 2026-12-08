@@ -1,0 +1,128 @@
+{
+ "slug": "kenz-dental",
+ "company": "Kenz Dental",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Kenz Dental | Abdelrahman Elsayed",
+  "tag": "Prepared for Kenz Dental and Orthodontic Center",
+  "eyebrow": "Collaboration · Treatment reels and booking",
+  "h1": "Show the smile <em>before the first visit.</em>",
+  "lead": "Hi Kenz team, I'm Abdelrahman, a graphic and motion designer who also produces AI video and builds booking pages. Your patients rate you highly for Invisalign, implants and single-visit root canals, so I made this page with a few ideas for Kenz in Qurum.",
+  "why_title": "What I could do for Kenz",
+  "why": [
+   {
+    "h": "Treatment explainer reels",
+    "p": "Short reels that walk through Invisalign, Straumann implants and Zoom whitening step by step, in Arabic and English."
+   },
+   {
+    "h": "A simple booking page",
+    "p": "A fast page where a patient picks a treatment and a time and you get it on WhatsApp, instead of only phone calls. I build it myself."
+   },
+   {
+    "h": "Meet the doctors",
+    "p": "A clean post and story series for each doctor at Kenz, from orthodontics to implants."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the treatments you want more patients to ask about."
+   },
+   {
+    "h": "A first sample",
+    "p": "One explainer reel or a first version of the booking page."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what brought bookings and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Kenz Dental. I saw your page.",
+  "mail_subject": "Collaboration idea for Kenz Dental"
+ },
+ "ar": {
+  "tag": "مُعدّة لمركز كنز لطب وتقويم الأسنان",
+  "eyebrow": "تعاون · ريلز العلاجات وصفحة حجز",
+  "h1": "أظهروا الابتسامة <em>قبل الزيارة الأولى.</em>",
+  "lead": "أهلاً فريق كنز، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج فيديو بالذكاء الاصطناعي وأبني صفحات الحجز أيضاً. مرضاكم يقيّمونكم عالياً في إنفزلاين والزراعة وعلاج العصب في جلسة واحدة، لذلك جهزت هذه الصفحة بأفكار لكنز في القرم.",
+  "why_title": "ماذا أستطيع أن أقدم لـ كنز",
+  "why": [
+   {
+    "h": "ريلز تشرح العلاجات",
+    "p": "ريلز قصيرة تشرح إنفزلاين وزراعة Straumann وتبييض Zoom خطوة بخطوة، بالعربية والإنجليزية."
+   },
+   {
+    "h": "صفحة حجز بسيطة",
+    "p": "صفحة سريعة يختار فيها المريض العلاج والموعد ويصلكم الطلب على واتساب، بدلاً من الاعتماد على المكالمات فقط. أبنيها بنفسي."
+   },
+   {
+    "h": "تعرّفوا على الأطباء",
+    "p": "سلسلة بوستات وستوريز لكل طبيب في كنز، من التقويم إلى الزراعة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العلاجات التي تريدون أن يسأل عنها المرضى أكثر."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل شرح واحد أو نسخة أولى من صفحة الحجز."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما جلب الحجوزات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك كنز لطب الأسنان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UGC-style ads",
+   "en_cap": "UGC-style ads for Ozone International UAE.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · إعلانات بأسلوب UGC",
+   "ar_cap": "إعلانات بأسلوب UGC لـ Ozone International في الإمارات."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Explainer and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز شرح وعروض على After Effects."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Clinics and services",
+   "en_cap": "One look across posts, stories and ads.",
+   "ar_title": "تصميم سوشيال · عيادات وخدمات",
+   "ar_cap": "أسلوب واحد على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}

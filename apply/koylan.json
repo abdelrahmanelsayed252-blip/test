@@ -1,0 +1,128 @@
+{
+ "slug": "koylan",
+ "company": "Koylan",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Koylan | Abdelrahman Elsayed",
+  "tag": "Prepared for Koylan",
+  "eyebrow": "Collaboration · Rebrand rollout and food content",
+  "h1": "Kolachi is now Koylan. <em>Let Muscat taste the new name.</em>",
+  "lead": "Hi Koylan team, I'm Abdelrahman, a graphic and motion designer who makes AI food scenes and motion menus for Gulf food brands. A new name is the best moment to be seen again, so I made this page with a few ideas for Koylan in Al Khuwair.",
+  "why_title": "What I could do for Koylan",
+  "why": [
+   {
+    "h": "A launch for the new name",
+    "p": "One key visual and a short reel that tell regulars Kolachi is now Koylan, used on posts, stories, Talabat and the shop front."
+   },
+   {
+    "h": "Every dish with a photo",
+    "p": "AI food scenes for the Special Mutton Biryani, the Mix Platter and the karahi, so the online menu shows the food, each made in under an hour."
+   },
+   {
+    "h": "Day-of-the-week reels",
+    "p": "Short reels for the dishes you only serve on certain days, like Haleem from Thursday to Saturday and Paaya on Friday."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the rebrand and the dishes you want to push first."
+   },
+   {
+    "h": "A first sample",
+    "p": "A launch visual and two dish scenes built on your own menu."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of posts and reels in the new Koylan look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what brought orders and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Koylan. I saw your page.",
+  "mail_subject": "Collaboration idea for Koylan"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ كويلان",
+  "eyebrow": "تعاون · إطلاق الهوية الجديدة ومحتوى الأطباق",
+  "h1": "كولاتشي أصبح كويلان. <em>لنعرّف مسقط بالاسم الجديد.</em>",
+  "lead": "أهلاً فريق كويلان، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد أطباق وقوائم متحركة بالذكاء الاصطناعي لعلامات طعام خليجية. الاسم الجديد أفضل فرصة للظهور من جديد، لذلك جهزت هذه الصفحة بأفكار لكويلان في الخوير.",
+  "why_title": "ماذا أستطيع أن أقدم لـ كويلان",
+  "why": [
+   {
+    "h": "إطلاق للاسم الجديد",
+    "p": "صورة رئيسية وريل قصير يخبران الزبائن أن كولاتشي أصبح كويلان، على البوستات والستوريز وطلبات وواجهة المطعم."
+   },
+   {
+    "h": "صورة لكل طبق",
+    "p": "مشاهد بالذكاء الاصطناعي لبرياني اللحم الخاص وطبق المشاوي المشكل والكراهي، ليظهر الطعام في القائمة الإلكترونية، وكل مشهد يُنجز في أقل من ساعة."
+   },
+   {
+    "h": "ريلز أيام الأسبوع",
+    "p": "ريلز قصيرة للأطباق التي تقدمونها في أيام محددة، مثل الهريس من الخميس إلى السبت والباية يوم الجمعة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الهوية الجديدة والأطباق التي تريدون إبرازها أولاً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "صورة إطلاق ومشهدان لأطباق من قائمتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "بوستات وريلز منتظمة بهوية كويلان الجديدة."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما جلب الطلبات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك كويلان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Saudi National Day meals",
+   "en_cap": "A full table of dishes in one campaign image.",
+   "ar_title": "صورة رئيسية · وجبات اليوم الوطني السعودي",
+   "ar_cap": "مائدة كاملة من الأطباق في صورة حملة واحدة."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and delivery apps.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز وتطبيقات التوصيل."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Menu and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للقائمة والعروض على After Effects."
+  }
+ ],
+ "kind": "client"
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "align-interior",
+ "company": "Align",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Align | Abdelrahman Elsayed",
+  "tag": "Prepared for Align",
+  "eyebrow": "Collaboration · Website and project reels",
+  "h1": "Spaces this good <em>deserve their own home online.</em>",
+  "lead": "Hi Align team, I'm Abdelrahman, a graphic and motion designer who also builds websites. Your work runs from Mall of Oman to restaurants and homes in Sohar, Sur and Duqm, while the site still lives on Google Sites. I made this page with a few ideas for Align.",
+  "why_title": "What I could do for Align",
+  "why": [
+   {
+    "h": "A site on your own domain",
+    "p": "A fast Arabic and English site for align-om.com, with each project as its own page: photos, the brief and the result. I design and build it myself."
+   },
+   {
+    "h": "Project reels",
+    "p": "Short before-and-after reels for each finished space, made from your photos and plans, for Instagram and YouTube."
+   },
+   {
+    "h": "Concept visuals for pitches",
+    "p": "AI mood scenes that show a client the feel of a space before the drawings are done, finished by hand."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the projects you are proudest of."
+   },
+   {
+    "h": "A first sample",
+    "p": "One project page and one reel built from your own photos."
+   },
+   {
+    "h": "The full site",
+    "p": "All projects online, in Arabic and English."
+   },
+   {
+    "h": "Keep it fresh",
+    "p": "New projects added as you finish them."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Align. I saw your page.",
+  "mail_subject": "Collaboration idea for Align"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ ألاين",
+  "eyebrow": "تعاون · موقع إلكتروني وريلز للمشاريع",
+  "h1": "مساحات بهذا المستوى <em>تستحق موقعاً خاصاً بها.</em>",
+  "lead": "أهلاً فريق ألاين، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع الإلكترونية أيضاً. أعمالكم تمتد من مول عُمان إلى مطاعم ومنازل في صحار وصور والدقم، بينما ما زال موقعكم على Google Sites. جهزت هذه الصفحة بأفكار لألاين.",
+  "why_title": "ماذا أستطيع أن أقدم لـ ألاين",
+  "why": [
+   {
+    "h": "موقع على نطاقكم الخاص",
+    "p": "موقع سريع بالعربية والإنجليزية على align-om.com، لكل مشروع صفحة خاصة: الصور والمطلوب والنتيجة. أصممه وأبنيه بنفسي."
+   },
+   {
+    "h": "ريلز للمشاريع",
+    "p": "ريلز قصيرة قبل وبعد لكل مساحة منجزة، من صوركم ومخططاتكم، لإنستغرام ويوتيوب."
+   },
+   {
+    "h": "صور مفاهيمية للعروض",
+    "p": "مشاهد بالذكاء الاصطناعي تُري العميل روح المساحة قبل اكتمال المخططات، مع لمسات يدوية."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن المشاريع الأقرب إليكم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "صفحة مشروع واحد وريل واحد من صوركم."
+   },
+   {
+    "h": "الموقع الكامل",
+    "p": "كل المشاريع على الموقع بالعربية والإنجليزية."
+   },
+   {
+    "h": "تحديث مستمر",
+    "p": "إضافة المشاريع الجديدة عند إنجازها."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك ألاين. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "A launch visual that sells the feel of a space.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "صورة إطلاق تنقل روح المساحة."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A full visual identity, from logo to applications.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Reels built in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز على After Effects."
+  }
+ ],
+ "kind": "client"
+}
