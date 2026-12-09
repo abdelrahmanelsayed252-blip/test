@@ -1,0 +1,128 @@
+{
+ "slug": "la-cabra-muscat",
+ "company": "La Cabra",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For La Cabra | Abdelrahman Elsayed",
+  "tag": "Prepared for La Cabra Muscat",
+  "eyebrow": "Collaboration · Seasonal coffee and bakery content",
+  "h1": "New coffees every season. <em>Let Muscat see each one.</em>",
+  "lead": "Hi La Cabra team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and motion content for Gulf food and coffee brands. I made this page with a few ideas for your Al Qurum Complex and Shatti Al Qurum branches.",
+  "why_title": "What I could do for La Cabra",
+  "why": [
+   {
+    "h": "A scene for every seasonal coffee",
+    "p": "Product scenes for each new coffee and for the pastries and sourdough made with local spices, in La Cabra's calm look. I make each one in under an hour."
+   },
+   {
+    "h": "Short bakery reels",
+    "p": "Motion reels of the morning bake and the pour, for posts and stories at both branches."
+   },
+   {
+    "h": "A pager for the counter",
+    "p": "I built flipd, an order pager now in pilot at Pancakes Coffee: guests scan a QR code and their own phone rings when the order is ready, no app to install."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on this season's coffees and what you want to push."
+   },
+   {
+    "h": "A first sample",
+    "p": "One product scene and one short reel from your own photos."
+   },
+   {
+    "h": "A season kit",
+    "p": "Posts, stories and menu boards in one look for the season."
+   },
+   {
+    "h": "Steady content",
+    "p": "New visuals every time the coffees change."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is La Cabra Muscat. I saw your page.",
+  "mail_subject": "Collaboration idea for La Cabra Muscat"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ لا كابرا مسقط",
+  "eyebrow": "تعاون · محتوى القهوة الموسمية والمخبوزات",
+  "h1": "قهوة جديدة كل موسم. <em>دعوا مسقط ترى كل واحدة.</em>",
+  "lead": "أهلاً فريق لا كابرا، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صور منتجات بالذكاء الاصطناعي ومحتوى موشن لعلامات تجارية خليجية في القهوة والطعام. جهزت لكم هذه الصفحة بأفكار لفرعي مجمع القرم وشاطئ القرم.",
+  "why_title": "ماذا أستطيع أن أقدم لـ لا كابرا",
+  "why": [
+   {
+    "h": "صورة لكل قهوة موسمية",
+    "p": "صور منتجات لكل قهوة جديدة وللمعجنات وخبز الساوردو المصنوع بالبهارات المحلية، بنفس هدوء أسلوب لا كابرا. أنجز كل صورة في أقل من ساعة."
+   },
+   {
+    "h": "ريلز قصيرة للمخبز",
+    "p": "ريلز موشن لخبز الصباح وتحضير القهوة، للبوستات والستوريز في الفرعين."
+   },
+   {
+    "h": "منادٍ للطلبات عند الكاونتر",
+    "p": "بنيت flipd، نظام منادٍ للطلبات في مرحلة تجريبية لدى بان كيكس كوفي: يمسح الضيف رمز QR فيرن هاتفه عند جاهزية الطلب، دون تثبيت أي تطبيق."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن قهوة هذا الموسم وما تريدون إبرازه."
+   },
+   {
+    "h": "عينة أولى",
+    "p": "صورة منتج واحدة وريل قصير من صوركم."
+   },
+   {
+    "h": "حزمة الموسم",
+    "p": "بوستات وستوريز ولوحات قائمة بنفس الشكل للموسم."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "صور جديدة في كل مرة تتغير فيها القهوة."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك لا كابرا مسقط. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Menu items placed in real-looking scenes, each in under an hour.",
+   "ar_title": "صورة منتج بالذكاء الاصطناعي · بان كيكس كوفي",
+   "ar_cap": "أصناف القائمة في مشاهد واقعية، كل صورة في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels that make the menu move.",
+   "ar_title": "موشن · بان كيكس كوفي",
+   "ar_cap": "ريلز قصيرة تجعل القائمة تتحرك."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brand",
+   "en_cap": "Posts that keep one look across the feed.",
+   "ar_title": "تصميم سوشيال · علامة تجارية خليجية",
+   "ar_cap": "بوستات بشكل واحد على امتداد الحساب."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brand",
+   "en_cap": "Stories and posts built for quick reading.",
+   "ar_title": "تصميم سوشيال · علامة تجارية خليجية",
+   "ar_cap": "ستوريز وبوستات سهلة القراءة بسرعة."
+  }
+ ],
+ "kind": "client"
+}
