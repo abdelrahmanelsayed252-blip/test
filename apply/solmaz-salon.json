@@ -1,0 +1,128 @@
+{
+ "slug": "solmaz-salon",
+ "company": "Solmaz",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Solmaz | Abdelrahman Elsayed",
+  "tag": "Prepared for Solmaz",
+  "eyebrow": "Collaboration · Spa & beauty content",
+  "h1": "Lashes, braids, head spa, bridal. <em>Show every one of them.</em>",
+  "lead": "Hi Solmaz team, I'm Abdelrahman, a graphic and motion designer who makes AI visuals and video for Gulf brands. Your Seeb salon covers a lot, from hair extensions to the head spa and bridal packages, so I made this page with a few ideas to show it all.",
+  "why_title": "What I could do for Solmaz",
+  "why": [
+   {
+    "h": "Before-and-after reels",
+    "p": "Short vertical reels for hair colour, braids and lashes, with clean motion titles in Arabic and English."
+   },
+   {
+    "h": "A visual for each service",
+    "p": "A consistent set of posts and stories for every menu category, so clients see the full range at a glance."
+   },
+   {
+    "h": "A booking page",
+    "p": "You already take WhatsApp messages. I design and build simple Arabic and English booking pages, so a client picks the service and time before the chat starts."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the services you want to push this season."
+   },
+   {
+    "h": "A first sample",
+    "p": "Three posts or one reel built around one Solmaz service."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what booked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Solmaz",
+  "mail_subject": "Ideas for Solmaz"
+ },
+ "ar": {
+  "tag": "مُعدّة لسولماز",
+  "eyebrow": "تعاون · محتوى للسبا والتجميل",
+  "h1": "رموش، ضفائر، سبا للرأس، باقات عرائس. <em>اعرضوها كلها.</em>",
+  "lead": "أهلاً فريق سولماز، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. صالونكم في السيب يقدم خدمات كثيرة، من وصلات الشعر إلى سبا الرأس وباقات العرائس، لذلك جهزت هذه الصفحة بأفكار لعرضها كلها.",
+  "why_title": "ماذا أستطيع أن أقدم لسولماز",
+  "why": [
+   {
+    "h": "ريلز قبل وبعد",
+    "p": "ريلز قصيرة عمودية لصبغات الشعر والضفائر والرموش، بعناوين متحركة أنيقة بالعربية والإنجليزية."
+   },
+   {
+    "h": "تصميم لكل خدمة",
+    "p": "مجموعة متناسقة من البوستات والستوريز لكل قسم في قائمة الخدمات، ليرى العملاء التنوع من النظرة الأولى."
+   },
+   {
+    "h": "صفحة حجز",
+    "p": "تستقبلون الرسائل على واتساب، وأنا أصمم وأبني صفحات حجز بسيطة بالعربية والإنجليزية، تختار فيها العميلة الخدمة والموعد قبل بدء المحادثة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الخدمات التي تريدون التركيز عليها هذا الموسم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ثلاثة بوستات أو ريل واحد لخدمة من خدمات سولماز."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما جلب الحجوزات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لسولماز"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Key visual · Skincare",
+   "en_cap": "Soft, clean product scenes finished by hand.",
+   "ar_title": "صورة رئيسية · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات ناعمة ونظيفة مكتملة يدوياً."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand look built to stay recognisable.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتبقى سهلة التمييز."
+  }
+ ],
+ "kind": "client"
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "sandiane-dermatology",
+ "company": "Sandiane",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Sandiane | Abdelrahman Elsayed",
+  "tag": "Prepared for Sandiane",
+  "eyebrow": "Collaboration · Dermatology & laser content",
+  "h1": "Skin care people trust <em>starts with what they see online.</em>",
+  "lead": "Hi Sandiane team, I'm Abdelrahman, a graphic and motion designer who makes visuals and video for Gulf brands. Your Al Athaiba centre covers clinical and cosmetic dermatology and laser, so I made this page with a few ideas to explain those treatments clearly.",
+  "why_title": "What I could do for Sandiane",
+  "why": [
+   {
+    "h": "Treatment explainers",
+    "p": "Short motion videos that walk patients through a laser or skin treatment step by step, in Arabic and English."
+   },
+   {
+    "h": "A calm, clinical look",
+    "p": "Posts and stories in one consistent style that feels medical and reassuring, never loud."
+   },
+   {
+    "h": "An online booking page",
+    "p": "I design and build fast Arabic and English booking pages, so patients who find you on Instagram can book without calling."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the treatments you want more patients to know about."
+   },
+   {
+    "h": "A first sample",
+    "p": "One explainer reel or a short post series."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what brought bookings and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Sandiane",
+  "mail_subject": "Ideas for Sandiane"
+ },
+ "ar": {
+  "tag": "مُعدّة لسنديان",
+  "eyebrow": "تعاون · محتوى للجلدية والليزر",
+  "h1": "الثقة في العناية بالبشرة <em>تبدأ بما يراه الناس على الإنترنت.</em>",
+  "lead": "أهلاً فريق سنديان، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات لعلامات تجارية خليجية. مركزكم في العذيبة يقدم الأمراض الجلدية العلاجية والتجميلية والليزر، لذلك جهزت هذه الصفحة بأفكار لشرح هذه العلاجات بوضوح.",
+  "why_title": "ماذا أستطيع أن أقدم لسنديان",
+  "why": [
+   {
+    "h": "فيديوهات تشرح العلاج",
+    "p": "فيديوهات موشن قصيرة تشرح للمريض جلسة الليزر أو علاج البشرة خطوة بخطوة، بالعربية والإنجليزية."
+   },
+   {
+    "h": "أسلوب طبي هادئ",
+    "p": "بوستات وستوريز بأسلوب واحد متناسق يعطي إحساساً طبياً مطمئناً بعيداً عن المبالغة."
+   },
+   {
+    "h": "صفحة حجز إلكتروني",
+    "p": "أصمم وأبني صفحات حجز سريعة بالعربية والإنجليزية، ليحجز من يجدكم على إنستغرام دون الحاجة إلى الاتصال."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العلاجات التي تريدون أن يعرفها المزيد من المرضى."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل شرح واحد أو سلسلة بوستات قصيرة."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما جلب الحجوزات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لسنديان"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Key visual · Skincare",
+   "en_cap": "Clean, calm product scenes finished by hand.",
+   "ar_title": "صورة رئيسية · العناية بالبشرة",
+   "ar_cap": "مشاهد هادئة ونظيفة مكتملة يدوياً."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social series",
+   "en_cap": "One consistent look for posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد متناسق للبوستات والستوريز."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short motion pieces for social.",
+   "ar_title": "موشن · بانكيكس كوفي",
+   "ar_cap": "قطع موشن قصيرة للسوشيال."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A complete identity, from mark to applications.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  }
+ ],
+ "kind": "client"
+}

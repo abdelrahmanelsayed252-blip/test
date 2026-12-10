@@ -1,0 +1,128 @@
+{
+ "slug": "muscat-bay-luma",
+ "company": "Muscat Bay",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Muscat Bay | Abdelrahman Elsayed",
+  "tag": "Prepared for Muscat Bay",
+  "eyebrow": "Collaboration · Luma Residences",
+  "h1": "Luma is built around light. <em>Let buyers see it before it's built.</em>",
+  "lead": "Hi Muscat Bay team, I'm Abdelrahman, a graphic and motion designer who makes AI property visuals and video for Gulf brands. Luma Residences sits between the Al Hajar Mountains and the Sea of Oman, with villas, townhouses and apartments, so I made this page with a few ideas to help them sell.",
+  "why_title": "What I could do for Muscat Bay",
+  "why": [
+   {
+    "h": "Light-through-the-day scenes",
+    "p": "Morning, afternoon and sunset scenes of a Luma villa garden or apartment balcony, built from your renders and finished by hand."
+   },
+   {
+    "h": "Launch reels",
+    "p": "Short motion reels for social, ads and sales screens. I made an AI podcast host for a Saudi real estate exhibition (Siredo 2026)."
+   },
+   {
+    "h": "A page for each unit type",
+    "p": "Villas, townhouses and 1 or 2 bedroom apartments each have a different buyer. I design and build fast Arabic and English landing pages for each."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on which Luma units you want to move first."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few lifestyle scenes or one reel from your renders."
+   },
+   {
+    "h": "A launch plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what brought enquiries and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Muscat Bay",
+  "mail_subject": "Ideas for Luma Residences"
+ },
+ "ar": {
+  "tag": "مُعدّة لخليج مسقط",
+  "eyebrow": "تعاون · مساكن لوما",
+  "h1": "لوما مبنية حول الضوء. <em>دعوا المشترين يرونه قبل اكتمال البناء.</em>",
+  "lead": "أهلاً فريق خليج مسقط، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات عقارية بالذكاء الاصطناعي لعلامات تجارية خليجية. مساكن لوما تقع بين جبال الحجر وبحر عُمان، وتضم فللاً وتاون هاوس وشققاً، لذلك جهزت هذه الصفحة بأفكار تساعد على بيعها.",
+  "why_title": "ماذا أستطيع أن أقدم لخليج مسقط",
+  "why": [
+   {
+    "h": "مشاهد الضوء خلال اليوم",
+    "p": "مشاهد للصباح والعصر والغروب في حديقة فيلا أو شرفة شقة في لوما، مبنية من تصاميمكم ومكتملة يدوياً."
+   },
+   {
+    "h": "ريلز الإطلاق",
+    "p": "ريلز موشن قصيرة للسوشيال والإعلانات وشاشات المبيعات. صممت مذيع بودكاست بالذكاء الاصطناعي لمعرض عقاري سعودي (سيريدو 2026)."
+   },
+   {
+    "h": "صفحة لكل نوع وحدة",
+    "p": "الفلل والتاون هاوس والشقق بغرفة أو غرفتين لكل منها مشترٍ مختلف. أصمم وأبني صفحات هبوط سريعة بالعربية والإنجليزية لكل نوع."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الوحدات التي تريدون البدء بها في لوما."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة مشاهد حياة أو ريل واحد من تصاميمكم."
+   },
+   {
+    "h": "خطة إطلاق",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما جلب الاستفسارات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لخليج مسقط"
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social series",
+   "en_cap": "One consistent look across posts, stories and ads.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد متناسق عبر البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  }
+ ],
+ "kind": "client"
+}
