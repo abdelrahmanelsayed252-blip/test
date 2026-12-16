@@ -1,0 +1,128 @@
+{
+ "slug": "jalal-efendi",
+ "company": "Jalal Efendi",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Jalal Efendi | Abdelrahman Elsayed",
+  "tag": "Prepared for Jalal Efendi Café · Al Mawaleh",
+  "eyebrow": "Collaboration · Website and content",
+  "h1": "An Ottoman story <em>worth telling well.</em>",
+  "lead": "Hi Jalal Efendi team, I'm Abdelrahman, a graphic and motion designer who also builds websites. One of your guests calls yours the best Turkish coffee they have had in Oman, so I made this page with a few ideas to give that coffee the website and visuals it deserves.",
+  "why_title": "What I could do for Jalal Efendi",
+  "why": [
+   {
+    "h": "A finished website",
+    "p": "Your site still shows sample text, dollar prices and counters at zero. I can build a fast Arabic and English site with your real menu, prices in rial and simple table booking."
+   },
+   {
+    "h": "Scenes with Ottoman character",
+    "p": "AI scenes of the Turkish coffee, copper pots and warm evening light in one consistent style, finished by hand."
+   },
+   {
+    "h": "Happy Hours reels",
+    "p": "Short motion reels for your 6 to 10 PM Happy Hours, and one clean look for the beans you sell online."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the café, the menu and what you want online."
+   },
+   {
+    "h": "A first sample",
+    "p": "One Turkish coffee scene or a new home page design."
+   },
+   {
+    "h": "Website launch",
+    "p": "Real menu, real prices, booking and shop in two languages."
+   },
+   {
+    "h": "Steady content",
+    "p": "Weekly reels and posts in the same style."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Jalal Efendi. I saw your page.",
+  "mail_subject": "Collaboration idea for Jalal Efendi"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مقهى جلال أفندي · الموالح",
+  "eyebrow": "تعاون · موقع ومحتوى",
+  "h1": "حكاية عثمانية <em>تستحق أن تُروى جيداً.</em>",
+  "lead": "أهلاً فريق جلال أفندي، معكم عبدالرحمن، مصمم جرافيك وموشن وأنفذ المواقع أيضاً. وصف أحد ضيوفكم قهوتكم بأنها أفضل قهوة تركية ذاقها في عُمان، فجهزت لكم هذه الصفحة بأفكار لموقع وصور تليق بهذه القهوة.",
+  "why_title": "ماذا أستطيع أن أقدم لـ جلال أفندي",
+  "why": [
+   {
+    "h": "موقع مكتمل",
+    "p": "ما زال موقعكم يعرض نصوصاً تجريبية وأسعاراً بالدولار وعدادات عند الصفر. أستطيع تنفيذ موقع سريع بالعربية والإنجليزية بقائمتكم الحقيقية وأسعار بالريال وحجز طاولة سهل."
+   },
+   {
+    "h": "مشاهد بطابع عثماني",
+    "p": "مشاهد بالذكاء الاصطناعي للقهوة التركية وأواني النحاس وضوء المساء الدافئ بأسلوب واحد ثابت، مع لمسات يدوية."
+   },
+   {
+    "h": "ريلز لساعات العروض",
+    "p": "ريلز موشن قصيرة لساعات العروض من 6 إلى 10 مساءً، وشكل واحد أنيق لحبوب القهوة المعروضة في متجركم."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن المقهى والقائمة وما تريدونه على الإنترنت."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "مشهد واحد للقهوة التركية أو تصميم جديد للصفحة الرئيسية."
+   },
+   {
+    "h": "إطلاق الموقع",
+    "p": "قائمة وأسعار حقيقية وحجز ومتجر بلغتين."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "ريلز ومنشورات أسبوعية بالأسلوب نفسه."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك جلال أفندي. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A brand identity built for Gulf shelves and screens.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية مصممة للرفوف والشاشات الخليجية."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across every post.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "أسلوب ثابت في كل منشور."
+  }
+ ],
+ "kind": "client"
+}

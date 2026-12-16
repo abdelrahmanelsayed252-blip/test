@@ -1,0 +1,128 @@
+{
+ "slug": "community-dental-center",
+ "company": "Community Dental Center",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Community Dental Center | Abdelrahman Elsayed",
+  "tag": "Prepared for Community Dental Center · Muscat",
+  "eyebrow": "Collaboration · Booking and content",
+  "h1": "From a toothache to <em>a booked visit in one tap.</em>",
+  "lead": "Hi Community Dental team, I'm Abdelrahman, a graphic and motion designer who also builds websites. I read through your services and your team of doctors, and made this page with a few ideas to help patients reach them faster.",
+  "why_title": "What I could do for Community Dental Center",
+  "why": [
+   {
+    "h": "A booking page that works",
+    "p": "The contact form on your site is showing a plugin error, so patients cannot send a request there. A fast Arabic and English booking page would fix that, by doctor and by treatment."
+   },
+   {
+    "h": "Treatment explainers",
+    "p": "Short reels on 3D guided implants, Myobrace and sedation dentistry, so patients arrive with fewer worries."
+   },
+   {
+    "h": "Meet the doctors",
+    "p": "A clean series of posts and stories that introduces each doctor on your team in one look."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your patients and how they book today."
+   },
+   {
+    "h": "A first sample",
+    "p": "A booking page design or one treatment reel."
+   },
+   {
+    "h": "Launch",
+    "p": "The page goes live with posts that point to it."
+   },
+   {
+    "h": "Steady content",
+    "p": "New explainers and doctor posts each month."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Community Dental Center. I saw your page.",
+  "mail_subject": "Collaboration idea for Community Dental Center"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ Community Dental Center · مسقط",
+  "eyebrow": "تعاون · حجز ومحتوى",
+  "h1": "من ألم الأسنان إلى <em>موعد محجوز بلمسة واحدة.</em>",
+  "lead": "أهلاً فريق Community Dental Center، معكم عبدالرحمن، مصمم جرافيك وموشن وأنفذ المواقع أيضاً. اطلعت على خدماتكم وفريق أطبائكم، وجهزت لكم هذه الصفحة بأفكار تساعد المرضى على الوصول إليهم أسرع.",
+  "why_title": "ماذا أستطيع أن أقدم لكم",
+  "why": [
+   {
+    "h": "صفحة حجز تعمل",
+    "p": "نموذج التواصل في موقعكم يعرض رسالة خطأ، فلا يستطيع المرضى إرسال طلباتهم من خلاله. صفحة حجز سريعة بالعربية والإنجليزية تحل ذلك، حسب الطبيب والعلاج."
+   },
+   {
+    "h": "فيديوهات تشرح العلاج",
+    "p": "ريلز قصيرة عن الزراعة الموجهة ثلاثية الأبعاد وMyobrace والعلاج تحت التهدئة، ليصل المريض أكثر اطمئناناً."
+   },
+   {
+    "h": "تعرّفوا على الأطباء",
+    "p": "سلسلة منشورات وستوريز مرتبة تقدم كل طبيب في فريقكم بأسلوب واحد."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن مرضاكم وطريقة الحجز اليوم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "تصميم لصفحة الحجز أو ريل لأحد العلاجات."
+   },
+   {
+    "h": "الإطلاق",
+    "p": "نشر الصفحة مع منشورات توجّه إليها."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "فيديوهات شرح ومنشورات للأطباء كل شهر."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك Community Dental Center. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across every post.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "أسلوب ثابت في كل منشور."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built to work on every touchpoint.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتعمل على كل نقطة تواصل."
+  }
+ ],
+ "kind": "client"
+}

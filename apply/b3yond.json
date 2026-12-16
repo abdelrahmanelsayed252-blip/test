@@ -1,0 +1,128 @@
+{
+ "slug": "b3yond",
+ "company": "B3YOND",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For B3YOND | Abdelrahman Elsayed",
+  "tag": "Prepared for B3YOND · Ghala and Maabela",
+  "eyebrow": "Collaboration · Gym content and website",
+  "h1": "Two clubs, five zones, <em>one look that moves.</em>",
+  "lead": "Hi B3YOND team, I'm Abdelrahman, a graphic and motion designer who also builds websites. With Maabela now open next to Ghala, I made this page with a few ideas to show everything inside both clubs.",
+  "why_title": "What I could do for B3YOND",
+  "why": [
+   {
+    "h": "A reel for every zone",
+    "p": "HYROX Performance Centre, Eleiko Lifting Zone, Run HIIT Box Studio, TRX and the Booty Builder Zone, each with its own short motion reel and the same energy."
+   },
+   {
+    "h": "Maabela launch visuals",
+    "p": "Key visuals, stories and ads that tell Al Seeb the new club is open, in Arabic and English."
+   },
+   {
+    "h": "A site that signs people up",
+    "p": "Class schedule, trainers and membership booking in one fast site. Your current footer still lists design agency services from the template, so a clean version would help."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on both clubs and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "One zone reel, or a Maabela launch visual."
+   },
+   {
+    "h": "Content kit",
+    "p": "Templates for classes, trainers and offers."
+   },
+   {
+    "h": "Steady rhythm",
+    "p": "New reels every week for both clubs."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is B3YOND. I saw your page.",
+  "mail_subject": "Collaboration idea for B3YOND"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ B3YOND · غلا والمعبيلة",
+  "eyebrow": "تعاون · محتوى وموقع للنادي",
+  "h1": "ناديان وخمس مناطق تدريب، <em>وأسلوب واحد نابض بالحركة.</em>",
+  "lead": "أهلاً فريق B3YOND، معكم عبدالرحمن، مصمم جرافيك وموشن وأنفذ المواقع أيضاً. مع افتتاح فرع المعبيلة إلى جانب غلا، جهزت لكم هذه الصفحة بأفكار تعرض كل ما في الناديين.",
+  "why_title": "ماذا أستطيع أن أقدم لـ B3YOND",
+  "why": [
+   {
+    "h": "ريل لكل منطقة تدريب",
+    "p": "مركز HYROX ومنطقة Eleiko لرفع الأثقال واستوديو Run HIIT Box ومنطقة TRX ومنطقة Booty Builder، لكل منها ريل موشن قصير بالطاقة نفسها."
+   },
+   {
+    "h": "صور إطلاق المعبيلة",
+    "p": "صور رئيسية وستوريز وإعلانات بالعربية والإنجليزية تخبر أهل السيب بأن النادي الجديد مفتوح."
+   },
+   {
+    "h": "موقع يسهّل الاشتراك",
+    "p": "جدول الحصص والمدربون وحجز العضوية في موقع واحد سريع. ما زال أسفل موقعكم الحالي يعرض خدمات وكالة تصميم من القالب، ونسخة مرتبة ستفيدكم."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الناديين ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل لإحدى المناطق أو صورة إطلاق للمعبيلة."
+   },
+   {
+    "h": "حزمة المحتوى",
+    "p": "قوالب للحصص والمدربين والعروض."
+   },
+   {
+    "h": "إيقاع ثابت",
+    "p": "ريلز جديدة كل أسبوع للناديين."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك B3YOND. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

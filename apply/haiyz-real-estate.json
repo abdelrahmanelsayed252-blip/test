@@ -1,0 +1,127 @@
+{
+ "slug": "haiyz-real-estate",
+ "company": "Haiyz Real Estate",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Haiyz Real Estate | Content Creator, Abdelrahman Elsayed",
+  "tag": "Prepared for Haiyz Real Estate · Muscat",
+  "eyebrow": "Application · Content Creator",
+  "h1": "People buy the life inside, <em>then the property.</em>",
+  "lead": "Hi Haiyz team, I'm Abdelrahman, a graphic and motion designer and AI content creator with 6+ years of work for Gulf brands. Your Content Creator ad asks for work samples, so I put the ones closest to real estate on this page.",
+  "why_title": "What I'd bring to Haiyz",
+  "why": [
+   {
+    "h": "Property content with a story",
+    "p": "Reels, posts and stories about the morning light, the neighbourhood and the family life in a home, like my villa launch key visual."
+   },
+   {
+    "h": "AI scenes and video",
+    "p": "Lifestyle scenes built from your photos or renders, and AI video in Arabic. I made an AI podcast host for a real estate exhibition (Siredo 2026)."
+   },
+   {
+    "h": "From idea to finished post",
+    "p": "I write the idea, design it, animate it in After Effects and edit in Premiere, so content does not wait for several people."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Listen",
+    "p": "Learn your properties, your buyers and your tone."
+   },
+   {
+    "h": "Set the look",
+    "p": "One style for listings, reels and stories."
+   },
+   {
+    "h": "Publish",
+    "p": "A weekly plan in Arabic and English."
+   },
+   {
+    "h": "Improve",
+    "p": "Look at what brings enquiries and do more of it."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Haiyz Real Estate. I saw your page.",
+  "mail_subject": "Haiyz Real Estate - Content Creator"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ حيز العقارية · مسقط",
+  "eyebrow": "طلب توظيف · صانع محتوى",
+  "h1": "يختار الناس الحياة في المكان، <em>ثم العقار.</em>",
+  "lead": "أهلاً فريق حيز العقارية، معكم عبدالرحمن، مصمم جرافيك وموشن وصانع محتوى بالذكاء الاصطناعي بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية. طلب إعلانكم عن صانع محتوى نماذج من الأعمال، فجمعت لكم في هذه الصفحة الأقرب إلى العقار.",
+  "why_title": "ماذا أضيف لـ حيز العقارية",
+  "why": [
+   {
+    "h": "محتوى عقاري له حكاية",
+    "p": "ريلز ومنشورات وستوريز عن ضوء الصباح والحي وحياة العائلة في البيت، مثل الصورة الرئيسية التي صممتها لإطلاق فيلا."
+   },
+   {
+    "h": "مشاهد وفيديو بالذكاء الاصطناعي",
+    "p": "مشاهد حياة من صوركم أو رندراتكم، وفيديوهات بالعربية. صممت مقدّم بودكاست بالذكاء الاصطناعي لمعرض عقاري (سيريدو 2026)."
+   },
+   {
+    "h": "من الفكرة إلى المنشور الجاهز",
+    "p": "أكتب الفكرة وأصممها وأحركها على أفتر إفكتس وأمنتجها على بريمير، فلا ينتظر المحتوى عدة أشخاص."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الاستماع",
+    "p": "أتعرف على عقاراتكم وعملائكم وأسلوبكم."
+   },
+   {
+    "h": "تحديد الشكل",
+    "p": "أسلوب واحد للعروض والريلز والستوريز."
+   },
+   {
+    "h": "النشر",
+    "p": "خطة أسبوعية بالعربية والإنجليزية."
+   },
+   {
+    "h": "التطوير",
+    "p": "ننظر إلى ما يجلب الاستفسارات ونزيد منه."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك حيز العقارية. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ]
+}

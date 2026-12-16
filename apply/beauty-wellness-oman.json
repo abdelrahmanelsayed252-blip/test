@@ -1,0 +1,128 @@
+{
+ "slug": "beauty-wellness-oman",
+ "company": "Beauty & Wellness Oman",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Beauty & Wellness Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for Beauty & Wellness Oman",
+  "eyebrow": "Collaboration · Product visuals",
+  "h1": "K-beauty routines, <em>made for Oman's weather.</em>",
+  "lead": "Hi Beauty & Wellness team, I'm Abdelrahman, a graphic and motion designer who makes AI product visuals for Gulf brands. Your blog already writes about skincare in Oman's climate, so I made this page with a few ideas to turn that into content people save and shop from.",
+  "why_title": "What I could do for Beauty & Wellness Oman",
+  "why": [
+   {
+    "h": "One look for many brands",
+    "p": "CeraVe, COSRX, Anua, Beauty of Joseon and more sit side by side in your store. Scenes in one clean style make it feel like one shop."
+   },
+   {
+    "h": "Routine reels",
+    "p": "Short Arabic and English videos: a morning routine for Muscat humidity, how to layer a serum, which sunscreen to pick."
+   },
+   {
+    "h": "Answers without the wait",
+    "p": "Your site already offers help choosing a product on WhatsApp. A simple routine finder page or an AI agent could guide them first and leave your team the orders."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on best sellers and the questions you hear most."
+   },
+   {
+    "h": "A first sample",
+    "p": "One routine reel or a set of product scenes."
+   },
+   {
+    "h": "Content plan",
+    "p": "Reels, posts and offer designs in one look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what sells and make more of it."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Beauty & Wellness Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for Beauty & Wellness Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ Beauty & Wellness Oman",
+  "eyebrow": "تعاون · صور المنتجات",
+  "h1": "روتين العناية الكوري، <em>لأجواء عُمان.</em>",
+  "lead": "أهلاً فريق Beauty & Wellness، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صور منتجات بالذكاء الاصطناعي لعلامات تجارية خليجية. تكتب مدونتكم عن العناية بالبشرة في مناخ عُمان، فجهزت لكم هذه الصفحة بأفكار تحول ذلك إلى محتوى يحفظه الناس ويتسوقون منه.",
+  "why_title": "ماذا أستطيع أن أقدم لكم",
+  "why": [
+   {
+    "h": "أسلوب واحد لعلامات كثيرة",
+    "p": "تجتمع في متجركم CeraVe وCOSRX وAnua وBeauty of Joseon وغيرها. مشاهد بأسلوب واحد نظيف تجعل المتجر متناسقاً."
+   },
+   {
+    "h": "ريلز لروتين العناية",
+    "p": "فيديوهات قصيرة بالعربية والإنجليزية: روتين صباحي لرطوبة مسقط، وطريقة استخدام السيروم، واختيار واقي الشمس المناسب."
+   },
+   {
+    "h": "إجابات دون انتظار",
+    "p": "يقدم موقعكم المساعدة في اختيار المنتج عبر واتساب. صفحة بسيطة لاختيار الروتين أو مساعد بالذكاء الاصطناعي يرشدهم أولاً ويترك لفريقكم الطلبات."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الأكثر مبيعاً والأسئلة المتكررة."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل روتين واحد أو مجموعة مشاهد للمنتجات."
+   },
+   {
+    "h": "خطة محتوى",
+    "p": "ريلز ومنشورات وتصاميم عروض بأسلوب واحد."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما يبيع ونزيد منه."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك Beauty & Wellness Oman. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "A full brand identity, from logo to applications.",
+   "ar_title": "هوية · Gamela",
+   "ar_cap": "هوية بصرية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  }
+ ],
+ "kind": "client"
+}

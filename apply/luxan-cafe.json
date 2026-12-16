@@ -1,0 +1,128 @@
+{
+ "slug": "luxan-cafe",
+ "company": "Luxan Café",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Luxan Café | Abdelrahman Elsayed",
+  "tag": "Prepared for Luxan Café · Muscat",
+  "eyebrow": "Collaboration · Café content",
+  "h1": "The waves are at your door. <em>Put them on the feed.</em>",
+  "lead": "Hi Luxan team, I'm Abdelrahman, a graphic and motion designer who works in-house for a coffee brand. Your site says \"feel the rhythm of the waves right under your feet\", so I made this page with a few ideas to bring that feeling to your menu and social pages.",
+  "why_title": "What I could do for Luxan",
+  "why": [
+   {
+    "h": "Croissant and coffee scenes",
+    "p": "AI product scenes of your croissants, fresh bread and specialty coffee by the water, finished by hand so they look designed."
+   },
+   {
+    "h": "Sunrise to midnight reels",
+    "p": "You are open from 8 AM to midnight. Short reels can follow the day, from breakfast and fresh juice to dessert by the sea at night."
+   },
+   {
+    "h": "A menu page that sells",
+    "p": "A fast Arabic and English page with the full menu, clear photos and table booking in one tap. I built the website of Pancakes Coffee the same way."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your guests, busy hours and best sellers."
+   },
+   {
+    "h": "A first sample",
+    "p": "One reel or a few scenes around your croissants and coffee."
+   },
+   {
+    "h": "Menu and social kit",
+    "p": "Menu page, posts and stories in one look."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New visuals for each season and new item."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Luxan Café. I saw your page.",
+  "mail_subject": "Collaboration idea for Luxan Café"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ لوكسان كافيه · مسقط",
+  "eyebrow": "تعاون · محتوى للمقهى",
+  "h1": "الأمواج عند بابكم، <em>فلتظهر في صفحاتكم.</em>",
+  "lead": "أهلاً فريق لوكسان، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل ضمن فريق علامة قهوة. يتحدث موقعكم عن إيقاع الأمواج تحت الأقدام، فجهزت لكم هذه الصفحة بأفكار تنقل هذا الإحساس إلى قائمتكم وصفحاتكم.",
+  "why_title": "ماذا أستطيع أن أقدم لـ لوكسان",
+  "why": [
+   {
+    "h": "مشاهد للكرواسون والقهوة",
+    "p": "مشاهد منتجات بالذكاء الاصطناعي للكرواسون والخبز الطازج والقهوة المختصة بجانب الماء، مع لمسات يدوية لتظهر مصممة باحتراف."
+   },
+   {
+    "h": "ريلز من الصباح إلى منتصف الليل",
+    "p": "أبوابكم مفتوحة من 8 صباحاً حتى منتصف الليل. ريلز قصيرة ترافق اليوم، من الفطور والعصائر الطازجة إلى الحلى بجانب البحر ليلاً."
+   },
+   {
+    "h": "صفحة قائمة تشجع على الطلب",
+    "p": "صفحة سريعة بالعربية والإنجليزية تضم القائمة كاملة وصوراً واضحة وحجز طاولة بلمسة واحدة. صممت ونفذت موقع Pancakes Coffee بالطريقة نفسها."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن ضيوفكم وأوقات الازدحام والأصناف الأكثر طلباً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل واحد أو عدة مشاهد للكرواسون والقهوة."
+   },
+   {
+    "h": "القائمة والسوشيال",
+    "p": "صفحة القائمة والمنشورات والستوريز بأسلوب واحد."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "صور جديدة لكل موسم ولكل صنف جديد."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك لوكسان كافيه. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}

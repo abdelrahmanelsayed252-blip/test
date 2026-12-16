@@ -1,0 +1,127 @@
+{
+ "slug": "sunvolt",
+ "company": "SUNVOLT",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For SUNVOLT | Marketing and content, Abdelrahman Elsayed",
+  "tag": "Prepared for SUNVOLT · Muscat",
+  "eyebrow": "Application · Marketing Employee, social media and content",
+  "h1": "One person for the idea, <em>the design and the video.</em>",
+  "lead": "Hi SUNVOLT team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for Gulf brands. Your marketing ad asks for someone to run the social accounts and produce the content and campaigns, so I made this page to show how I'd do the content side.",
+  "why_title": "What I'd bring to SUNVOLT",
+  "why": [
+   {
+    "h": "Social accounts with one look",
+    "p": "Posts, stories and reels in Arabic and English that people recognise as SUNVOLT at a glance."
+   },
+   {
+    "h": "Campaigns from one idea",
+    "p": "A key visual carried across posts, stories and ads, like my delivery campaign and Saudi National Day visuals."
+   },
+   {
+    "h": "Explainer videos",
+    "p": "Short motion and AI videos that make a product or service easy to understand, such as the talking-character ads I made in Gulf dialect for a Saudi financing company."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Listen",
+    "p": "Learn what you sell and what customers ask."
+   },
+   {
+    "h": "Set the look",
+    "p": "Templates for posts, stories and offers."
+   },
+   {
+    "h": "Publish",
+    "p": "A monthly content plan and one campaign."
+   },
+   {
+    "h": "Review",
+    "p": "Check what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is SUNVOLT. I saw your page.",
+  "mail_subject": "SUNVOLT - Marketing Employee"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ SUNVOLT · مسقط",
+  "eyebrow": "طلب توظيف · موظف تسويق، سوشيال ومحتوى",
+  "h1": "شخص واحد للفكرة <em>والتصميم والفيديو.</em>",
+  "lead": "أهلاً فريق SUNVOLT، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية. يطلب إعلانكم شخصاً يدير حسابات التواصل وينتج المحتوى والحملات، فجهزت لكم هذه الصفحة لأعرض كيف سأعمل على جانب المحتوى.",
+  "why_title": "ماذا أضيف لـ SUNVOLT",
+  "why": [
+   {
+    "h": "حسابات بأسلوب واحد",
+    "p": "منشورات وستوريز وريلز بالعربية والإنجليزية يتعرف منها الناس على SUNVOLT من النظرة الأولى."
+   },
+   {
+    "h": "حملات من فكرة واحدة",
+    "p": "صورة رئيسية تمتد عبر المنشورات والستوريز والإعلانات، مثل حملة التوصيل وتصاميم اليوم الوطني السعودي."
+   },
+   {
+    "h": "فيديوهات توضيحية",
+    "p": "فيديوهات موشن وذكاء اصطناعي قصيرة تسهّل فهم المنتج أو الخدمة، مثل إعلانات الشخصيات المتحدثة باللهجة الخليجية التي أنتجتها لشركة تمويل سعودية."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الاستماع",
+    "p": "أتعرف على ما تبيعونه وما يسأل عنه العملاء."
+   },
+   {
+    "h": "تحديد الشكل",
+    "p": "قوالب للمنشورات والستوريز والعروض."
+   },
+   {
+    "h": "النشر",
+    "p": "خطة محتوى شهرية وحملة واحدة."
+   },
+   {
+    "h": "المراجعة",
+    "p": "مراجعة ما نجح والتعديل عليه."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك SUNVOLT. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ]
+}
