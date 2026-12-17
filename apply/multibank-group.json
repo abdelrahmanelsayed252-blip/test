@@ -1,0 +1,127 @@
+{
+ "slug": "multibank-group",
+ "company": "MultiBank Group",
+ "default_lang": "en",
+ "country_en": "the UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For MultiBank Group | AI Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for MultiBank Group · Dubai",
+  "eyebrow": "Application · AI Graphic Designer",
+  "h1": "AI visuals with <em>a designer's eye on every one.</em>",
+  "lead": "Hi MultiBank Group team, I'm Abdelrahman, a graphic designer with 6+ years of Gulf brand work who uses AI tools every day. Your AI Graphic Designer ad asks for generative visuals that stay on brand in financial services, so I made this page for you.",
+  "why_title": "What I'd bring to MultiBank Group",
+  "why": [
+   {
+    "h": "Work for a financing company",
+    "p": "Talking-character video ads in Gulf dialect for a Saudi financing company, made with AI from start to finish."
+   },
+   {
+    "h": "The tools in your ad",
+    "p": "Midjourney, Firefly, Flux Kontext and Magnific alongside Photoshop, Illustrator and InDesign, for social, banners, print and infographics."
+   },
+   {
+    "h": "A repeatable look",
+    "p": "Prompts and style references saved per campaign, with hand retouching and a check on every number, logo and claim before it goes out."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Learn the rules",
+    "p": "Brand guidelines, legal wording and what AI may not show."
+   },
+   {
+    "h": "Build the library",
+    "p": "Prompts and style references for the main topics."
+   },
+   {
+    "h": "Produce",
+    "p": "Social, banners and print from one approved look."
+   },
+   {
+    "h": "Extend",
+    "p": "Motion and AI video versions of the visuals that work."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is MultiBank Group. I saw your page.",
+  "mail_subject": "MultiBank Group - AI Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ MultiBank Group · دبي",
+  "eyebrow": "طلب توظيف · مصمم جرافيك بالذكاء الاصطناعي",
+  "h1": "صور بالذكاء الاصطناعي <em>بعين مصمم على كل تفصيلة.</em>",
+  "lead": "أهلاً فريق MultiBank Group، معكم عبدالرحمن، مصمم جرافيك بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية وأستخدم أدوات الذكاء الاصطناعي يومياً. يطلب إعلانكم صوراً توليدية تلتزم بالهوية في قطاع الخدمات المالية، فجهزت لكم هذه الصفحة.",
+  "why_title": "ماذا أضيف إلى MultiBank Group",
+  "why": [
+   {
+    "h": "أعمال لشركة تمويل",
+    "p": "إعلانات فيديو بشخصيات متحدثة باللهجة الخليجية لشركة تمويل سعودية، منفذة بالذكاء الاصطناعي من البداية إلى النهاية."
+   },
+   {
+    "h": "الأدوات المذكورة في إعلانكم",
+    "p": "ميدجورني وفايرفلاي وFlux Kontext وMagnific مع فوتوشوب وإليستريتور وإنديزاين، للسوشيال والبانرات والمطبوعات والإنفوجرافيك."
+   },
+   {
+    "h": "أسلوب قابل للتكرار",
+    "p": "أوامر ومراجع أسلوب محفوظة لكل حملة، مع معالجة يدوية ومراجعة كل رقم وشعار وعبارة قبل النشر."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "فهم الضوابط",
+    "p": "دليل الهوية والصياغة القانونية وما لا يصح أن يظهره الذكاء الاصطناعي."
+   },
+   {
+    "h": "بناء المكتبة",
+    "p": "أوامر ومراجع أسلوب للمواضيع الرئيسية."
+   },
+   {
+    "h": "الإنتاج",
+    "p": "سوشيال وبانرات ومطبوعات من أسلوب واحد معتمد."
+   },
+   {
+    "h": "التوسع",
+    "p": "نسخ موشن وفيديو من التصاميم الناجحة."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك MultiBank Group. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-saba",
+   "en_title": "AI talking character · Saudi financing company",
+   "en_cap": "A character that explains the offer in Gulf dialect.",
+   "ar_title": "شخصية متحدثة بالذكاء الاصطناعي · شركة تمويل سعودية",
+   "ar_cap": "شخصية تشرح العرض باللهجة الخليجية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  }
+ ]
+}

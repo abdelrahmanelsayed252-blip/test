@@ -1,0 +1,127 @@
+{
+ "slug": "delano-dubai",
+ "company": "Delano Dubai",
+ "default_lang": "en",
+ "country_en": "the UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For Delano Dubai | Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for Delano Dubai · Dubai",
+  "eyebrow": "Application · Graphic Designer",
+  "h1": "From the first post <em>to the sign at the door.</em>",
+  "lead": "Hi Delano Dubai team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for Gulf brands. Your ad covers social posts, brochures, event signage and gifting for the hotel on Bluewaters, so I made this page to show how I'd keep them all in one look.",
+  "why_title": "What I'd bring to Delano Dubai",
+  "why": [
+   {
+    "h": "One look across every piece",
+    "p": "A key visual carried from digital ads to flyers, newsletters and signage, like my delivery campaign and Saudi National Day work."
+   },
+   {
+    "h": "Food and drink visuals",
+    "p": "In-house at Pancakes Coffee I design the social content and make AI product scenes, each in under an hour."
+   },
+   {
+    "h": "AI with restraint",
+    "p": "AI tools for ideas and scenes, finished by hand in Photoshop so the result stays within the brand guidelines."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Absorb the brand",
+    "p": "Guidelines, past campaigns and the events calendar."
+   },
+   {
+    "h": "Tidy the templates",
+    "p": "Social, newsletter, flyer and signage files ready to reuse."
+   },
+   {
+    "h": "Run an event",
+    "p": "One event designed from the first post to the sign."
+   },
+   {
+    "h": "Review",
+    "p": "With the Marketing Manager, what to keep and what to change."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Delano Dubai. I saw your page.",
+  "mail_subject": "Delano Dubai - Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ Delano Dubai · دبي",
+  "eyebrow": "طلب توظيف · مصمم جرافيك",
+  "h1": "من أول منشور <em>إلى اللوحة عند المدخل.</em>",
+  "lead": "أهلاً فريق Delano Dubai، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية. يشمل إعلانكم منشورات السوشيال والبروشورات ولوحات الفعاليات والهدايا للفندق في بلوواترز، فجهزت لكم هذه الصفحة لأعرض كيف أحافظ على أسلوب واحد بينها.",
+  "why_title": "ماذا أضيف إلى Delano Dubai",
+  "why": [
+   {
+    "h": "أسلوب واحد لكل القطع",
+    "p": "صورة رئيسية تمتد من الإعلانات الرقمية إلى الفلايرات والنشرات واللوحات، مثل حملة التوصيل وتصاميم اليوم الوطني السعودي."
+   },
+   {
+    "h": "صور الطعام والمشروبات",
+    "p": "ضمن فريق Pancakes Coffee أصمم محتوى السوشيال وأنتج مشاهد منتجات بالذكاء الاصطناعي، كل مشهد في أقل من ساعة."
+   },
+   {
+    "h": "ذكاء اصطناعي بحساب",
+    "p": "أدوات الذكاء الاصطناعي للأفكار والمشاهد، مع إكمال يدوي في فوتوشوب لتبقى النتيجة ضمن دليل الهوية."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "فهم العلامة",
+    "p": "دليل الهوية والحملات السابقة وتقويم الفعاليات."
+   },
+   {
+    "h": "ترتيب القوالب",
+    "p": "ملفات السوشيال والنشرة والفلاير واللوحات جاهزة لإعادة الاستخدام."
+   },
+   {
+    "h": "تنفيذ فعالية",
+    "p": "فعالية واحدة من أول منشور إلى اللوحة."
+   },
+   {
+    "h": "المراجعة",
+    "p": "مع مدير التسويق: ما نبقيه وما نغيّره."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك Delano Dubai. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One clear message, made for the feed.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "رسالة واحدة واضحة مصممة للسوشيال."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scenes · Pancakes Coffee",
+   "en_cap": "Each scene made in under an hour.",
+   "ar_title": "مشاهد منتجات بالذكاء الاصطناعي · بانكيكس كوفي",
+   "ar_cap": "كل مشهد جاهز في أقل من ساعة."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across every post.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "أسلوب ثابت في كل منشور."
+  }
+ ]
+}

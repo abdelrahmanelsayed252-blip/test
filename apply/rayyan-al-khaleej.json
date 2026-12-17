@@ -1,0 +1,128 @@
+{
+ "slug": "rayyan-al-khaleej",
+ "company": "Rayyan Al Khaleej",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Rayyan Al Khaleej | Abdelrahman Elsayed",
+  "tag": "Prepared for Rayyan Al Khaleej",
+  "eyebrow": "Collaboration · Visual content and web",
+  "h1": "Sohar's beach road, <em>served on a screen.</em>",
+  "lead": "Hi Rayyan Al Khaleej team, I'm Abdelrahman, a graphic and motion designer who makes AI food scenes and builds websites. Your restaurant and coffee shop on Suwaihra Beach Road promises good food and good mood, so I made this page with ideas to show both online.",
+  "why_title": "What I could do for Rayyan Al Khaleej",
+  "why": [
+   {
+    "h": "A menu people can read on a phone",
+    "p": "Your menu is online as pictures. A fast Arabic and English menu page would let guests read, choose and message you from one screen."
+   },
+   {
+    "h": "Dishes in their own scene",
+    "p": "Your dishes and coffee in warm, appetising scenes made with AI and finished by hand, each one in under an hour."
+   },
+   {
+    "h": "Reels for the evening crowd",
+    "p": "Short videos that move from a full table to coffee by the beach road, ready for stories."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Start with the menu, because guests open it first.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on your best sellers and busy hours."
+   },
+   {
+    "h": "Three dishes",
+    "p": "I make scenes for three dishes you choose."
+   },
+   {
+    "h": "The menu page",
+    "p": "We turn the picture menu into a real page in two languages."
+   },
+   {
+    "h": "Weekly content",
+    "p": "Posts and reels in the same look."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Rayyan Al Khaleej. I saw your page.",
+  "mail_subject": "Collaboration idea for Rayyan Al Khaleej"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ ريان الخليج",
+  "eyebrow": "تعاون · محتوى بصري ومواقع",
+  "h1": "شارع البحر في صحار، <em>على شاشة كل ضيف.</em>",
+  "lead": "أهلاً فريق ريان الخليج، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد طعام بالذكاء الاصطناعي وأبني المواقع. مطعمكم ومقهاكم على شارع البحر في صحار يعد ضيوفه بطعام طيب ومزاج طيب، فجهزت لكم هذه الصفحة بأفكار تنقل الاثنين إلى الشاشة.",
+  "why_title": "ماذا أستطيع أن أقدم لـ ريان الخليج",
+  "why": [
+   {
+    "h": "قائمة سهلة القراءة على الهاتف",
+    "p": "قائمتكم منشورة كصور. صفحة قائمة سريعة بالعربية والإنجليزية تتيح للضيف أن يقرأ ويختار ويراسلكم من شاشة واحدة."
+   },
+   {
+    "h": "أطباق في مشاهد خاصة بها",
+    "p": "أطباقكم وقهوتكم في مشاهد دافئة وشهية بالذكاء الاصطناعي ومكتملة يدوياً، كل مشهد في أقل من ساعة."
+   },
+   {
+    "h": "ريلز لضيوف المساء",
+    "p": "فيديوهات قصيرة تنتقل من المائدة العامرة إلى القهوة قرب البحر، جاهزة للستوريز."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "نبدأ بالقائمة، فهي أول ما يفتحه الضيف.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن أكثر الأطباق طلباً وأوقات الازدحام."
+   },
+   {
+    "h": "ثلاثة أطباق",
+    "p": "أجهز مشاهد لثلاثة أطباق تختارونها."
+   },
+   {
+    "h": "صفحة القائمة",
+    "p": "نحول القائمة المصورة إلى صفحة حقيقية بلغتين."
+   },
+   {
+    "h": "محتوى أسبوعي",
+    "p": "منشورات وريلز بالأسلوب نفسه."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك ريان الخليج. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scenes · Pancakes Coffee",
+   "en_cap": "Each scene made in under an hour.",
+   "ar_title": "مشاهد منتجات بالذكاء الاصطناعي · بانكيكس كوفي",
+   "ar_cap": "كل مشهد جاهز في أقل من ساعة."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One clear message, made for the feed.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "رسالة واحدة واضحة مصممة للسوشيال."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ],
+ "kind": "client"
+}

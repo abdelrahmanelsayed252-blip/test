@@ -1,0 +1,127 @@
+{
+ "slug": "zion-tech",
+ "company": "Zion Tech",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Zion Tech | Website Developer, Abdelrahman Elsayed",
+  "tag": "Prepared for Zion Tech · Oman",
+  "eyebrow": "Application · Website Developer",
+  "h1": "Designed, built <em>and already online.</em>",
+  "lead": "Hi Zion Tech team, I'm Abdelrahman, a designer with 6+ years of work for Gulf brands who also builds the websites and apps he designs. Your ad asks for a portfolio and for the user requirements behind each project, so this page shows both.",
+  "why_title": "What I'd bring to Zion Tech",
+  "why": [
+   {
+    "h": "Pancakes Coffee website",
+    "p": "The need: a coffee brand that customers can browse in Arabic or English from a phone. I designed and built a fast bilingual site, and it is online."
+   },
+   {
+    "h": "Pancakes Hub",
+    "p": "The need: attendance, shifts and daily reports in one place. I built a staff app, now approved for 5 branches."
+   },
+   {
+    "h": "flipd, an order pager",
+    "p": "The need: customers should know when their order is ready without standing at the counter. They scan a QR code and their own phone rings. It is in pilot now."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "From the requirement to a page people can use.",
+  "steps": [
+   {
+    "h": "Requirements",
+    "p": "Who uses it, what they need to do and on which device."
+   },
+   {
+    "h": "Design",
+    "p": "Screens in Arabic and English, agreed before any code."
+   },
+   {
+    "h": "Build",
+    "p": "I build with AI-assisted tools such as Claude Code and test on real phones."
+   },
+   {
+    "h": "Handover",
+    "p": "A live version, then fixes based on how people use it."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Zion Tech. I saw your page.",
+  "mail_subject": "Zion Tech - Website Developer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ زيون تك · عُمان",
+  "eyebrow": "طلب توظيف · مطور مواقع إلكترونية",
+  "h1": "مصمم ومبني <em>ومنشور بالفعل.</em>",
+  "lead": "أهلاً فريق زيون تك، معكم عبدالرحمن، مصمم بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية، وأبني المواقع والتطبيقات التي أصممها. يطلب إعلانكم معرض أعمال وشرحاً لمتطلبات المستخدم في كل مشروع، وهذه الصفحة تعرض الاثنين.",
+  "why_title": "ماذا أضيف إلى زيون تك",
+  "why": [
+   {
+    "h": "موقع Pancakes Coffee",
+    "p": "الحاجة: علامة قهوة يتصفحها العملاء بالعربية أو الإنجليزية من الهاتف. صممت وبنيت موقعاً سريعاً بلغتين، وهو منشور الآن."
+   },
+   {
+    "h": "تطبيق Pancakes Hub",
+    "p": "الحاجة: الحضور والورديات والتقارير اليومية في مكان واحد. بنيت تطبيقاً للموظفين، وهو معتمد الآن لخمسة فروع."
+   },
+   {
+    "h": "منبّه الطلبات flipd",
+    "p": "الحاجة: أن يعرف العميل جاهزية طلبه من دون الوقوف أمام الكاونتر. يمسح رمز QR فيرن هاتفه. المشروع في مرحلة التجربة حالياً."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "من المتطلبات إلى صفحة يستخدمها الناس.",
+  "steps": [
+   {
+    "h": "المتطلبات",
+    "p": "من المستخدم وماذا يحتاج وعلى أي جهاز."
+   },
+   {
+    "h": "التصميم",
+    "p": "شاشات بالعربية والإنجليزية نتفق عليها قبل البرمجة."
+   },
+   {
+    "h": "البناء",
+    "p": "أبني بأدوات مدعومة بالذكاء الاصطناعي مثل Claude Code وأختبر على هواتف حقيقية."
+   },
+   {
+    "h": "التسليم",
+    "p": "نسخة منشورة، ثم تحسينات حسب استخدام الناس."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك زيون تك. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scenes · Pancakes Coffee",
+   "en_cap": "Each scene made in under an hour.",
+   "ar_title": "مشاهد منتجات بالذكاء الاصطناعي · بانكيكس كوفي",
+   "ar_cap": "كل مشهد جاهز في أقل من ساعة."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built to work on every touchpoint.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتعمل على كل نقطة تواصل."
+  }
+ ]
+}

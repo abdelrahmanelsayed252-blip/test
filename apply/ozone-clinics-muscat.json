@@ -1,0 +1,128 @@
+{
+ "slug": "ozone-clinics-muscat",
+ "company": "Ozone Clinics",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Ozone Clinics | Abdelrahman Elsayed",
+  "tag": "Prepared for Ozone Clinics",
+  "eyebrow": "Collaboration · Visual content and web",
+  "h1": "Two branches, <em>one calm first impression.</em>",
+  "lead": "Hi Ozone Clinics team, I'm Abdelrahman, a graphic and motion designer who also builds websites. You cover hair transplant, laser, dental and more in Azaiba and Mobella, and the first consultation is free, so I made this page with ideas to make that easier to see and book.",
+  "why_title": "What I could do for Ozone Clinics",
+  "why": [
+   {
+    "h": "A refreshed website",
+    "p": "The counters on your homepage still show 0. A tidy Arabic and English site could show your real numbers, both branches and every department."
+   },
+   {
+    "h": "A free-consultation page",
+    "p": "The patient picks the branch, the department and a time, and the request arrives ready on WhatsApp."
+   },
+   {
+    "h": "Videos that answer questions",
+    "p": "Short clips on hair transplant, laser and braces: the steps, the visits and what to ask, reviewed by your doctors."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "The consultation page first, because it is your easiest offer.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on which departments need more bookings."
+   },
+   {
+    "h": "The booking page",
+    "p": "One page for the free consultation, for both branches."
+   },
+   {
+    "h": "The content",
+    "p": "Videos and posts that send people to it."
+   },
+   {
+    "h": "Review",
+    "p": "We look at the requests and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Ozone Clinics. I saw your page.",
+  "mail_subject": "Collaboration idea for Ozone Clinics"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ عيادات أوزون",
+  "eyebrow": "تعاون · محتوى بصري ومواقع",
+  "h1": "فرعان، <em>وانطباع أول مريح.</em>",
+  "lead": "أهلاً فريق عيادات أوزون، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع أيضاً. تقدمون زراعة الشعر والليزر والأسنان وغيرها في العذيبة والمعبيلة، والاستشارة الأولى مجانية، فجهزت لكم هذه الصفحة بأفكار تسهّل الوصول إليها وحجزها.",
+  "why_title": "ماذا أستطيع أن أقدم لـ عيادات أوزون",
+  "why": [
+   {
+    "h": "موقع محدّث",
+    "p": "ما زالت العدادات في صفحتكم الرئيسية تعرض الرقم 0. موقع مرتب بالعربية والإنجليزية يعرض أرقامكم الحقيقية والفرعين وكل الأقسام."
+   },
+   {
+    "h": "صفحة للاستشارة المجانية",
+    "p": "يختار المريض الفرع والقسم والوقت، ويصل الطلب جاهزاً على واتساب."
+   },
+   {
+    "h": "فيديوهات تجيب عن الأسئلة",
+    "p": "مقاطع قصيرة عن زراعة الشعر والليزر والتقويم: الخطوات والزيارات وما ينبغي السؤال عنه، بمراجعة أطبائكم."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "نبدأ بصفحة الاستشارة، فهي أسهل عروضكم.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الأقسام التي تحتاج إلى حجوزات أكثر."
+   },
+   {
+    "h": "صفحة الحجز",
+    "p": "صفحة واحدة للاستشارة المجانية للفرعين."
+   },
+   {
+    "h": "المحتوى",
+    "p": "فيديوهات ومنشورات توجه الناس إليها."
+   },
+   {
+    "h": "المراجعة",
+    "p": "نراجع الطلبات ونعدّل."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك عيادات أوزون. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-saba",
+   "en_title": "AI talking character · Saudi financing company",
+   "en_cap": "A character that explains the offer in Gulf dialect.",
+   "ar_title": "شخصية متحدثة بالذكاء الاصطناعي · شركة تمويل سعودية",
+   "ar_cap": "شخصية تشرح العرض باللهجة الخليجية."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

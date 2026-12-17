@@ -1,0 +1,128 @@
+{
+ "slug": "azura-clinic",
+ "company": "Azura Clinic",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Azura Clinic | Abdelrahman Elsayed",
+  "tag": "Prepared for Azura Clinic",
+  "eyebrow": "Collaboration · Visual content and video",
+  "h1": "Twenty-nine services, <em>one clear story each.</em>",
+  "lead": "Hi Azura Clinic team, I'm Abdelrahman, a graphic and motion designer who makes AI visuals and video for Gulf brands. Your site lists 29 services and 13 devices in Sarooj, from Profhilo to Fotona, so I made this page with ideas to help patients understand them.",
+  "why_title": "What I could do for Azura Clinic",
+  "why": [
+   {
+    "h": "Device and treatment explainers",
+    "p": "Short motion videos on what a skin booster or a laser device does and what a visit looks like, with no exaggerated promises."
+   },
+   {
+    "h": "A skincare look of your own",
+    "p": "Clean product-style scenes for PDRN, Jalupro and Profhilo posts, so the feed feels like Azura and not like supplier images."
+   },
+   {
+    "h": "An Arabic presenter",
+    "p": "An AI character that answers one common question per video, in clear Arabic or Gulf dialect."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One treatment first, reviewed by your doctors.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on the treatments you want to grow."
+   },
+   {
+    "h": "One explainer",
+    "p": "A single video, with the wording approved by your team."
+   },
+   {
+    "h": "A series",
+    "p": "The same format for the next treatments."
+   },
+   {
+    "h": "Review",
+    "p": "We check which topics bring the most questions."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Azura Clinic. I saw your page.",
+  "mail_subject": "Collaboration idea for Azura Clinic"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ عيادة أزورا",
+  "eyebrow": "تعاون · محتوى بصري وفيديو",
+  "h1": "تسع وعشرون خدمة، <em>ولكل منها قصة واضحة.</em>",
+  "lead": "أهلاً فريق عيادة أزورا، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. يعرض موقعكم 29 خدمة و13 جهازاً في الصاروج، من بروفايلو إلى فوتونا، فجهزت لكم هذه الصفحة بأفكار تساعد المرضى على فهمها.",
+  "why_title": "ماذا أستطيع أن أقدم لـ عيادة أزورا",
+  "why": [
+   {
+    "h": "شرح الأجهزة والعلاجات",
+    "p": "فيديوهات موشن قصيرة توضح عمل محفزات البشرة أو جهاز الليزر وكيف تسير الزيارة، من دون وعود مبالغ فيها."
+   },
+   {
+    "h": "أسلوب بصري خاص بكم",
+    "p": "مشاهد نظيفة لمنشورات PDRN وجالوبرو وبروفايلو، لتحمل صفحتكم طابع أزورا وليس صور الموردين."
+   },
+   {
+    "h": "مقدّم يتحدث العربية",
+    "p": "شخصية بالذكاء الاصطناعي تجيب عن سؤال شائع في كل فيديو، بالعربية الواضحة أو باللهجة الخليجية."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "علاج واحد أولاً، بمراجعة أطبائكم.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن العلاجات التي تريدون التركيز عليها."
+   },
+   {
+    "h": "فيديو توضيحي واحد",
+    "p": "فيديو واحد بصياغة يعتمدها فريقكم."
+   },
+   {
+    "h": "سلسلة",
+    "p": "الأسلوب نفسه للعلاجات التالية."
+   },
+   {
+    "h": "مراجعة",
+    "p": "نرى أي المواضيع يجلب أسئلة أكثر."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك عيادة أزورا. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI talking character · Saudi financing company",
+   "en_cap": "A character that explains the offer in Gulf dialect.",
+   "ar_title": "شخصية متحدثة بالذكاء الاصطناعي · شركة تمويل سعودية",
+   "ar_cap": "شخصية تشرح العرض باللهجة الخليجية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built to work on every touchpoint.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتعمل على كل نقطة تواصل."
+  }
+ ],
+ "kind": "client"
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "pulse-pilates-oman",
+ "company": "Pulse Pilates Oman",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Pulse Pilates Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for Pulse Pilates Oman",
+  "eyebrow": "Collaboration · Visual content and web",
+  "h1": "Six ways to move, <em>each one easy to choose.</em>",
+  "lead": "Hi Pulse Pilates team, I'm Abdelrahman, a graphic and motion designer who also builds websites and small apps. Between Reformer, Tower, Cadillac, Fit Jump, Barre and Yoga, a newcomer in Al Ghubrah has a lot to choose from, so I made this page with ideas to help them pick.",
+  "why_title": "What I could do for Pulse Pilates Oman",
+  "why": [
+   {
+    "h": "A reel for each class",
+    "p": "Twenty calm seconds per class: the equipment, the pace and who it suits, from Reformer Foundations to the Tower room."
+   },
+   {
+    "h": "A push for the intro offer",
+    "p": "Three classes for 31.5 OMR is an easy first step. One key visual carried across posts, stories and ads, in Arabic and English."
+   },
+   {
+    "h": "Café orders, ready after class",
+    "p": "You invite members to order ahead so it is ready when class ends. A small page on their own phone could ring the moment the order is ready, with no app to install."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One class first, then the rest.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on which classes need more people."
+   },
+   {
+    "h": "One class, one reel",
+    "p": "We pick a single class and I make its reel and stories."
+   },
+   {
+    "h": "The full set",
+    "p": "The same look for every class, plus the intro offer."
+   },
+   {
+    "h": "The café",
+    "p": "When it opens, we test the order-ready page with members."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Pulse Pilates Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for Pulse Pilates Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ بالس بيلاتس عُمان",
+  "eyebrow": "تعاون · محتوى بصري ومواقع",
+  "h1": "ست طرق للحركة، <em>واختيار أسهل لكل متدرب.</em>",
+  "lead": "أهلاً فريق بالس بيلاتس، معكم عبدالرحمن، مصمم جرافيك وموشن أبني أيضاً المواقع والتطبيقات الصغيرة. بين الريفورمر والتاور والكاديلاك وFit Jump والبار واليوغا، أمام المتدرب الجديد في الغبرة خيارات كثيرة، فجهزت لكم هذه الصفحة بأفكار تساعده على الاختيار.",
+  "why_title": "ماذا أستطيع أن أقدم لـ بالس بيلاتس عُمان",
+  "why": [
+   {
+    "h": "ريل لكل حصة",
+    "p": "عشرون ثانية هادئة لكل حصة: الجهاز والإيقاع ولمن تناسب، من أساسيات الريفورمر إلى غرفة التاور."
+   },
+   {
+    "h": "حملة للعرض التعريفي",
+    "p": "ثلاث حصص بـ 31.5 ريال عُماني بداية سهلة. صورة رئيسية واحدة تمتد عبر المنشورات والستوريز والإعلانات بالعربية والإنجليزية."
+   },
+   {
+    "h": "طلبات المقهى جاهزة بعد الحصة",
+    "p": "تدعون المشتركين إلى الطلب مسبقاً ليكون جاهزاً عند نهاية الحصة. صفحة صغيرة على هواتفهم تنبههم لحظة جاهزية الطلب، من دون تحميل تطبيق."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "حصة واحدة أولاً، ثم البقية.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الحصص التي تحتاج إلى مشتركين أكثر."
+   },
+   {
+    "h": "حصة واحدة وريل واحد",
+    "p": "نختار حصة واحدة وأجهز لها الريل والستوريز."
+   },
+   {
+    "h": "المجموعة كاملة",
+    "p": "الأسلوب نفسه لكل الحصص مع العرض التعريفي."
+   },
+   {
+    "h": "المقهى",
+    "p": "عند افتتاحه نجرب صفحة تنبيه الطلب مع المشتركين."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك بالس بيلاتس عُمان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built to work on every touchpoint.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتعمل على كل نقطة تواصل."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across every post.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "أسلوب ثابت في كل منشور."
+  }
+ ],
+ "kind": "client"
+}

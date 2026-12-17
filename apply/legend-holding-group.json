@@ -1,0 +1,127 @@
+{
+ "slug": "legend-holding-group",
+ "company": "Legend Holding Group",
+ "default_lang": "en",
+ "country_en": "the UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For Legend Holding Group | Senior Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for Legend Holding Group · Dubai",
+  "eyebrow": "Application · Senior Graphic Designer",
+  "h1": "One group, many companies, <em>one standard of design.</em>",
+  "lead": "Hi Legend Holding Group team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for 20+ brands. Your ad asks for branding, AI visuals, digital content and motion in one portfolio, so I put the closest pieces on this page.",
+  "why_title": "What I'd bring to Legend Holding Group",
+  "why": [
+   {
+    "h": "Branding",
+    "p": "Full identities for Gamela, CARLY, IVY and Khayrat Al-Ahsa, from the mark to its applications, which is the discipline corporate profiles and proposals need."
+   },
+   {
+    "h": "AI visuals and compositing",
+    "p": "Midjourney, Firefly and Magnific with Photoshop compositing, like my villa launch and Saudi National Day key visuals."
+   },
+   {
+    "h": "Digital and motion",
+    "p": "Social campaigns in Arabic and English, plus reels and motion graphics in After Effects and Premiere."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "How I'd handle requests from several subsidiaries.",
+  "steps": [
+   {
+    "h": "Map the brands",
+    "p": "Collect each subsidiary's rules, files and deadlines."
+   },
+   {
+    "h": "Set the templates",
+    "p": "Profiles, proposals and presentations with a shared structure."
+   },
+   {
+    "h": "Deliver",
+    "p": "Daily requests by priority, print files prepared for suppliers."
+   },
+   {
+    "h": "Raise the bar",
+    "p": "AI visuals and motion for the launches that matter most."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Legend Holding Group. I saw your page.",
+  "mail_subject": "Legend Holding Group - Senior Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ Legend Holding Group · دبي",
+  "eyebrow": "طلب توظيف · مصمم جرافيك أول",
+  "h1": "مجموعة واحدة وشركات كثيرة، <em>ومستوى تصميم واحد.</em>",
+  "lead": "أهلاً فريق Legend Holding Group، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع أكثر من 20 علامة تجارية. يطلب إعلانكم الهوية وصور الذكاء الاصطناعي والمحتوى الرقمي والموشن في معرض أعمال واحد، فجمعت أقرب الأعمال في هذه الصفحة.",
+  "why_title": "ماذا أضيف إلى Legend Holding Group",
+  "why": [
+   {
+    "h": "الهوية البصرية",
+    "p": "هويات كاملة لـ Gamela وCARLY وIVY وخيرات الأحساء، من الشعار إلى التطبيقات، وهو الانضباط الذي تحتاجه ملفات الشركات والعروض."
+   },
+   {
+    "h": "صور بالذكاء الاصطناعي ودمج",
+    "p": "ميدجورني وفايرفلاي وMagnific مع الدمج في فوتوشوب، مثل تصاميم إطلاق الفيلا واليوم الوطني السعودي."
+   },
+   {
+    "h": "محتوى رقمي وموشن",
+    "p": "حملات سوشيال بالعربية والإنجليزية، وريلز وموشن جرافيك على أفتر إفكتس وبريمير."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "كيف سأتعامل مع طلبات شركات متعددة.",
+  "steps": [
+   {
+    "h": "حصر العلامات",
+    "p": "جمع قواعد كل شركة وملفاتها ومواعيدها."
+   },
+   {
+    "h": "إعداد القوالب",
+    "p": "ملفات تعريفية وعروض بهيكل مشترك."
+   },
+   {
+    "h": "التسليم",
+    "p": "طلبات يومية حسب الأولوية وملفات طباعة جاهزة للموردين."
+   },
+   {
+    "h": "رفع المستوى",
+    "p": "صور ذكاء اصطناعي وموشن لأهم الإطلاقات."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك Legend Holding Group. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A brand identity built for Gulf shelves and screens.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية مصممة للرفوف والشاشات الخليجية."
+  },
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "Logo, colours and type that work at every size.",
+   "ar_title": "هوية · جميلة",
+   "ar_cap": "شعار وألوان وخطوط تعمل بكل المقاسات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ]
+}

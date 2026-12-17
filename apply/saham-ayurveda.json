@@ -1,0 +1,128 @@
+{
+ "slug": "saham-ayurveda",
+ "company": "Saham Ayurveda Hospital",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Saham Ayurveda Hospital | Abdelrahman Elsayed",
+  "tag": "Prepared for Saham Ayurveda Hospital",
+  "eyebrow": "Collaboration · Visual content and web",
+  "h1": "An old practice, <em>explained in plain words.</em>",
+  "lead": "Hi Saham Ayurveda team, I'm Abdelrahman, a graphic and motion designer who also builds websites. You offer in-patient Ayurvedic care near Sohar and a clinic in Al Khuwair, with treatments many patients have never heard of, so I made this page with ideas to introduce them.",
+  "why_title": "What I could do for Saham Ayurveda Hospital",
+  "why": [
+   {
+    "h": "One short video per treatment",
+    "p": "What Abhyanga or Kashaya Dhara is, how a session goes and what to ask the doctor, in Arabic and English."
+   },
+   {
+    "h": "A finished website",
+    "p": "Some sections still show sample text, including the testimonials. I can complete the pages with your real facilities and real patient words."
+   },
+   {
+    "h": "A request page for both locations",
+    "p": "Patients choose the hospital or the Al Khuwair clinic, the treatment and a time, and the request reaches your team on WhatsApp."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "The website first, since patients check it before they call.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on what patients ask most."
+   },
+   {
+    "h": "Fix the open sections",
+    "p": "I list the unfinished parts and design their replacements."
+   },
+   {
+    "h": "First videos",
+    "p": "Two treatments explained, checked by your doctors."
+   },
+   {
+    "h": "Keep going",
+    "p": "A monthly set of videos and posts in one look."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Saham Ayurveda Hospital. I saw your page.",
+  "mail_subject": "Collaboration idea for Saham Ayurveda Hospital"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مستشفى صحم للأيورفيدا",
+  "eyebrow": "تعاون · محتوى بصري ومواقع",
+  "h1": "علاج عريق <em>بشرح واضح وبسيط.</em>",
+  "lead": "أهلاً فريق مستشفى صحم للأيورفيدا، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع أيضاً. تقدمون رعاية أيورفيدا مع الإقامة قرب صحار وعيادة في الخوير، بعلاجات لم يسمع بها كثير من المرضى، فجهزت لكم هذه الصفحة بأفكار للتعريف بها.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مستشفى صحم للأيورفيدا",
+  "why": [
+   {
+    "h": "فيديو قصير لكل علاج",
+    "p": "ما هو الأبهيانغا أو الكاشايا دهارا، وكيف تسير الجلسة، وماذا يسأل المريض الطبيب، بالعربية والإنجليزية."
+   },
+   {
+    "h": "موقع مكتمل",
+    "p": "ما زالت بعض الأقسام تعرض نصوصاً تجريبية، ومنها آراء المرضى. أستطيع إكمال الصفحات بمرافقكم الحقيقية وكلمات مرضاكم الفعلية."
+   },
+   {
+    "h": "صفحة طلب موعد للموقعين",
+    "p": "يختار المريض المستشفى أو عيادة الخوير والعلاج والوقت، ويصل الطلب إلى فريقكم على واتساب."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "نبدأ بالموقع، لأن المريض يراجعه قبل الاتصال.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن أكثر ما يسأل عنه المرضى."
+   },
+   {
+    "h": "إكمال الأقسام الناقصة",
+    "p": "أحدد الأجزاء غير المكتملة وأصمم بدائلها."
+   },
+   {
+    "h": "أول الفيديوهات",
+    "p": "شرح علاجين بعد مراجعة أطبائكم."
+   },
+   {
+    "h": "الاستمرار",
+    "p": "مجموعة شهرية من الفيديوهات والمنشورات بأسلوب واحد."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك مستشفى صحم للأيورفيدا. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-saba",
+   "en_title": "AI talking character · Saudi financing company",
+   "en_cap": "A character that explains the offer in Gulf dialect.",
+   "ar_title": "شخصية متحدثة بالذكاء الاصطناعي · شركة تمويل سعودية",
+   "ar_cap": "شخصية تشرح العرض باللهجة الخليجية."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A brand identity built for Gulf shelves and screens.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية مصممة للرفوف والشاشات الخليجية."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  }
+ ],
+ "kind": "client"
+}
