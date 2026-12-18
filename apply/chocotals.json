@@ -1,0 +1,128 @@
+{
+ "slug": "chocotals",
+ "company": "ChocoTal's",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For ChocoTal's | Abdelrahman Elsayed",
+  "tag": "Prepared for ChocoTal's",
+  "eyebrow": "Collaboration · Visual content and web",
+  "h1": "Dates, lime, frankincense. <em>Show the Oman inside.</em>",
+  "lead": "Hi Talal and the ChocoTal's team, I'm Abdelrahman, a graphic and motion designer who also builds websites. Belgian cacao with Omani dates, lime and frankincense is a story people should see before they taste it, so I made this page with a few ideas.",
+  "why_title": "What I could do for ChocoTal's",
+  "why": [
+   {
+    "h": "A scene for each flavour",
+    "p": "The truffle next to its ingredient: dates, dried lime, frankincense smoke. AI product scenes finished by hand, ready for Instagram and the website."
+   },
+   {
+    "h": "A clear page to order from",
+    "p": "Your homepage shows the chocolates as pictures, without names or prices, and the Limited Offers boxes have no text. A fast Arabic and English page could name each blend and send the order to WhatsApp."
+   },
+   {
+    "h": "Corporate gift boxes",
+    "p": "A short deck and reel for companies: the box, the options, the custom blend, and one button to ask for a quote."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One flavour first, then the box.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on your best sellers and who buys them."
+   },
+   {
+    "h": "One flavour",
+    "p": "A scene, a post and a short reel for a single blend."
+   },
+   {
+    "h": "The order page",
+    "p": "Names, photos and box sizes in Arabic and English."
+   },
+   {
+    "h": "Seasons",
+    "p": "Ramadan, Eid and National Day boxes in the same look."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is ChocoTal's. I saw your page.",
+  "mail_subject": "Collaboration idea for ChocoTal's"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ شوكوتالز",
+  "eyebrow": "تعاون · محتوى بصري ومواقع",
+  "h1": "تمر وليمون ولبان. <em>أظهروا عُمان داخل الشوكولاتة.</em>",
+  "lead": "أهلاً طلال وفريق شوكوتالز، معكم عبدالرحمن، مصمم جرافيك وموشن أبني أيضاً المواقع. كاكاو بلجيكي مع التمر والليمون واللبان العُماني قصة تستحق أن يراها الناس قبل أن يتذوقوها، فجهزت لكم هذه الصفحة ببعض الأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لـ شوكوتالز",
+  "why": [
+   {
+    "h": "مشهد لكل نكهة",
+    "p": "الترافل بجانب مكوّنه: التمر والليمون المجفف ودخان اللبان. مشاهد منتجات بالذكاء الاصطناعي مكتملة يدوياً، جاهزة لإنستغرام والموقع."
+   },
+   {
+    "h": "صفحة واضحة للطلب",
+    "p": "الصفحة الرئيسية تعرض الشوكولاتة صوراً بلا أسماء أو أسعار، وخانات العروض المحدودة بلا نص. صفحة سريعة بالعربية والإنجليزية تسمّي كل خلطة وترسل الطلب إلى واتساب."
+   },
+   {
+    "h": "علب هدايا الشركات",
+    "p": "عرض قصير وريل للشركات: العلبة والخيارات والخلطة الخاصة، وزر واحد لطلب السعر."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "نكهة واحدة أولاً، ثم العلبة.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الأكثر مبيعاً ومن يشتريه."
+   },
+   {
+    "h": "نكهة واحدة",
+    "p": "مشهد ومنشور وريل قصير لخلطة واحدة."
+   },
+   {
+    "h": "صفحة الطلب",
+    "p": "الأسماء والصور وأحجام العلب بالعربية والإنجليزية."
+   },
+   {
+    "h": "المواسم",
+    "p": "علب رمضان والعيد واليوم الوطني بالأسلوب نفسه."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك شوكوتالز. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A complete identity, from mark to applications.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

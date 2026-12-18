@@ -1,0 +1,127 @@
+{
+ "slug": "al-haq-fragrances",
+ "company": "Al Haq Fragrances",
+ "default_lang": "en",
+ "country_en": "the UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For Al Haq Fragrances | Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for Al Haq Fragrances",
+  "eyebrow": "Application · Graphic Designer (remote, freelance)",
+  "h1": "Let people see <em>what oud feels like.</em>",
+  "lead": "Hi Al Haq Fragrances team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for Gulf brands, including Dr. Scent in Qatar. Your ad asks for one person across the Instagram grid, banners, Meta ad creatives and video, so I made this page to show how I'd handle all four.",
+  "why_title": "What I'd bring to Al Haq Fragrances",
+  "why": [
+   {
+    "h": "Product scenes with a mood",
+    "p": "Al Majlis, Oud Habibi and Oud Habibti each in its own light and setting. Built with AI tools and finished by hand in Photoshop, so one bottle can give you many posts."
+   },
+   {
+    "h": "Short video and ad creatives",
+    "p": "Reels, video banners and Meta ad versions edited in Premiere and After Effects, in Arabic and English, sized for feed, stories and the website."
+   },
+   {
+    "h": "A grid that holds together",
+    "p": "Attars, oud and bukhoor in one look: the same type, gold tones and spacing, from a carousel on layering to a Tabby offer."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Brand check",
+    "p": "Agree the colours, type and the mood of each fragrance family."
+   },
+   {
+    "h": "First set",
+    "p": "One hero fragrance: a post, a carousel, a reel and a banner."
+   },
+   {
+    "h": "Ad versions",
+    "p": "Two or three openings for each video, so you can compare them."
+   },
+   {
+    "h": "Weekly rhythm",
+    "p": "A planned grid with room for launches and offers."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Al Haq Fragrances. I saw your page.",
+  "mail_subject": "Al Haq Fragrances - Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ الحق للعطور",
+  "eyebrow": "طلب توظيف · مصمم جرافيك (عن بُعد، عمل حر)",
+  "h1": "دعوا الناس يرون <em>إحساس العود.</em>",
+  "lead": "أهلاً فريق الحق للعطور، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية، منها دكتور سنت في قطر. إعلانكم يطلب شخصاً واحداً لواجهة إنستغرام والبانرات وإعلانات ميتا والفيديو، فجهزت هذه الصفحة لأوضح كيف أتولى الأربعة معاً.",
+  "why_title": "ماذا أضيف لـ الحق للعطور",
+  "why": [
+   {
+    "h": "مشاهد منتجات لها أجواء",
+    "p": "المجلس وعود حبيبي وعود حبيبتي، لكل عطر إضاءته ومكانه. أبنيها بأدوات الذكاء الاصطناعي وأكملها يدوياً على فوتوشوب، لتعطي الزجاجة الواحدة منشورات كثيرة."
+   },
+   {
+    "h": "فيديو قصير ومواد إعلانية",
+    "p": "ريلز وبانرات فيديو ونسخ لإعلانات ميتا على بريمير وأفتر إفكتس، بالعربية والإنجليزية، بمقاسات المنشورات والستوريز والموقع."
+   },
+   {
+    "h": "واجهة حساب متناسقة",
+    "p": "الأتار والعود والبخور بأسلوب واحد: الخط نفسه والدرجات الذهبية والمسافات، من منشور عن دمج العطور إلى عرض تابي."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "مراجعة الهوية",
+    "p": "الاتفاق على الألوان والخطوط وأجواء كل عائلة عطرية."
+   },
+   {
+    "h": "المجموعة الأولى",
+    "p": "عطر رئيسي واحد: منشور وكاروسيل وريل وبانر."
+   },
+   {
+    "h": "نسخ الإعلانات",
+    "p": "افتتاحيتان أو ثلاث لكل فيديو لتتمكنوا من المقارنة."
+   },
+   {
+    "h": "إيقاع أسبوعي",
+    "p": "خطة منشورات فيها مساحة للإطلاقات والعروض."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك الحق للعطور. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ]
+}

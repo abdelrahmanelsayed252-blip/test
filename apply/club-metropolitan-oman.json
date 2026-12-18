@@ -1,0 +1,128 @@
+{
+ "slug": "club-metropolitan-oman",
+ "company": "Club Metropolitan Oman",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Club Metropolitan Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for Club Metropolitan Oman",
+  "eyebrow": "Collaboration · Web and visual content",
+  "h1": "From the timetable <em>to a booked class.</em>",
+  "lead": "Hi Metropolitan team, I'm Abdelrahman, a graphic and motion designer who also builds websites and small apps. Your Visit page says online booking and registration are not connected yet, so I made this page with ideas for that step and for filling the classes.",
+  "why_title": "What I could do for Club Metropolitan Oman",
+  "why": [
+   {
+    "h": "A booking page that works",
+    "p": "Pick the class, the day and the time, with the All members, Ladies only and Pre-paid tags you already use. The request reaches the club team at once."
+   },
+   {
+    "h": "A reel for each class",
+    "p": "Aerial, Hyrox, Boxing, Wim Hof: twenty seconds each on the pace, the room and who it suits."
+   },
+   {
+    "h": "One look for the packages",
+    "p": "The December membership packages in one clear visual for posts, stories and the screens in Oman Avenues Mall, in Arabic and English."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One class first, then the timetable.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on which classes and packages need a push."
+   },
+   {
+    "h": "One class",
+    "p": "A reel and a simple booking page for a single class."
+   },
+   {
+    "h": "The full timetable",
+    "p": "Every class bookable from the phone."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New visuals with each month's timetable and packages."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Club Metropolitan Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for Club Metropolitan Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ كلوب متروبوليتان عُمان",
+  "eyebrow": "تعاون · مواقع ومحتوى بصري",
+  "h1": "من جدول الحصص <em>إلى حصة محجوزة.</em>",
+  "lead": "أهلاً فريق متروبوليتان، معكم عبدالرحمن، مصمم جرافيك وموشن أبني أيضاً المواقع والتطبيقات الصغيرة. تذكر صفحة الزيارة لديكم أن الحجز والتسجيل الإلكتروني غير مفعّلين بعد، فجهزت لكم هذه الصفحة بأفكار لهذه الخطوة ولملء الحصص.",
+  "why_title": "ماذا أستطيع أن أقدم لـ كلوب متروبوليتان عُمان",
+  "why": [
+   {
+    "h": "صفحة حجز فعّالة",
+    "p": "اختيار الحصة واليوم والوقت، مع التصنيفات التي تستخدمونها: لكل الأعضاء، للسيدات فقط، ومدفوعة مسبقاً. يصل الطلب إلى فريق النادي فوراً."
+   },
+   {
+    "h": "ريل لكل حصة",
+    "p": "Aerial وHyrox والملاكمة وWim Hof: عشرون ثانية لكل منها عن الإيقاع والقاعة ولمن تناسب."
+   },
+   {
+    "h": "شكل واحد للباقات",
+    "p": "باقات عضوية ديسمبر في تصميم واضح للمنشورات والستوريز وشاشات عُمان أفنيوز مول، بالعربية والإنجليزية."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "حصة واحدة أولاً، ثم الجدول.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الحصص والباقات التي تحتاج إلى دعم."
+   },
+   {
+    "h": "حصة واحدة",
+    "p": "ريل وصفحة حجز بسيطة لحصة واحدة."
+   },
+   {
+    "h": "الجدول كاملاً",
+    "p": "كل الحصص قابلة للحجز من الهاتف."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "تصاميم جديدة مع جدول كل شهر وباقاته."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك كلوب متروبوليتان عُمان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offer and season posts in one style.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "منشورات العروض والمواسم بأسلوب واحد."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  }
+ ],
+ "kind": "client"
+}

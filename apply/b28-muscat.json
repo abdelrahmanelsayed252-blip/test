@@ -1,0 +1,128 @@
+{
+ "slug": "b28-muscat",
+ "company": "B28 Muscat",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For B28 Muscat | Abdelrahman Elsayed",
+  "tag": "Prepared for B28 Muscat",
+  "eyebrow": "Collaboration · Visual content",
+  "h1": "Korean rituals, <em>explained in twenty seconds.</em>",
+  "lead": "Hi B28 team, I'm Abdelrahman, a graphic and motion designer. A scalp reset, a DD facial and a glow ritual are new names for many women in Muscat, so I made this page with ideas that show what each one is before they book.",
+  "why_title": "What I could do for B28 Muscat",
+  "why": [
+   {
+    "h": "A short film for each ritual",
+    "p": "The Glow Ritual, the Scalp Reset and the Body Renewal, step by step: what happens, how long it takes and who it suits."
+   },
+   {
+    "h": "Private rooms stay private",
+    "p": "B28 is women-only and every room is private. AI-made scenes of textures, steam, tools and products can show the experience without filming a single guest."
+   },
+   {
+    "h": "The bridal season",
+    "p": "A key visual for the Bridal Glow Ritual carried across posts, stories and ads, in Arabic and English, leading to your booking page."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One treatment first, then the menu.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on which treatments you want more women to try."
+   },
+   {
+    "h": "One ritual, one reel",
+    "p": "We pick a single treatment and I make its film and stories."
+   },
+   {
+    "h": "The full menu",
+    "p": "The same look for hair spa, facials, massage and nails."
+   },
+   {
+    "h": "Steady content",
+    "p": "New posts every month around seasons and offers."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is B28 Muscat. I saw your page.",
+  "mail_subject": "Collaboration idea for B28 Muscat"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ بي 28 مسقط",
+  "eyebrow": "تعاون · محتوى بصري",
+  "h1": "طقوس العناية الكورية <em>في عشرين ثانية.</em>",
+  "lead": "أهلاً فريق بي 28، معكم عبدالرحمن، مصمم جرافيك وموشن. عناية فروة الرأس وجلسة DD للوجه وطقس التوهج أسماء جديدة على كثير من السيدات في مسقط، فجهزت لكم هذه الصفحة بأفكار توضح كل جلسة قبل الحجز.",
+  "why_title": "ماذا أستطيع أن أقدم لـ بي 28 مسقط",
+  "why": [
+   {
+    "h": "فيلم قصير لكل طقس",
+    "p": "طقس التوهج وعناية فروة الرأس وتجديد الجسم خطوة بخطوة: ماذا يحدث وكم تستغرق الجلسة ولمن تناسب."
+   },
+   {
+    "h": "الغرف الخاصة تبقى خاصة",
+    "p": "بي 28 للسيدات فقط وكل غرفة خاصة. مشاهد بالذكاء الاصطناعي للملمس والبخار والأدوات والمنتجات تنقل التجربة من دون تصوير أي ضيفة."
+   },
+   {
+    "h": "موسم العرائس",
+    "p": "صورة رئيسية لطقس توهج العروس تمتد عبر المنشورات والستوريز والإعلانات بالعربية والإنجليزية، وتقود إلى صفحة الحجز."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "جلسة واحدة أولاً، ثم القائمة كاملة.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الجلسات التي تودون أن تجربها سيدات أكثر."
+   },
+   {
+    "h": "طقس واحد وريل واحد",
+    "p": "نختار جلسة واحدة وأجهز لها الفيلم والستوريز."
+   },
+   {
+    "h": "القائمة كاملة",
+    "p": "الأسلوب نفسه لعناية الشعر والوجه والمساج والأظافر."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "منشورات جديدة كل شهر حول المواسم والعروض."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك بي 28 مسقط. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built to work on every touchpoint.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتعمل على كل نقطة تواصل."
+  }
+ ],
+ "kind": "client"
+}

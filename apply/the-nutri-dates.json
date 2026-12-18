@@ -1,0 +1,128 @@
+{
+ "slug": "the-nutri-dates",
+ "company": "The Nutri Dates",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For The Nutri Dates | Abdelrahman Elsayed",
+  "tag": "Prepared for The Nutri Dates",
+  "eyebrow": "Collaboration · Product visuals and web",
+  "h1": "Help an importer <em>choose your dates in one page.</em>",
+  "lead": "Hi Nutri Dates team, I'm Abdelrahman, a graphic and motion designer who also builds websites. You export Omani dates to importers, retailers and food manufacturers, and they decide from a screen. I made this page with ideas for that screen.",
+  "why_title": "What I could do for The Nutri Dates",
+  "why": [
+   {
+    "h": "A page for each variety",
+    "p": "Ajwa, Khalas, Fard, Narinja and Bu Maan with a photo, a short description, pack sizes and a quote button. Today the products page shows names only."
+   },
+   {
+    "h": "Product scenes for buyers",
+    "p": "Dates, syrup, paste and powder in clean scenes made with AI and finished by hand, for the catalogue, LinkedIn and trade shows."
+   },
+   {
+    "h": "White label, made visible",
+    "p": "You offer custom packing. Mockups of a buyer's own label on your packs can show the result before they ask."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "One variety first, then the catalogue.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on your main markets and best-selling varieties."
+   },
+   {
+    "h": "One variety",
+    "p": "A product scene and a sample page for a single date."
+   },
+   {
+    "h": "The catalogue",
+    "p": "All varieties in English and Arabic, online and as a PDF."
+   },
+   {
+    "h": "Quote requests",
+    "p": "A short form that sends variety, quantity and country to your WhatsApp or email."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "WhatsApp or email, whichever is easier. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is The Nutri Dates. I saw your page.",
+  "mail_subject": "Collaboration idea for The Nutri Dates"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ ذا نيوتري ديتس",
+  "eyebrow": "تعاون · صور منتجات ومواقع",
+  "h1": "ساعدوا المستورد على <em>اختيار تموركم من صفحة واحدة.</em>",
+  "lead": "أهلاً فريق ذا نيوتري ديتس، معكم عبدالرحمن، مصمم جرافيك وموشن أبني أيضاً المواقع. تصدّرون التمور العُمانية إلى المستوردين وتجار التجزئة ومصنّعي الأغذية، وهم يقررون من خلال الشاشة. جهزت لكم هذه الصفحة بأفكار لتلك الشاشة.",
+  "why_title": "ماذا أستطيع أن أقدم لـ ذا نيوتري ديتس",
+  "why": [
+   {
+    "h": "صفحة لكل صنف",
+    "p": "العجوة والخلاص والفرض والنارنجة وبو معان مع صورة ووصف قصير وأحجام التعبئة وزر لطلب السعر. صفحة المنتجات اليوم تعرض الأسماء فقط."
+   },
+   {
+    "h": "مشاهد منتجات للمشترين",
+    "p": "التمر والدبس والعجينة والبودرة في مشاهد نظيفة بالذكاء الاصطناعي مكتملة يدوياً، للكتالوج ولينكدإن والمعارض."
+   },
+   {
+    "h": "العلامة الخاصة بشكل مرئي",
+    "p": "تقدمون تعبئة حسب الطلب. نماذج تحمل ملصق المشتري على عبواتكم تُظهر له النتيجة قبل أن يسأل."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "صنف واحد أولاً، ثم الكتالوج.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن أسواقكم الرئيسية والأصناف الأكثر مبيعاً."
+   },
+   {
+    "h": "صنف واحد",
+    "p": "مشهد منتج وصفحة تجريبية لنوع واحد من التمر."
+   },
+   {
+    "h": "الكتالوج",
+    "p": "كل الأصناف بالإنجليزية والعربية، على الموقع وبصيغة PDF."
+   },
+   {
+    "h": "طلبات الأسعار",
+    "p": "نموذج قصير يرسل الصنف والكمية والدولة إلى واتساب أو البريد."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "واتساب أو بريد إلكتروني، كما يناسبكم. غالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك ذا نيوتري ديتس. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A complete identity, from mark to applications.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for care and beauty brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات العناية والتجميل."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}
