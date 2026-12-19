@@ -1,0 +1,128 @@
+{
+ "slug": "muscat-furniture",
+ "company": "Muscat Furniture",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Muscat Furniture | Abdelrahman Elsayed",
+  "tag": "Prepared for Muscat Furniture · Oman",
+  "eyebrow": "Collaboration · Furniture visuals",
+  "h1": "A sofa sells faster <em>inside a home people recognise.</em>",
+  "lead": "Hi Muscat Furniture team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes for Gulf brands. You sell sofas, bedrooms, lighting and wall art online and in showrooms from Sohar to Salalah, so I made this page with a few ideas for all of them.",
+  "why_title": "What I could do for Muscat Furniture",
+  "why": [
+   {
+    "h": "Room scenes from one product photo",
+    "p": "The same sofa in an Omani majlis, a small flat and a family living room. AI scenes finished by hand, without moving furniture to a studio."
+   },
+   {
+    "h": "Offer reels for every showroom",
+    "p": "One animated design for each offer, with versions for Al Hail, Barka, Nizwa, Sohar and Salalah, each with its own hours and WhatsApp number."
+   },
+   {
+    "h": "One tool for all branches",
+    "p": "I built Pancakes Hub, a staff app for attendance, shifts and daily reports, approved for 5 branches. A similar app could bring your showrooms' daily reports into one place."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your best sellers and next offers."
+   },
+   {
+    "h": "A first sample",
+    "p": "One sofa or bedroom in two or three room scenes."
+   },
+   {
+    "h": "Offer kit",
+    "p": "Posts, stories, reels and website banners in one look."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New scenes for new arrivals and each season."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Muscat Furniture. I saw your page.",
+  "mail_subject": "Collaboration idea for Muscat Furniture"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مسقط للأثاث · عُمان",
+  "eyebrow": "تعاون · صور ومحتوى للأثاث",
+  "h1": "تُباع الكنبة أسرع <em>داخل بيت يشبه بيوت الناس.</em>",
+  "lead": "أهلاً فريق مسقط للأثاث، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي لعلامات تجارية خليجية. تبيعون الكنب وغرف النوم والإضاءة ولوحات الجدران عبر الموقع وفي معارض من صحار إلى صلالة، فجهزت لكم هذه الصفحة بأفكار تخدمها جميعاً.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مسقط للأثاث",
+  "why": [
+   {
+    "h": "مشاهد غرف من صورة منتج واحدة",
+    "p": "الكنبة نفسها في مجلس عُماني وشقة صغيرة وغرفة معيشة عائلية. مشاهد بالذكاء الاصطناعي تكتمل يدوياً، من دون نقل الأثاث إلى استوديو."
+   },
+   {
+    "h": "ريلز عروض لكل معرض",
+    "p": "تصميم متحرك واحد لكل عرض، بنسخ للحيل وبركاء ونزوى وصحار وصلالة، لكل منها مواعيده ورقم الواتساب الخاص به."
+   },
+   {
+    "h": "أداة واحدة لجميع الفروع",
+    "p": "بنيت Pancakes Hub، وهو تطبيق للموظفين يشمل الحضور والورديات والتقارير اليومية، ومعتمد لـ 5 فروع. تطبيق مشابه يجمع تقارير معارضكم اليومية في مكان واحد."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن المنتجات الأكثر مبيعاً والعروض القادمة."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "كنبة أو غرفة نوم في مشهدين أو ثلاثة."
+   },
+   {
+    "h": "حزمة العروض",
+    "p": "منشورات وستوريز وريلز وبانرات للموقع بأسلوب واحد."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "مشاهد جديدة للمنتجات الجديدة ولكل موسم."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك مسقط للأثاث. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-zone",
+   "en_title": "AI video · Ozone International",
+   "en_cap": "UGC-style ads made with AI for a UAE brand.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Ozone International",
+   "ar_cap": "إعلانات بأسلوب UGC بالذكاء الاصطناعي لعلامة إماراتية."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  }
+ ],
+ "kind": "client"
+}

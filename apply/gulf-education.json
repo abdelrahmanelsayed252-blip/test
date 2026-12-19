@@ -1,0 +1,127 @@
+{
+ "slug": "gulf-education",
+ "company": "Gulf Education",
+ "default_lang": "en",
+ "country_en": "the UAE",
+ "country_ar": "الإمارات",
+ "en": {
+  "title": "For Gulf Education | Freelance Web Developer, Abdelrahman Elsayed",
+  "tag": "Prepared for Gulf Education · UAE",
+  "eyebrow": "Application · Freelance Web Developer",
+  "h1": "Schools and teachers visit your site. <em>Give each one a clear path.</em>",
+  "lead": "Hi Gulf Education team, I'm Abdelrahman, a designer who also builds websites and small web apps. You work across teacher recruitment, professional development, consultancy and school spaces, so I made this page to show how I'd bring those together online.",
+  "why_title": "What I'd bring to Gulf Education",
+  "why": [
+   {
+    "h": "Design and build in one person",
+    "p": "I design the page and build it too, in Arabic and English and fast on mobile. The Pancakes Coffee website is one I made and it is live."
+   },
+   {
+    "h": "Web apps people use at work",
+    "p": "I built Pancakes Hub, a staff app for attendance, shifts and daily reports, approved for 5 branches. The same thinking fits teacher applications or workshop sign-ups."
+   },
+   {
+    "h": "Less manual work behind the site",
+    "p": "Simple tools and AI agents that collect form entries, prepare a report and send updates, so your team spends less time copying data."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "A clear path for each project.",
+  "steps": [
+   {
+    "h": "Scope",
+    "p": "Agree the pages, the content and the deadline in writing."
+   },
+   {
+    "h": "Design preview",
+    "p": "One real page you can open on your phone and comment on."
+   },
+   {
+    "h": "Build and test",
+    "p": "The full site, checked on mobile and desktop in both languages."
+   },
+   {
+    "h": "Launch and support",
+    "p": "Go live, then fixes and updates as you need them."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Gulf Education about the web developer role.",
+  "mail_subject": "Gulf Education - Freelance Web Developer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ جلف إديوكيشن · الإمارات",
+  "eyebrow": "طلب عمل حر · مطور مواقع",
+  "h1": "المدارس والمعلمون يزورون موقعكم، <em>فليجد كلٌّ منهم طريقه بوضوح.</em>",
+  "lead": "أهلاً فريق جلف إديوكيشن، معكم عبدالرحمن، مصمم أبني المواقع وتطبيقات الويب الصغيرة بنفسي. تعملون في توظيف المعلمين والتطوير المهني والاستشارات وتجهيز المساحات التعليمية، فجهزت هذه الصفحة لأوضح كيف أجمعها في موقع واحد.",
+  "why_title": "ماذا أضيف لـ جلف إديوكيشن",
+  "why": [
+   {
+    "h": "التصميم والتنفيذ من شخص واحد",
+    "p": "أصمم الصفحة وأبنيها أيضاً، بالعربية والإنجليزية وبسرعة عالية على الجوال. موقع Pancakes Coffee من تنفيذي وهو متاح الآن."
+   },
+   {
+    "h": "تطبيقات يستخدمها الفريق يومياً",
+    "p": "بنيت Pancakes Hub، وهو تطبيق للموظفين يشمل الحضور والورديات والتقارير اليومية، ومعتمد لـ 5 فروع. الفكرة نفسها تناسب طلبات المعلمين أو التسجيل في ورش العمل."
+   },
+   {
+    "h": "عمل يدوي أقل خلف الموقع",
+    "p": "أدوات بسيطة ووكلاء ذكاء اصطناعي تجمع بيانات النماذج وتجهز التقارير وترسل التحديثات، فيقل وقت نقل البيانات على فريقكم."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "مسار واضح لكل مشروع.",
+  "steps": [
+   {
+    "h": "نطاق العمل",
+    "p": "الاتفاق كتابةً على الصفحات والمحتوى والموعد."
+   },
+   {
+    "h": "معاينة التصميم",
+    "p": "صفحة حقيقية تفتحونها على الجوال وتكتبون ملاحظاتكم عليها."
+   },
+   {
+    "h": "التنفيذ والاختبار",
+    "p": "الموقع كاملاً، بعد فحصه على الجوال والكمبيوتر وباللغتين."
+   },
+   {
+    "h": "الإطلاق والدعم",
+    "p": "نشر الموقع، ثم التعديلات والتحديثات عند الحاجة."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك جلف إديوكيشن بخصوص وظيفة مطور المواقع."
+ },
+ "images": [
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  }
+ ]
+}

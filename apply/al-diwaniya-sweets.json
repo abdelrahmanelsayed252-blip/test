@@ -1,0 +1,128 @@
+{
+ "slug": "al-diwaniya-sweets",
+ "company": "Al Diwaniya",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Al Diwaniya Omani Sweets | Abdelrahman Elsayed",
+  "tag": "Prepared for Al Diwaniya · Muscat",
+  "eyebrow": "Collaboration · Gift season content",
+  "h1": "Omani halwa is a gift. <em>Show the moment it is opened.</em>",
+  "lead": "Hi Al Diwaniya team, I'm Abdelrahman, a graphic and motion designer who works in-house for a coffee brand. Your new website sells halwa, Omani coffee and gift boxes, so I made this page with a few ideas for the Ramadan and Eid season.",
+  "why_title": "What I could do for Al Diwaniya",
+  "why": [
+   {
+    "h": "A scene for every gift box",
+    "p": "The ceramic dagger box, the Omani dallah and the 2 kg luxury box, each in its own setting: a majlis, a wedding table, an Eid visit. AI product scenes, finished by hand."
+   },
+   {
+    "h": "Short reels for the season",
+    "p": "Steam from the coffee, the first spoon of halwa, the box changing hands. Reels in Arabic and English for Instagram and the website."
+   },
+   {
+    "h": "A gift page that closes the order",
+    "p": "One page where a customer picks the occasion, the box and the size, then orders. Useful for companies that buy many boxes at once."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your best sellers and your busiest weeks."
+   },
+   {
+    "h": "A first sample",
+    "p": "One gift box as a scene and a short reel."
+   },
+   {
+    "h": "Season kit",
+    "p": "Posts, stories and website banners for Ramadan and Eid in one look."
+   },
+   {
+    "h": "After the season",
+    "p": "New visuals for weddings, National Day and company gifts."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Al Diwaniya. I saw your page.",
+  "mail_subject": "Collaboration idea for Al Diwaniya"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ الديوانية للحلوى العُمانية · مسقط",
+  "eyebrow": "تعاون · محتوى موسم الهدايا",
+  "h1": "الحلوى العُمانية هدية، <em>فلنُظهر لحظة فتحها.</em>",
+  "lead": "أهلاً فريق الديوانية، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل ضمن فريق علامة قهوة. يقدم موقعكم الجديد الحلوى والقهوة العُمانية وعلب الهدايا، فجهزت لكم هذه الصفحة بأفكار لموسم رمضان والعيد.",
+  "why_title": "ماذا أستطيع أن أقدم لـ الديوانية",
+  "why": [
+   {
+    "h": "مشهد لكل علبة هدية",
+    "p": "علبة الخنجر الخزفي والدلة العُمانية والعلبة الفاخرة 2 كجم، كل منها في مكانها: مجلس، أو مائدة عرس، أو زيارة عيد. مشاهد بالذكاء الاصطناعي تكتمل يدوياً."
+   },
+   {
+    "h": "ريلز قصيرة للموسم",
+    "p": "بخار القهوة، وأول ملعقة حلوى، والعلبة وهي تنتقل من يد إلى يد. ريلز بالعربية والإنجليزية لإنستغرام والموقع."
+   },
+   {
+    "h": "صفحة هدايا تُتمّ الطلب",
+    "p": "صفحة واحدة يختار فيها العميل المناسبة والعلبة والحجم ثم يطلب. وهي مفيدة للشركات التي تشتري كميات كبيرة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الأصناف الأكثر طلباً وأكثر الأسابيع ازدحاماً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "علبة هدية واحدة في مشهد وريل قصير."
+   },
+   {
+    "h": "حزمة الموسم",
+    "p": "منشورات وستوريز وبانرات للموقع لرمضان والعيد بأسلوب واحد."
+   },
+   {
+    "h": "بعد الموسم",
+    "p": "صور جديدة للأعراس واليوم الوطني وهدايا الشركات."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك الديوانية. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A complete identity, from mark to applications.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "velvet-desert",
+ "company": "Velvet Desert",
+ "default_lang": "en",
+ "country_en": "Kuwait",
+ "country_ar": "الكويت",
+ "en": {
+  "title": "For Velvet Desert | Graphic Designer and Visual Content Editor, Abdelrahman Elsayed",
+  "tag": "Prepared for Velvet Desert · Kuwait",
+  "eyebrow": "Application · Graphic Designer and Visual Content Editor",
+  "h1": "One campaign shoot. <em>Months of new content.</em>",
+  "lead": "Hi Velvet Desert team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for Gulf brands. Your ad asks for someone who can keep campaign material alive beyond its first month, so I made this page to show how I'd do it.",
+  "why_title": "What I'd bring to Velvet Desert",
+  "why": [
+   {
+    "h": "New assets from photos you already have",
+    "p": "Campaign images, product shots and behind-the-scenes footage re-cut into posts, stories, ads and emails. Photoshop for the retouching, AI tools for new backgrounds, and every piece finished by hand."
+   },
+   {
+    "h": "A visual system people can reuse",
+    "p": "Type, spacing, crops and colour set once, then built into templates for social, email, web banners and store displays. I've built identities for Gamela, CARLY and IVY the same way."
+   },
+   {
+    "h": "Motion for the small details",
+    "p": "Short reels in After Effects and Premiere that show how a chain moves or how a hoop catches the light, sized for feed and stories."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Sort the archive",
+    "p": "Go through past campaigns and mark what can be used again."
+   },
+   {
+    "h": "Set the system",
+    "p": "Agree the type, colours and layouts, inspired by the dunes and night skies behind the brand."
+   },
+   {
+    "h": "One piece, full set",
+    "p": "Take one design, such as the Hex hoops, and make a post, reel, email, web banner and store visual."
+   },
+   {
+    "h": "Monthly rhythm",
+    "p": "A planned mix of new and re-created content, with files kept in order."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Velvet Desert. I saw your page.",
+  "mail_subject": "Velvet Desert - Graphic Designer and Visual Content Editor"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ فيلفيت ديزرت · الكويت",
+  "eyebrow": "طلب توظيف · مصمم جرافيك ومحرر محتوى بصري",
+  "h1": "جلسة تصوير واحدة، <em>ومحتوى جديد لأشهر.</em>",
+  "lead": "أهلاً فريق فيلفيت ديزرت، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية خليجية. يطلب إعلانكم من يُبقي مواد الحملات حيّة بعد شهرها الأول، فجهزت هذه الصفحة لأوضح كيف أنفذ ذلك.",
+  "why_title": "ماذا أضيف لـ فيلفيت ديزرت",
+  "why": [
+   {
+    "h": "مواد جديدة من صوركم الحالية",
+    "p": "أعيد تقديم صور الحملات والمنتجات ولقطات الكواليس في منشورات وستوريز وإعلانات ورسائل بريدية. فوتوشوب للمعالجة، والذكاء الاصطناعي للخلفيات الجديدة، مع إنهاء كل قطعة يدوياً."
+   },
+   {
+    "h": "نظام بصري قابل للاستخدام دائماً",
+    "p": "خطوط ومسافات وألوان ثابتة تتحول إلى قوالب للسوشيال والبريد والبانرات وواجهات المتجر. بالطريقة نفسها صممت هويات جميلة وCARLY وIVY."
+   },
+   {
+    "h": "حركة تُظهر التفاصيل",
+    "p": "ريلز قصيرة على أفتر إفكتس وبريمير تُظهر حركة السلسلة ولمعان الحلق، بمقاسات المنشورات والستوريز."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "ترتيب الأرشيف",
+    "p": "مراجعة الحملات السابقة وتحديد ما يمكن استخدامه من جديد."
+   },
+   {
+    "h": "تثبيت النظام",
+    "p": "الاتفاق على الخطوط والألوان والتخطيطات، بروح الكثبان وسماء الليل التي تستلهمها العلامة."
+   },
+   {
+    "h": "قطعة واحدة ومجموعة كاملة",
+    "p": "تصميم واحد مثل أقراط Hex: منشور وريل ورسالة بريدية وبانر وتصميم للمتجر."
+   },
+   {
+    "h": "إيقاع شهري",
+    "p": "مزيج مخطط من المحتوى الجديد والمعاد تقديمه، مع ملفات مرتبة."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك فيلفيت ديزرت. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ]
+}

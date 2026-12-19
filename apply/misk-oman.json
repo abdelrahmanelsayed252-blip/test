@@ -1,0 +1,128 @@
+{
+ "slug": "misk-oman",
+ "company": "Misk Oman",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Misk Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for Misk Oman · Mall of Oman",
+  "eyebrow": "Collaboration · Restaurant content",
+  "h1": "They came to the mall for something else. <em>Let them smell the grill first.</em>",
+  "lead": "Hi Misk Oman team, I'm Abdelrahman, a graphic and motion designer who works in-house for a coffee brand. You promise \"a warm Lebanese welcome in the heart of Oman\", so I made this page with a few ideas to bring that welcome to people before they reach Floor 3.",
+  "why_title": "What I could do for Misk Oman",
+  "why": [
+   {
+    "h": "A menu page for the Oman branch",
+    "p": "Arabic and English, fast on mobile, with photos, location and a call button. It can be shared from Instagram, a QR code on the table or a screen in the mall."
+   },
+   {
+    "h": "Mezze scenes and table reels",
+    "p": "Warm bread, hummus and a full table being shared. AI food scenes and short reels that make people save the post for the weekend."
+   },
+   {
+    "h": "A smoother busy evening",
+    "p": "I built flipd, a pager that rings the customer's own phone when their order is ready, now in pilot at Pancakes Coffee. Guests could walk around the mall until their table is ready."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your guests, busy hours and best dishes."
+   },
+   {
+    "h": "A first sample",
+    "p": "One dish as a scene and a short reel."
+   },
+   {
+    "h": "Menu and social kit",
+    "p": "Menu page, posts and stories in one look."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New visuals for Ramadan, Eid and each new dish."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Misk Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for Misk Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مسك عُمان · عُمان مول",
+  "eyebrow": "تعاون · محتوى للمطعم",
+  "h1": "جاؤوا إلى المول لسبب آخر، <em>فلتسبقهم رائحة المشاوي.</em>",
+  "lead": "أهلاً فريق مسك عُمان، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل ضمن فريق علامة قهوة. تعدون ضيوفكم بترحيب لبناني دافئ في قلب عُمان، فجهزت لكم هذه الصفحة بأفكار توصل هذا الترحيب إلى الناس قبل وصولهم إلى الطابق الثالث.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مسك عُمان",
+  "why": [
+   {
+    "h": "صفحة قائمة لفرع عُمان",
+    "p": "بالعربية والإنجليزية وسريعة على الجوال، مع الصور والموقع وزر اتصال. يمكن مشاركتها من إنستغرام أو رمز QR على الطاولة أو شاشة في المول."
+   },
+   {
+    "h": "مشاهد للمازة وريلز للمائدة",
+    "p": "خبز ساخن وحمص ومائدة عامرة يتشاركها الجميع. مشاهد طعام بالذكاء الاصطناعي وريلز قصيرة تدفع الناس إلى حفظ المنشور لعطلة نهاية الأسبوع."
+   },
+   {
+    "h": "مساء مزدحم أكثر سلاسة",
+    "p": "بنيت flipd، وهو تنبيه يرن على هاتف العميل عندما يجهز طلبه، وهو الآن في مرحلة التجربة لدى Pancakes Coffee. يستطيع ضيوفكم التجول في المول حتى تجهز طاولتهم."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن ضيوفكم وأوقات الازدحام وأشهر الأطباق."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "طبق واحد في مشهد وريل قصير."
+   },
+   {
+    "h": "القائمة والسوشيال",
+    "p": "صفحة القائمة والمنشورات والستوريز بأسلوب واحد."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "صور جديدة لرمضان والعيد ولكل طبق جديد."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك مسك عُمان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}

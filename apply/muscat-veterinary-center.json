@@ -1,0 +1,128 @@
+{
+ "slug": "muscat-veterinary-center",
+ "company": "Muscat Veterinary Center",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Muscat Veterinary Center | Abdelrahman Elsayed",
+  "tag": "Prepared for Muscat Veterinary Center · Muscat",
+  "eyebrow": "Collaboration · Booking and pet care content",
+  "h1": "Worried owners want one thing: <em>a clear next step.</em>",
+  "lead": "Hi Muscat Veterinary Center team, I'm Abdelrahman, a graphic and motion designer who also builds websites and small apps. Your FAQ answers almost everything an owner asks, from vaccines to travel tests, so I made this page with a few ideas to bring those answers to more people.",
+  "why_title": "What I could do for Muscat Veterinary Center",
+  "why": [
+   {
+    "h": "A booking page for every visit",
+    "p": "Consultation, vaccine, grooming or surgery, with the pet's name and a preferred time. The request reaches your reception ready to confirm, with the cancellation notice already shown."
+   },
+   {
+    "h": "Your FAQ as short videos",
+    "p": "Rabies titre tests before travel, vaccine timing, what to bring on the day of surgery. One question per reel, in Arabic and English."
+   },
+   {
+    "h": "A calmer waiting room",
+    "p": "I built flipd, a pager that rings the customer's own phone when their order is ready, now in pilot at Pancakes Coffee. The same idea can let owners wait in the car with a nervous pet until it is their turn."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your busiest hours and most common questions."
+   },
+   {
+    "h": "A first sample",
+    "p": "One FAQ answer as a reel, or a first booking screen."
+   },
+   {
+    "h": "Launch",
+    "p": "The booking page with posts and stories that lead to it."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New pet care tips for each season."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Muscat Veterinary Center. I saw your page.",
+  "mail_subject": "Collaboration idea for Muscat Veterinary Center"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مركز مسقط البيطري · مسقط",
+  "eyebrow": "تعاون · حجز ومحتوى للعناية بالحيوانات",
+  "h1": "المربّي القلق يريد شيئاً واحداً: <em>خطوة تالية واضحة.</em>",
+  "lead": "أهلاً فريق مركز مسقط البيطري، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع والتطبيقات الصغيرة أيضاً. تجيب صفحة الأسئلة لديكم عن معظم ما يسأله المربّون، من التطعيمات إلى فحوصات السفر، فجهزت لكم هذه الصفحة بأفكار توصل هذه الإجابات إلى عدد أكبر.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مركز مسقط البيطري",
+  "why": [
+   {
+    "h": "صفحة حجز لكل زيارة",
+    "p": "كشف أو تطعيم أو عناية أو جراحة، مع اسم الحيوان والوقت المفضل. يصل الطلب إلى الاستقبال جاهزاً للتأكيد، مع عرض سياسة الإلغاء مسبقاً."
+   },
+   {
+    "h": "الأسئلة الشائعة في فيديوهات قصيرة",
+    "p": "فحص أجسام داء الكلب قبل السفر، ومواعيد التطعيم، وما يلزم إحضاره يوم الجراحة. سؤال واحد في كل ريل، بالعربية والإنجليزية."
+   },
+   {
+    "h": "انتظار أكثر هدوءاً",
+    "p": "بنيت flipd، وهو تنبيه يرن على هاتف العميل عندما يجهز طلبه، وهو الآن في مرحلة التجربة لدى Pancakes Coffee. الفكرة نفسها تتيح للمربّي الانتظار في السيارة مع حيوانه القلق حتى يحين دوره."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن أوقات الازدحام والأسئلة الأكثر تكراراً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "إجابة واحدة في ريل، أو أول شاشة من صفحة الحجز."
+   },
+   {
+    "h": "الإطلاق",
+    "p": "صفحة الحجز مع منشورات وستوريز تقود إليها."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "نصائح جديدة للعناية بالحيوانات في كل موسم."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك مركز مسقط البيطري. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ],
+ "kind": "client"
+}

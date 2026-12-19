@@ -1,0 +1,128 @@
+{
+ "slug": "maqam-real-estate",
+ "company": "Maqam",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Maqam Real Estate | Abdelrahman Elsayed",
+  "tag": "Prepared for Maqam · Muscat",
+  "eyebrow": "Collaboration · Luxury property content",
+  "h1": "Buyers choose a morning there, <em>then they choose the unit.</em>",
+  "lead": "Hi Maqam team, I'm Abdelrahman, a graphic and motion designer who makes visuals and AI video for Gulf real estate. You present AIDA, The Sustainable City - Yiti and St. Regis Al Mouj side by side, so I made this page with a few ideas to give each one its own feeling.",
+  "why_title": "What I could do for Maqam",
+  "why": [
+   {
+    "h": "Lifestyle scenes for off-plan",
+    "p": "AIDA and Yiti are still under construction. AI scenes of a terrace at sunrise or a family walk by the sea help a buyer picture life there. Each one is labelled as an illustration."
+   },
+   {
+    "h": "One film per project",
+    "p": "A 30-second vertical film for each project in Arabic and English, with the key facts on screen and a clear way to register interest."
+   },
+   {
+    "h": "An AI presenter for buyers abroad",
+    "p": "A host who explains the project in Arabic or English. I made an AI podcast host for Siredo 2026, a real estate exhibition."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your buyers and the project that matters most now."
+   },
+   {
+    "h": "A first sample",
+    "p": "One project as a scene and a short film."
+   },
+   {
+    "h": "Project kit",
+    "p": "Posts, stories, ads and a landing page in one look."
+   },
+   {
+    "h": "Monthly content",
+    "p": "New visuals for each construction stage and each release."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Maqam. I saw your page.",
+  "mail_subject": "Collaboration idea for Maqam"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مقام العقارية · مسقط",
+  "eyebrow": "تعاون · محتوى للعقارات الفاخرة",
+  "h1": "يختار المشتري صباحه هناك أولاً، <em>ثم يختار الوحدة.</em>",
+  "lead": "أهلاً فريق مقام، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات بالذكاء الاصطناعي للعقارات في الخليج. تعرضون عايدة والمدينة المستدامة يتي وسانت ريجيس الموج جنباً إلى جنب، فجهزت لكم هذه الصفحة بأفكار تمنح كل مشروع إحساسه الخاص.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مقام",
+  "why": [
+   {
+    "h": "مشاهد حياة لمشاريع قيد الإنشاء",
+    "p": "عايدة ويتي ما زالا قيد الإنشاء. مشاهد لشرفة وقت الشروق أو عائلة تمشي بجانب البحر تساعد المشتري على تخيل الحياة هناك، مع توضيح أنها صور تخيلية."
+   },
+   {
+    "h": "فيلم لكل مشروع",
+    "p": "فيلم عمودي من 30 ثانية لكل مشروع بالعربية والإنجليزية، مع أهم المعلومات على الشاشة وطريقة واضحة لتسجيل الاهتمام."
+   },
+   {
+    "h": "مقدم بالذكاء الاصطناعي للمشترين في الخارج",
+    "p": "مقدم يشرح المشروع بالعربية أو الإنجليزية. أنتجت مقدم بودكاست بالذكاء الاصطناعي لمعرض سيريدو العقاري 2026."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن عملائكم والمشروع الأهم حالياً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "مشروع واحد في مشهد وفيلم قصير."
+   },
+   {
+    "h": "حزمة المشروع",
+    "p": "منشورات وستوريز وإعلانات وصفحة هبوط بأسلوب واحد."
+   },
+   {
+    "h": "محتوى شهري",
+    "p": "صور جديدة لكل مرحلة إنشاء ولكل طرح."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك مقام. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  }
+ ],
+ "kind": "client"
+}
