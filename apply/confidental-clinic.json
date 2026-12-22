@@ -1,0 +1,128 @@
+{
+ "slug": "confidental-clinic",
+ "company": "Confidental Clinic",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Confidental Clinic | Abdelrahman Elsayed",
+  "tag": "Prepared for Confidental Clinic · Qurum, Muscat",
+  "eyebrow": "Collaboration · Clinic visuals and booking",
+  "h1": "\"Smile with Confidence.\" <em>Your pictures should say it first.</em>",
+  "lead": "Hi Confidental team, I'm Abdelrahman, a graphic and motion designer who also builds websites. You sit right beside Qurum Natural Park, yet your gallery uses stock photos and the online booking button only scrolls to the contact form. I made this page with a few ideas to fix both.",
+  "why_title": "What I could do for Confidental Clinic",
+  "why": [
+   {
+    "h": "Visuals that are yours",
+    "p": "AI-assisted scenes of your own clinic, team and treatments, finished by hand, instead of stock photos that other clinics also use."
+   },
+   {
+    "h": "Booking that actually books",
+    "p": "A simple Arabic and English booking page by treatment and time, so \"Easy Online Appointment Booking\" does what it says."
+   },
+   {
+    "h": "Short reels for Instagram",
+    "p": "Motion explainers for cleaning, whitening and implants that patients can save and share."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your patients and your best treatments."
+   },
+   {
+    "h": "A first sample",
+    "p": "One clinic visual and one reel."
+   },
+   {
+    "h": "Site refresh",
+    "p": "New visuals and a booking page in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "Fresh posts and reels each month."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Confidental Clinic. I saw your page.",
+  "mail_subject": "Collaboration idea for Confidental Clinic"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ عيادة كونفيدنتال · القرم، مسقط",
+  "eyebrow": "تعاون · صور العيادة والحجز",
+  "h1": "الابتسامة الواثقة <em>فلتقلها صوركم أولاً.</em>",
+  "lead": "أهلاً فريق عيادة كونفيدنتال، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع أيضاً. موقعكم بجانب حديقة القرم الطبيعية، لكن معرض الصور يعتمد على صور جاهزة، وزر الحجز الإلكتروني ينقل فقط إلى نموذج التواصل. جهزت لكم هذه الصفحة بأفكار لمعالجة الأمرين.",
+  "why_title": "ماذا أستطيع أن أقدم لـ عيادة كونفيدنتال",
+  "why": [
+   {
+    "h": "صور تخصكم",
+    "p": "مشاهد لعيادتكم وفريقكم وعلاجاتكم بمساعدة الذكاء الاصطناعي ومكتملة يدوياً، بدل الصور الجاهزة التي تستخدمها عيادات أخرى."
+   },
+   {
+    "h": "حجز يعمل فعلاً",
+    "p": "صفحة حجز بسيطة بالعربية والإنجليزية حسب العلاج والوقت، ليؤدي زر الحجز الإلكتروني ما يعد به."
+   },
+   {
+    "h": "ريلز قصيرة لإنستغرام",
+    "p": "شروحات موشن للتنظيف والتبييض والزراعة يحفظها المرضى ويشاركونها."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن مرضاكم وأهم علاجاتكم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "صورة واحدة للعيادة وريل واحد."
+   },
+   {
+    "h": "تحديث الموقع",
+    "p": "صور جديدة وصفحة حجز بأسلوب واحد."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "منشورات وريلز جديدة كل شهر."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك عيادة كونفيدنتال. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "id-carly",
+   "en_title": "Identity · CARLY",
+   "en_cap": "Logo, palette, type and mockups.",
+   "ar_title": "هوية · CARLY",
+   "ar_cap": "شعار وألوان وخطوط ونماذج تطبيق."
+  }
+ ],
+ "kind": "client"
+}

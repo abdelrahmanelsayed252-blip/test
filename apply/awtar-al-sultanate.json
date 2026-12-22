@@ -1,0 +1,128 @@
+{
+ "slug": "awtar-al-sultanate",
+ "company": "Awtar Al Sultanate",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Awtar Al Sultanate | Abdelrahman Elsayed",
+  "tag": "Prepared for Awtar Al Sultanate · Muscat",
+  "eyebrow": "Collaboration · Fragrance visuals",
+  "h1": "Perfumes named after maqams <em>deserve to be heard.</em>",
+  "lead": "Hi Awtar team, I'm Abdelrahman, a graphic and motion designer who has worked with 20+ Gulf brands. Naming blends after maqams like Hijaz and Rast is a rare idea, and \"A note for every soul\" says it well. I made this page with a few ideas to bring that music into your visuals.",
+  "why_title": "What I could do for Awtar Al Sultanate",
+  "why": [
+   {
+    "h": "A visual for every maqam",
+    "p": "Each blend gets its own AI scene and colour mood, matched to its maqam, so the range reads like one album."
+   },
+   {
+    "h": "Motion with rhythm",
+    "p": "Short reels cut to the rhythm of each maqam, for Instagram and the screens in your three branches."
+   },
+   {
+    "h": "A full Arabic store",
+    "p": "Your site has an Arabic switch but the text stays in English. A complete Arabic version of the store, fast on mobile."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your blends and the season ahead."
+   },
+   {
+    "h": "A first sample",
+    "p": "One blend as a scene and a short reel."
+   },
+   {
+    "h": "The full range",
+    "p": "Every maqam in one look, online and in store."
+   },
+   {
+    "h": "Seasonal campaigns",
+    "p": "Ramadan, Eid and gifting visuals."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Awtar Al Sultanate. I saw your page.",
+  "mail_subject": "Collaboration idea for Awtar Al Sultanate"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ أوتار السلطنة · مسقط",
+  "eyebrow": "تعاون · صور العطور",
+  "h1": "عطور تحمل أسماء المقامات <em>تستحق أن تُسمع.</em>",
+  "lead": "أهلاً فريق أوتار السلطنة، معكم عبدالرحمن، مصمم جرافيك وموشن عملت مع أكثر من 20 علامة تجارية خليجية. تسمية العطور بأسماء المقامات مثل الحجاز والرست فكرة نادرة، وتعبّر عنها عبارتكم عن نغمة لكل روح. جهزت لكم هذه الصفحة بأفكار تنقل هذه الموسيقى إلى صوركم.",
+  "why_title": "ماذا أستطيع أن أقدم لـ أوتار السلطنة",
+  "why": [
+   {
+    "h": "صورة لكل مقام",
+    "p": "لكل عطر مشهد بالذكاء الاصطناعي وأجواء لونية خاصة تناسب مقامه، لتبدو المجموعة كألبوم واحد."
+   },
+   {
+    "h": "موشن بإيقاع",
+    "p": "ريلز قصيرة على إيقاع كل مقام، لإنستغرام وشاشات فروعكم الثلاثة."
+   },
+   {
+    "h": "متجر عربي كامل",
+    "p": "في موقعكم زر للعربية لكن النص يبقى بالإنجليزية. نسخة عربية كاملة للمتجر وسريعة على الجوال."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن عطوركم والموسم القادم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عطر واحد في مشهد وريل قصير."
+   },
+   {
+    "h": "المجموعة كاملة",
+    "p": "كل المقامات بأسلوب واحد، على الإنترنت وفي الفروع."
+   },
+   {
+    "h": "حملات موسمية",
+    "p": "صور رمضان والعيد والهدايا."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك أوتار السلطنة. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A complete identity, from mark to applications.",
+   "ar_title": "هوية بصرية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة من الشعار إلى التطبيقات."
+  }
+ ],
+ "kind": "client"
+}

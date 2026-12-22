@@ -1,0 +1,128 @@
+{
+ "slug": "saar-fashion",
+ "company": "SAAR",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For SAAR | Abdelrahman Elsayed",
+  "tag": "Prepared for SAAR · Bousher, Muscat",
+  "eyebrow": "Collaboration · Collection visuals",
+  "h1": "Embroidery sells <em>when people see it move.</em>",
+  "lead": "Hi SAAR team, I'm Abdelrahman, a graphic and motion designer who has worked with 20+ Gulf brands. Your TARAF Eid pieces and the made-to-order Luxury Collection ship across the GCC, so I made this page with a few ideas to show that craft before Eid and Ramadan.",
+  "why_title": "What I could do for SAAR",
+  "why": [
+   {
+    "h": "AI lookbook scenes",
+    "p": "Each TARAF piece shown in a setting that fits it, from an Omani courtyard to an Eid evening, made with AI and finished by hand."
+   },
+   {
+    "h": "Detail reels",
+    "p": "Slow close-up motion on the embroidery, so the craft shows on a phone screen."
+   },
+   {
+    "h": "A finished collections page",
+    "p": "Your Collections menu link is still empty. A clean page for each collection, with the made-to-order story and lead time."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your pieces and your season plan."
+   },
+   {
+    "h": "A first sample",
+    "p": "One piece as a scene and a short reel."
+   },
+   {
+    "h": "Eid campaign",
+    "p": "Posts, stories and the collection page in one look."
+   },
+   {
+    "h": "Each new drop",
+    "p": "Visuals ready for every new collection."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is SAAR. I saw your page.",
+  "mail_subject": "Collaboration idea for SAAR"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ سار · بوشر، مسقط",
+  "eyebrow": "تعاون · صور المجموعات",
+  "h1": "التطريز يبيع <em>حين يراه الناس يتحرك.</em>",
+  "lead": "أهلاً فريق سار، معكم عبدالرحمن، مصمم جرافيك وموشن عملت مع أكثر من 20 علامة تجارية خليجية. قطع مجموعة TARAF للعيد والمجموعة الفاخرة حسب الطلب تُشحن إلى كل دول الخليج، فجهزت لكم هذه الصفحة بأفكار تعرض هذه الحرفة قبل رمضان والعيد.",
+  "why_title": "ماذا أستطيع أن أقدم لـ سار",
+  "why": [
+   {
+    "h": "مشاهد لوكبوك بالذكاء الاصطناعي",
+    "p": "كل قطعة من مجموعة TARAF في مشهد يناسبها، من فناء عُماني إلى أمسية عيد، بالذكاء الاصطناعي ومكتملة يدوياً."
+   },
+   {
+    "h": "ريلز للتفاصيل",
+    "p": "موشن بطيء عن قرب على التطريز، لتظهر الحرفة على شاشة الجوال."
+   },
+   {
+    "h": "صفحة مجموعات مكتملة",
+    "p": "رابط المجموعات في القائمة ما زال فارغاً. صفحة واضحة لكل مجموعة، مع قصة التفصيل حسب الطلب ومدة التنفيذ."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن قطعكم وخطة الموسم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "قطعة واحدة في مشهد وريل قصير."
+   },
+   {
+    "h": "حملة العيد",
+    "p": "منشورات وستوريز وصفحة المجموعة بأسلوب واحد."
+   },
+   {
+    "h": "كل إصدار جديد",
+    "p": "صور جاهزة لكل مجموعة جديدة."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك سار. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "A full brand identity, from logo to applications.",
+   "ar_title": "هوية · Gamela",
+   "ar_cap": "هوية بصرية كاملة من الشعار إلى التطبيقات."
+  }
+ ],
+ "kind": "client"
+}

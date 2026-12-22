@@ -1,0 +1,128 @@
+{
+ "slug": "details-boutique",
+ "company": "Details Boutique",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Details Boutique | Abdelrahman Elsayed",
+  "tag": "Prepared for Details Boutique · Bousher, Muscat",
+  "eyebrow": "Collaboration · Online shop and content",
+  "h1": "\"Everything under one roof.\" <em>Now let it show online too.</em>",
+  "lead": "Hi Details team, I'm Abdelrahman, a graphic and motion designer who also builds websites. Your homepage talks about 50+ designers, but the Fashion & Abaya category in your shop still says no products yet. I made this page with a few ideas to bring the boutique online.",
+  "why_title": "What I could do for Details Boutique",
+  "why": [
+   {
+    "h": "A shop that is ready",
+    "p": "An Arabic and English catalogue by designer, fast on mobile, with a WhatsApp order button on every piece."
+   },
+   {
+    "h": "Designer spotlights",
+    "p": "A post and reel series that introduces each designer in the store in one consistent look."
+   },
+   {
+    "h": "AI scenes for new arrivals",
+    "p": "Clean product scenes for each new piece, made in under an hour, ready for posts and the shop."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your designers and best sellers."
+   },
+   {
+    "h": "A first sample",
+    "p": "One designer page and one reel."
+   },
+   {
+    "h": "Shop launch",
+    "p": "The catalogue goes live with posts that point to it."
+   },
+   {
+    "h": "Steady content",
+    "p": "New arrivals and spotlights each month."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Details Boutique. I saw your page.",
+  "mail_subject": "Collaboration idea for Details Boutique"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ ديتيلز بوتيك · بوشر، مسقط",
+  "eyebrow": "تعاون · المتجر الإلكتروني والمحتوى",
+  "h1": "\"كل شيء تحت سقف واحد.\" <em>فليظهر ذلك على الإنترنت أيضاً.</em>",
+  "lead": "أهلاً فريق ديتيلز، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع أيضاً. تذكر صفحتكم الرئيسية أكثر من 50 مصممة، لكن قسم الأزياء والعبايات في المتجر ما زال بلا منتجات. جهزت لكم هذه الصفحة بأفكار تنقل البوتيك إلى الإنترنت.",
+  "why_title": "ماذا أستطيع أن أقدم لـ ديتيلز بوتيك",
+  "why": [
+   {
+    "h": "متجر جاهز",
+    "p": "كتالوج بالعربية والإنجليزية حسب المصممة، سريع على الجوال، مع زر طلب عبر واتساب لكل قطعة."
+   },
+   {
+    "h": "تعريف بالمصممات",
+    "p": "سلسلة منشورات وريلز تعرّف بكل مصممة في المتجر بأسلوب واحد."
+   },
+   {
+    "h": "مشاهد للقطع الجديدة",
+    "p": "مشاهد منتجات نظيفة لكل قطعة جديدة، تُنجز في أقل من ساعة، جاهزة للمنشورات والمتجر."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن المصممات والقطع الأكثر مبيعاً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "صفحة مصممة واحدة وريل واحد."
+   },
+   {
+    "h": "إطلاق المتجر",
+    "p": "ينطلق الكتالوج مع منشورات تقود إليه."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "قطع جديدة وتعريفات كل شهر."
+   }
+  ],
+  "cta_h": "هل يناسبكم حديث من 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، معك ديتيلز بوتيك. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand identity built for social first.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة للسوشيال أولاً."
+  }
+ ],
+ "kind": "client"
+}
