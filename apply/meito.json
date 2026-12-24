@@ -1,0 +1,128 @@
+{
+ "slug": "meito",
+ "company": "Meito",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Meito | Abdelrahman Elsayed",
+  "tag": "Prepared for Meito",
+  "eyebrow": "Collaboration · Visual content",
+  "h1": "Make every cup <em>look like your own mix.</em>",
+  "lead": "Hi Meito team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and motion menus for a Gulf coffee and pancake brand. Your new flagship at Oman Avenues Mall gave me a few ideas, so I made this page for Meito.",
+  "why_title": "What I could do for Meito",
+  "why": [
+   {
+    "h": "Drinks in fresh scenes",
+    "p": "Bubble teas, matcha and açaí bowls in new AI scenes, each made in under an hour and finished by hand."
+   },
+   {
+    "h": "Motion menus for the food court",
+    "p": "Short animated menus and offer reels for your screens and stories, so a build-your-own drink is easy to read at a glance."
+   },
+   {
+    "h": "A ready-order pager",
+    "p": "At a busy food court, a simple pager like the one I built for Pancakes Coffee: guests scan a QR code and their own phone rings when the order is ready."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the new flagship and what you want to push this season."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few drink scenes or one menu reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of posts, stories and screen content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Meito. I saw your page.",
+  "mail_subject": "Collaboration idea for Meito"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ ميتو",
+  "eyebrow": "تعاون · محتوى بصري",
+  "h1": "اجعلوا كل كوب <em>يشبه اختيار صاحبه.</em>",
+  "lead": "أهلاً فريق ميتو، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات وقوائم متحركة بالذكاء الاصطناعي لعلامة قهوة وبان كيك خليجية. فرعكم الرئيسي الجديد في عُمان أفنيوز مول ألهمني ببعض الأفكار، فجهزت هذه الصفحة لميتو.",
+  "why_title": "ماذا أستطيع أن أقدم لـ ميتو",
+  "why": [
+   {
+    "h": "مشروبات في مشاهد جديدة",
+    "p": "البابل تي والماتشا وأطباق الأساي في مشاهد جديدة بالذكاء الاصطناعي، كل مشهد في أقل من ساعة مع لمسة يدوية."
+   },
+   {
+    "h": "قوائم متحركة لمنطقة المطاعم",
+    "p": "قوائم وعروض متحركة قصيرة للشاشات والستوريز، لتكون خيارات تخصيص المشروب واضحة من النظرة الأولى."
+   },
+   {
+    "h": "جهاز تنبيه للطلبات",
+    "p": "في منطقة مطاعم مزدحمة، نظام بسيط مثل الذي بنيته لـ Pancakes Coffee: يمسح الضيف رمز QR فيرن هاتفه عندما يجهز طلبه."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الفرع الجديد وما تريدون التركيز عليه هذا الموسم."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة مشاهد لمشروباتكم أو ريل واحد لقائمتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم للبوستات والستوريز والشاشات بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك ميتو. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}

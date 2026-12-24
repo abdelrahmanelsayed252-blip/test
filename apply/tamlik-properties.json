@@ -1,0 +1,128 @@
+{
+ "slug": "tamlik-properties",
+ "company": "Tamlik",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Tamlik | Abdelrahman Elsayed",
+  "tag": "Prepared for Tamlik",
+  "eyebrow": "Collaboration · Property content",
+  "h1": "Let buyers see the home <em>before the viewing.</em>",
+  "lead": "Hi Tamlik team, I'm Abdelrahman, a graphic and motion designer who makes AI property visuals and video for Gulf real estate brands. You sell, lease and manage homes across Muscat, including freehold units for expat buyers, so I made this page with a few ideas for Tamlik.",
+  "why_title": "What I could do for Tamlik",
+  "why": [
+   {
+    "h": "Lifestyle scenes for listings",
+    "p": "Empty units shown furnished and lived in, made with AI and finished by hand, so a listing stands out on the portals."
+   },
+   {
+    "h": "Short listing reels",
+    "p": "Quick reels for each featured property, with clear Arabic and English text for buyers in Oman and abroad."
+   },
+   {
+    "h": "A page for freehold buyers",
+    "p": "A fast Arabic and English landing page that explains freehold buying for expats and sends leads straight to your agents."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the listings you want to move first."
+   },
+   {
+    "h": "A first sample",
+    "p": "Lifestyle scenes or one reel for a property you choose."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of listing content in one look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We see which listings got more enquiries and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Tamlik. I saw your page.",
+  "mail_subject": "Collaboration idea for Tamlik"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ تمليك",
+  "eyebrow": "تعاون · محتوى عقاري",
+  "h1": "دعوا المشتري يرى البيت <em>قبل المعاينة.</em>",
+  "lead": "أهلاً فريق تمليك، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات عقارية بالذكاء الاصطناعي لعلامات عقارية خليجية. أنتم تبيعون وتؤجرون وتديرون العقارات في مسقط، ومنها وحدات التملك الحر للمقيمين والأجانب، لذلك جهزت هذه الصفحة بأفكار لتمليك.",
+  "why_title": "ماذا أستطيع أن أقدم لـ تمليك",
+  "why": [
+   {
+    "h": "مشاهد حياة للعقارات",
+    "p": "الوحدات الفارغة تظهر مفروشة ومسكونة، بالذكاء الاصطناعي مع لمسة يدوية، ليبرز الإعلان على المنصات العقارية."
+   },
+   {
+    "h": "ريلز قصيرة للعقارات",
+    "p": "ريل سريع لكل عقار مميز، بنصوص عربية وإنجليزية واضحة للمشترين داخل عُمان وخارجها."
+   },
+   {
+    "h": "صفحة للتملك الحر",
+    "p": "صفحة هبوط سريعة بالعربي والإنجليزي تشرح التملك الحر للأجانب وترسل الطلبات مباشرة إلى وكلائكم."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العقارات التي تريدون تسويقها أولاً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "مشاهد حياة أو ريل واحد لعقار تختارونه."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم للعقارات بأسلوب واحد."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "نرى أي العقارات حصلت على استفسارات أكثر ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك تمليك. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "A launch visual for a Gulf villa project.",
+   "ar_title": "صورة رئيسية · إطلاق فلل",
+   "ar_cap": "صورة إطلاق لمشروع فلل خليجي."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI video · Real estate",
+   "en_cap": "AI lifestyle scenes and talking-character ads.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · عقارات",
+   "ar_cap": "مشاهد حياة وإعلانات بشخصيات متحدثة بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across every post.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "هوية ثابتة في كل منشور."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UGC-style ads",
+   "en_cap": "UGC-style ads made with AI for a UAE brand.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · إعلانات UGC",
+   "ar_cap": "إعلانات بأسلوب UGC بالذكاء الاصطناعي لعلامة إماراتية."
+  }
+ ],
+ "kind": "client"
+}
