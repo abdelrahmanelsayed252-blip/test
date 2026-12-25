@@ -1,0 +1,128 @@
+{
+ "slug": "boxha",
+ "company": "Boxha Coffee & Roasters",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "eyebrow": "Collaboration · Coffee visuals",
+  "h1": "Five origins. <em>Let each bag look different.</em>",
+  "lead": "Hi Boxha team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes for a Gulf coffee brand. Your shop lists Colombia Geisha, Pink Bourbon, Honey and a Guji from Ethiopia, so I made this page with ideas to give each one its own look.",
+  "why_title": "What I could do for Boxha",
+  "why": [
+   {
+    "h": "A scene for every coffee",
+    "p": "Each bag in its own setting that hints at its origin and taste, made with AI and finished by hand."
+   },
+   {
+    "h": "Wholesale and academy content",
+    "p": "Clear visuals for private label, café supply and the Barista Academy, so each service is easy to understand."
+   },
+   {
+    "h": "A sharper online shop",
+    "p": "I also design and build websites. A cleaner shop with one-tap WhatsApp ordering is a small project."
+   }
+  ],
+  "mail_subject": "Coffee visual ideas for Boxha",
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Boxha. I saw your page.",
+  "title": "For Boxha | Abdelrahman Elsayed",
+  "tag": "Prepared for Boxha"
+ },
+ "ar": {
+  "eyebrow": "تعاون · صور القهوة",
+  "h1": "خمسة أصول. <em>لكل كيس شكل مختلف.</em>",
+  "lead": "أهلاً فريق بوكسها، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي لعلامة قهوة خليجية. متجركم يعرض كولومبيا جيشا وبينك بوربون وهاني وقهوة جوجي الإثيوبية، فجهزت لكم هذه الصفحة بأفكار تمنح كل قهوة شكلها الخاص.",
+  "why_title": "ماذا أستطيع أن أقدم لبوكسها",
+  "why": [
+   {
+    "h": "مشهد لكل قهوة",
+    "p": "كل كيس في مشهد يلمّح إلى أصله ونكهته، بالذكاء الاصطناعي ومكتمل يدوياً."
+   },
+   {
+    "h": "محتوى الجملة والأكاديمية",
+    "p": "صور واضحة للعلامة الخاصة وتوريد المقاهي وأكاديمية الباريستا، ليسهل فهم كل خدمة."
+   },
+   {
+    "h": "متجر إلكتروني أوضح",
+    "p": "أصمم وأبني المواقع أيضاً، ومتجر أنظف مع طلب سريع عبر واتساب مشروع صغير."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على منتجاتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك بوكسها. اطلعت على صفحتك.",
+  "tag": "مُعدّة لـ بوكسها"
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A full identity for a Saudi food brand.",
+   "ar_title": "هوية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة لعلامة أغذية سعودية."
+  }
+ ],
+ "kind": "client"
+}

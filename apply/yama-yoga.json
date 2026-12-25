@@ -1,0 +1,129 @@
+{
+ "slug": "yama-yoga",
+ "company": "Yama Yoga",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "eyebrow": "Collaboration · Studio content",
+  "h1": "Two studios, one calm feeling. <em>Make it easy to book.</em>",
+  "lead": "Hi Yama Yoga team, I'm Abdelrahman, a graphic and motion designer who also builds websites and small apps. With studios in Qurum and Seeb, Ashtanga and Vinyasa classes and teacher training, I made this page with a few ideas for Yama.",
+  "why_title": "What I could do for Yama Yoga",
+  "why": [
+   {
+    "h": "A simple booking page",
+    "p": "One page per branch with the week's schedule and a booking button, in Arabic and English."
+   },
+   {
+    "h": "Class reels",
+    "p": "Short, calm reels for each class style and for teacher training intakes."
+   },
+   {
+    "h": "One look for both studios",
+    "p": "Posts and stories for Qurum and Seeb in the same style, so both feel like one Yama."
+   }
+  ],
+  "mail_subject": "A booking idea for Yama Yoga",
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Yama Yoga. I saw your page.",
+  "title": "For Yama Yoga | Abdelrahman Elsayed",
+  "tag": "Prepared for Yama Yoga"
+ },
+ "ar": {
+  "eyebrow": "تعاون · محتوى الاستوديو",
+  "h1": "استوديوهان بإحساس هادئ واحد. <em>اجعلوا الحجز سهلاً.</em>",
+  "lead": "أهلاً فريق ياما يوغا، معكم عبدالرحمن، مصمم جرافيك وموشن أبني المواقع والتطبيقات الصغيرة أيضاً. مع استوديوهين في القرم والسيب وحصص أشتانغا وفينياسا وتدريب المدربين، جهزت لكم هذه الصفحة بأفكار لياما.",
+  "why_title": "ماذا أستطيع أن أقدم لياما يوغا",
+  "why": [
+   {
+    "h": "صفحة حجز بسيطة",
+    "p": "صفحة لكل فرع بجدول الأسبوع وزر حجز، بالعربية والإنجليزية."
+   },
+   {
+    "h": "ريلز للحصص",
+    "p": "ريلز قصيرة هادئة لكل نوع حصة ولدفعات تدريب المدربين."
+   },
+   {
+    "h": "هوية واحدة للفرعين",
+    "p": "بوستات وستوريز للقرم والسيب بنفس الأسلوب، ليشعر الناس أنهما ياما واحدة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على منتجاتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك ياما يوغا. اطلعت على صفحتك.",
+  "tag": "مُعدّة لـ ياما يوغا",
+  "title": "For Yama Yoga | Abdelrahman Elsayed"
+ },
+ "images": [
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Monthly content in one consistent look.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "محتوى شهري بأسلوب واحد ثابت."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "Logo, colours and type in one system.",
+   "ar_title": "هوية · IVY",
+   "ar_cap": "شعار وألوان وخطوط في نظام واحد."
+  }
+ ],
+ "kind": "client"
+}

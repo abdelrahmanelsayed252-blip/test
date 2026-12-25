@@ -1,0 +1,128 @@
+{
+ "slug": "wave-homes",
+ "company": "Wave Homes",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "eyebrow": "Collaboration · Property visuals",
+  "h1": "Al Mouj, Muscat Hills, Jebel Sifah. <em>Show the life, not just the unit.</em>",
+  "lead": "Hi Wave Homes team, I'm Abdelrahman, a graphic and motion designer working with Gulf real estate brands. You rent, sell and manage homes across Al Mouj, Muscat Hills, Jebel Sifah and Muscat Bay, so I made this page with a few ideas for your listings.",
+  "why_title": "What I could do for Wave Homes",
+  "why": [
+   {
+    "h": "AI lifestyle scenes",
+    "p": "Your homes shown furnished, at sunset or by the water, made with AI and finished by hand."
+   },
+   {
+    "h": "Listing reels",
+    "p": "Short reels for each new rental or sale, ready for Instagram and WhatsApp."
+   },
+   {
+    "h": "A fresh listings site",
+    "p": "I also design and build websites in Arabic and English, so each listing can have clear photos, prices and one WhatsApp button."
+   }
+  ],
+  "mail_subject": "A few listing ideas for Wave Homes",
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Wave Homes. I saw your page.",
+  "title": "For Wave Homes | Abdelrahman Elsayed",
+  "tag": "Prepared for Wave Homes"
+ },
+ "ar": {
+  "eyebrow": "تعاون · صور العقارات",
+  "h1": "الموج، تلال مسقط، جبل السيفة. <em>اعرضوا أسلوب الحياة، وليس الوحدة فقط.</em>",
+  "lead": "أهلاً فريق ويف هومز، معكم عبدالرحمن، مصمم جرافيك وموشن يعمل مع علامات عقارية خليجية. تؤجرون وتبيعون وتديرون منازل في الموج وتلال مسقط وجبل السيفة وخليج مسقط، فجهزت لكم هذه الصفحة بأفكار لإعلاناتكم.",
+  "why_title": "ماذا أستطيع أن أقدم لويف هومز",
+  "why": [
+   {
+    "h": "مشاهد حياة بالذكاء الاصطناعي",
+    "p": "منازلكم مفروشة، وقت الغروب أو قرب البحر، بالذكاء الاصطناعي ومكتملة يدوياً."
+   },
+   {
+    "h": "ريلز للإعلانات",
+    "p": "ريلز قصيرة لكل وحدة جديدة للإيجار أو البيع، جاهزة لإنستغرام وواتساب."
+   },
+   {
+    "h": "موقع إعلانات جديد",
+    "p": "أصمم وأبني المواقع بالعربية والإنجليزية، ليكون لكل إعلان صور واضحة وسعر وزر واتساب واحد."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على منتجاتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك ويف هومز. اطلعت على صفحتك.",
+  "tag": "مُعدّة لـ ويف هومز"
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "A launch visual for a residential project.",
+   "ar_title": "صورة رئيسية · إطلاق فلل",
+   "ar_cap": "صورة إطلاق لمشروع سكني."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI video · Siredo 2026",
+   "en_cap": "An AI podcast host for a real estate exhibition.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Siredo 2026",
+   "ar_cap": "مقدم بودكاست بالذكاء الاصطناعي لمعرض عقاري."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offers and launches made easy to read.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "عروض وإطلاقات واضحة وسهلة القراءة."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · Ozone International UAE",
+   "en_cap": "UGC-style ads made with AI video tools.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Ozone International",
+   "ar_cap": "إعلانات بأسلوب UGC بأدوات الفيديو بالذكاء الاصطناعي."
+  }
+ ],
+ "kind": "client"
+}

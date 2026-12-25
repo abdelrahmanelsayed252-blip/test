@@ -1,30 +1,29 @@
 {
- "slug": "modern-oman-bakery",
- "company": "Modern Oman Bakery",
+ "slug": "bakers-den",
+ "company": "Bakers Den",
  "default_lang": "en",
  "country_en": "Oman",
  "country_ar": "عُمان",
  "en": {
-  "title": "For Modern Oman Bakery | Abdelrahman Elsayed",
-  "tag": "Prepared for Modern Oman Bakery",
   "eyebrow": "Collaboration · Cake visuals",
-  "h1": "Make every cake <em>look worth ordering.</em>",
-  "lead": "Hi Modern Oman Bakery team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and motion menus for a Gulf coffee and pancake brand. With National Day cakes and the mirror cake range on your site, I made this page with a few ideas.",
-  "why_title": "What I could do for Modern Oman Bakery",
+  "h1": "From a 2012 hobby to your own studio. <em>Let every cake sell itself.</em>",
+  "lead": "Hi Bakers Den team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and motion for a Gulf coffee and dessert brand. Your National Day and Omani Women's Day cakes caught my eye, so I made this page with a few ideas.",
+  "why_title": "What I could do for Bakers Den",
   "why": [
    {
-    "h": "One scene per cake",
-    "p": "The Marble Mirror, Pineapple Mirror and Maltesers cakes each in their own AI scene."
+    "h": "Seasonal cake scenes",
+    "p": "Each special cake in a festive scene for its occasion, made with AI and finished by hand."
    },
    {
-    "h": "Season reels",
-    "p": "Short reels for National Day, Eid and same-day delivery."
+    "h": "Short cake reels",
+    "p": "Reels that show the cake being revealed, ready for stories and WhatsApp status."
    },
    {
-    "h": "Motion menus",
-    "p": "Animated menus for branch screens, in Arabic and English."
+    "h": "A cake menu page",
+    "p": "I also build simple sites: a menu page by occasion, with one WhatsApp button per cake."
    }
   ],
+  "mail_subject": "Cake visual ideas for Bakers Den",
   "steps_title": "How we would start",
   "steps_sub": "Small, fast, and easy to say no to.",
   "steps": [
@@ -47,27 +46,27 @@
   ],
   "cta_h": "Can we talk for 15 minutes?",
   "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
-  "wa_text": "Hi Abdelrahman, this is Modern Oman Bakery. I saw your page.",
-  "mail_subject": "Collaboration idea for Modern Oman Bakery"
+  "wa_text": "Hi Abdelrahman, this is Bakers Den. I saw your page.",
+  "title": "For Bakers Den | Abdelrahman Elsayed",
+  "tag": "Prepared for Bakers Den"
  },
  "ar": {
-  "tag": "مُعدّة لـ مخبز عُمان الحديث",
   "eyebrow": "تعاون · صور الكيك",
-  "h1": "اجعلوا كل كيكة <em>تستحق الطلب.</em>",
-  "lead": "أهلاً فريق مخبز عُمان الحديث، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات وقوائم متحركة بالذكاء الاصطناعي لعلامة قهوة وبان كيك خليجية. مع كيكات العيد الوطني ومجموعة الميرور كيك في موقعكم، جهزت لكم هذه الصفحة بعدة أفكار.",
-  "why_title": "ماذا أستطيع أن أقدم لـ مخبز عُمان الحديث",
+  "h1": "من هواية عام 2012 إلى استوديو خاص. <em>اجعلوا كل كيكة تبيع نفسها.</em>",
+  "lead": "أهلاً فريق بيكرز دن، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات وموشن بالذكاء الاصطناعي لعلامة قهوة وحلويات خليجية. لفتت نظري كيكات العيد الوطني ويوم المرأة العمانية، فجهزت لكم هذه الصفحة بأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لبيكرز دن",
   "why": [
    {
-    "h": "مشهد لكل كيكة",
-    "p": "ماربل ميرور وأناناس ميرور ومالتيزرز، كل كيكة في مشهد خاص بالذكاء الاصطناعي."
+    "h": "مشاهد كيك للمواسم",
+    "p": "كل كيكة خاصة في مشهد احتفالي لمناسبتها، بالذكاء الاصطناعي ومكتملة يدوياً."
    },
    {
-    "h": "ريلز المواسم",
-    "p": "ريلز قصيرة للعيد الوطني والأعياد والتوصيل في نفس اليوم."
+    "h": "ريلز قصيرة للكيك",
+    "p": "ريلز تكشف الكيكة بشكل جميل، جاهزة للستوريز وحالة واتساب."
    },
    {
-    "h": "قوائم متحركة",
-    "p": "قوائم متحركة لشاشات الفروع بالعربية والإنجليزية."
+    "h": "صفحة قائمة الكيك",
+    "p": "أبني مواقع بسيطة أيضاً: قائمة حسب المناسبة مع زر واتساب لكل كيكة."
    }
   ],
   "steps_title": "كيف نبدأ",
@@ -92,7 +91,8 @@
   ],
   "cta_h": "نتكلم 15 دقيقة؟",
   "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
-  "wa_text": "أهلاً عبدالرحمن، معك مخبز عُمان الحديث. اطلعت على صفحتك."
+  "wa_text": "أهلاً عبدالرحمن، معك بيكرز دن. اطلعت على صفحتك.",
+  "tag": "مُعدّة لـ بيكرز دن"
  },
  "images": [
   {
@@ -101,13 +101,6 @@
    "en_cap": "Each product scene made in under an hour.",
    "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
    "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
-  },
-  {
-   "src": "ksa-day-meals",
-   "en_title": "Key visual · Saudi National Day",
-   "en_cap": "A national day campaign built around the menu.",
-   "ar_title": "صورة رئيسية · اليوم الوطني السعودي",
-   "ar_cap": "حملة لليوم الوطني مبنية على القائمة."
   },
   {
    "src": "motion-pancakes",
@@ -122,6 +115,13 @@
    "en_cap": "One idea carried across posts, stories and ads.",
    "ar_title": "صورة رئيسية · حملة توصيل",
    "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Monthly content in one consistent look.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "محتوى شهري بأسلوب واحد ثابت."
   }
  ],
  "kind": "client"

@@ -1,0 +1,128 @@
+{
+ "slug": "neeb-roastery",
+ "company": "Neeb",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "eyebrow": "Collaboration · Coffee content",
+  "h1": "Illustrated bags. <em>Now give them a world to live in.</em>",
+  "lead": "Hi Neeb team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes for a Gulf coffee brand. Your illustrated bags, Oman-wide delivery and private label from 100 kg stood out, so I made this page with a few ideas for Neeb.",
+  "why_title": "What I could do for Neeb",
+  "why": [
+   {
+    "h": "AI scenes for each bag",
+    "p": "Every coffee in a scene built from its own illustration, made with AI and finished by hand."
+   },
+   {
+    "h": "Motion for the artwork",
+    "p": "Short reels that bring the bag illustrations to life for stories and ads."
+   },
+   {
+    "h": "Wholesale visuals",
+    "p": "Clear posts and a one-page offer for cafés and private label clients."
+   }
+  ],
+  "mail_subject": "Coffee visual ideas for Neeb",
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand what you sell and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built around your own products."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Neeb. I saw your page.",
+  "title": "For Neeb | Abdelrahman Elsayed",
+  "tag": "Prepared for Neeb"
+ },
+ "ar": {
+  "eyebrow": "تعاون · محتوى القهوة",
+  "h1": "أكياس مرسومة. <em>امنحوها عالماً تعيش فيه.</em>",
+  "lead": "أهلاً فريق نيب، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي لعلامة قهوة خليجية. لفتت نظري أكياسكم المرسومة والتوصيل لكل عُمان والعلامة الخاصة من 100 كيلو، فجهزت لكم هذه الصفحة بأفكار لنيب.",
+  "why_title": "ماذا أستطيع أن أقدم لنيب",
+  "why": [
+   {
+    "h": "مشاهد لكل كيس",
+    "p": "كل قهوة في مشهد مستوحى من رسمتها، بالذكاء الاصطناعي ومكتمل يدوياً."
+   },
+   {
+    "h": "موشن للرسومات",
+    "p": "ريلز قصيرة تحرّك رسومات الأكياس للستوريز والإعلانات."
+   },
+   {
+    "h": "صور للجملة",
+    "p": "منشورات واضحة وعرض من صفحة واحدة للمقاهي وعملاء العلامة الخاصة."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم ما تقدمونه ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على منتجاتكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك نيب. اطلعت على صفحتك.",
+  "tag": "مُعدّة لـ نيب"
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offers and launches made easy to read.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "عروض وإطلاقات واضحة وسهلة القراءة."
+  },
+  {
+   "src": "id-khayrat",
+   "en_title": "Identity · Khayrat Al-Ahsa",
+   "en_cap": "A full identity for a Saudi food brand.",
+   "ar_title": "هوية · خيرات الأحساء",
+   "ar_cap": "هوية كاملة لعلامة أغذية سعودية."
+  }
+ ],
+ "kind": "client"
+}

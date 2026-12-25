@@ -1,0 +1,127 @@
+{
+ "slug": "ruwi-retail",
+ "company": "Ruwi Retail",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For your retail team in Ruwi | Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for a Muscat retail company · Ruwi",
+  "eyebrow": "Application · Graphic Designer",
+  "h1": "Posters that make people <em>walk into the store.</em>",
+  "lead": "Hello, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for brands in Saudi Arabia, the UAE, Oman and Qatar. I saw your Graphic Designer opening at your Ruwi office for designs and posters, so I made this page for you.",
+  "why_title": "What I'd bring to your store",
+  "why": [
+   {
+    "h": "Posters and offers",
+    "p": "Clear in-store posters and offer designs in Arabic and English, like my delivery campaign and Saudi National Day visuals."
+   },
+   {
+    "h": "Social from the same design",
+    "p": "Each poster turned into posts, stories and short motion reels in After Effects."
+   },
+   {
+    "h": "AI product scenes",
+    "p": "Products shown in fresh scenes in under an hour each, finished by hand."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Brief",
+    "p": "Learn the products, the customers and the next offer."
+   },
+   {
+    "h": "One key design",
+    "p": "A strong poster that sets the look."
+   },
+   {
+    "h": "Roll-out",
+    "p": "Print, posts and stories in the same style."
+   },
+   {
+    "h": "Review",
+    "p": "See what sold and improve the next one."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "I can relocate to Muscat and start within a week. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, we saw your page about the Graphic Designer role.",
+  "mail_subject": "Graphic Designer - Ruwi"
+ },
+ "ar": {
+  "tag": "مُعدّة لشركة تجزئة في مسقط · روي",
+  "eyebrow": "طلب توظيف · مصمم جرافيك",
+  "h1": "ملصقات تجعل الناس <em>يدخلون المتجر.</em>",
+  "lead": "مرحباً، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع علامات تجارية في السعودية والإمارات وعُمان وقطر. شاهدت إعلانكم عن وظيفة مصمم جرافيك في مكتبكم بروي للتصاميم والملصقات، فجهزت لكم هذه الصفحة.",
+  "why_title": "ماذا أضيف لمتجركم",
+  "why": [
+   {
+    "h": "ملصقات وعروض",
+    "p": "ملصقات وعروض واضحة داخل المتجر بالعربية والإنجليزية، مثل حملة التوصيل وتصاميم اليوم الوطني السعودي."
+   },
+   {
+    "h": "سوشيال من نفس التصميم",
+    "p": "كل ملصق يتحول إلى بوستات وستوريز وريلز موشن قصيرة على أفتر إفكتس."
+   },
+   {
+    "h": "مشاهد منتجات بالذكاء الاصطناعي",
+    "p": "منتجاتكم في مشاهد جديدة خلال أقل من ساعة لكل مشهد، مكتملة يدوياً."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "الموجز",
+    "p": "التعرف على المنتجات والعملاء والعرض القادم."
+   },
+   {
+    "h": "تصميم رئيسي",
+    "p": "ملصق قوي يحدد الأسلوب."
+   },
+   {
+    "h": "التنفيذ",
+    "p": "مطبوعات وبوستات وستوريز بنفس الأسلوب."
+   },
+   {
+    "h": "المراجعة",
+    "p": "معرفة ما باع وتطوير التالي."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "أستطيع الانتقال إلى مسقط والبدء خلال أسبوع، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعنا على صفحتك بخصوص وظيفة مصمم الجرافيك."
+ },
+ "images": [
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Social design · Campaign posts",
+   "en_cap": "Offers and launches made easy to read.",
+   "ar_title": "تصميم سوشيال · منشورات الحملات",
+   "ar_cap": "عروض وإطلاقات واضحة وسهلة القراءة."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربية والإنجليزية."
+  }
+ ]
+}
