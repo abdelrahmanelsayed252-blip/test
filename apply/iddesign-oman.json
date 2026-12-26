@@ -1,0 +1,128 @@
+{
+ "slug": "iddesign-oman",
+ "company": "IDdesign Oman",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For IDdesign Oman | Abdelrahman Elsayed",
+  "tag": "Prepared for IDdesign Oman",
+  "eyebrow": "Collaboration · Furniture visuals",
+  "h1": "KARE pieces at half price. <em>Show them at home.</em>",
+  "lead": "Hi IDdesign team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes for Gulf brands. Your Al Bahja store has KARE pieces at 25 to 50% off with “Limited Pieces” tags, and the shop shows them mostly as cut-out product shots. I made this page with a few ideas.",
+  "why_title": "What I could do for IDdesign",
+  "why": [
+   {
+    "h": "AI room scenes",
+    "p": "Sofas, lighting and wall art placed in styled Muscat homes, finished by hand to look real."
+   },
+   {
+    "h": "Sale reels",
+    "p": "Short motion reels for the countdown sale and last pieces."
+   },
+   {
+    "h": "One look for every channel",
+    "p": "Posts, stories and web banners in the same style as the store."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand your projects and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built from your own work."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is IDdesign Oman. I saw your page.",
+  "mail_subject": "Collaboration idea for IDdesign Oman"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ آي دي ديزاين عُمان",
+  "eyebrow": "تعاون · محتوى الأثاث",
+  "h1": "قطع KARE بنصف السعر. <em>اعرضوها داخل البيت.</em>",
+  "lead": "أهلاً فريق آي دي ديزاين، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي لعلامات تجارية خليجية. متجركم في البهجة يعرض قطع KARE بخصم من 25 إلى 50% مع علامة «قطع محدودة»، والمتجر الإلكتروني يعرضها غالباً كصور منتجات مفرّغة. جهزت لكم هذه الصفحة ببعض الأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لآي دي ديزاين",
+  "why": [
+   {
+    "h": "مشاهد غرف بالذكاء الاصطناعي",
+    "p": "الكنب والإضاءة واللوحات داخل بيوت مسقطية منسقة، مكتملة يدوياً لتبدو حقيقية."
+   },
+   {
+    "h": "ريلز للتخفيضات",
+    "p": "ريلز موشن قصيرة لعروض العد التنازلي وآخر القطع."
+   },
+   {
+    "h": "هوية واحدة في كل القنوات",
+    "p": "بوستات وستوريز وبانرات للموقع بنفس أسلوب المتجر."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم مشاريعكم ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على أعمالكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك آي دي ديزاين عُمان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  }
+ ],
+ "kind": "client"
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "bmtc-interior",
+ "company": "BMTC Interior Design & Fitouts",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For BMTC Interior Design & Fitouts | Abdelrahman Elsayed",
+  "tag": "Prepared for BMTC Interior Design & Fitouts",
+  "eyebrow": "Collaboration · Fit-out content",
+  "h1": "500+ projects. <em>Let people see them.</em>",
+  "lead": "Hi BMTC team, I'm Abdelrahman, a graphic and motion designer who works with Gulf brands. Your site says 500+ projects across offices, retail, restaurants and villas, but the gallery runs on a single stock photo. I made this page with a few ideas to put your own work up front.",
+  "why_title": "What I could do for BMTC",
+  "why": [
+   {
+    "h": "Your projects as reels",
+    "p": "Site photos and walkthrough clips cut into short reels for each sector you serve."
+   },
+   {
+    "h": "AI concept visuals",
+    "p": "Quick concept scenes for pitches, so a client sees the space before the quote."
+   },
+   {
+    "h": "A real gallery",
+    "p": "A rebuilt Arabic and English site with project pages by sector. I design and build it myself."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand your projects and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built from your own work."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is BMTC. I saw your page.",
+  "mail_subject": "Collaboration idea for BMTC"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ BMTC للتصميم الداخلي والتشطيبات",
+  "eyebrow": "تعاون · محتوى التشطيبات",
+  "h1": "أكثر من 500 مشروع. <em>دعوا الناس يرونها.</em>",
+  "lead": "أهلاً فريق BMTC، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل مع علامات تجارية خليجية. موقعكم يذكر أكثر من 500 مشروع للمكاتب والمحلات والمطاعم والفلل، لكن المعرض يعتمد على صورة واحدة جاهزة. جهزت لكم هذه الصفحة بأفكار لتقديم أعمالكم الحقيقية أولاً.",
+  "why_title": "ماذا أستطيع أن أقدم لـ BMTC",
+  "why": [
+   {
+    "h": "مشاريعكم في ريلز",
+    "p": "صور المواقع ومقاطع الجولات تتحول إلى ريلز قصيرة لكل قطاع تخدمونه."
+   },
+   {
+    "h": "صور تصورية بالذكاء الاصطناعي",
+    "p": "مشاهد سريعة للعروض، ليرى العميل المساحة قبل عرض السعر."
+   },
+   {
+    "h": "معرض أعمال حقيقي",
+    "p": "موقع جديد بالعربي والإنجليزي بصفحات مشاريع حسب القطاع، أصممه وأبنيه بنفسي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم مشاريعكم ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على أعمالكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك BMTC للتصميم الداخلي والتشطيبات. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

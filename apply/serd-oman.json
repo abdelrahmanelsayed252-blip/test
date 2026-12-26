@@ -1,0 +1,128 @@
+{
+ "slug": "serd-oman",
+ "company": "SERD",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For SERD | Abdelrahman Elsayed",
+  "tag": "Prepared for SERD",
+  "eyebrow": "Collaboration · Interior visuals",
+  "h1": "You bring the showroom to them. <em>Let the feed do it too.</em>",
+  "lead": "Hi SERD team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes for Gulf brands. You sell wall coverings, cladding, flooring and window coverings and bring samples to the client, but the site still shows empty 3D rooms from 2023. I made this page with a few ideas.",
+  "why_title": "What I could do for SERD",
+  "why": [
+   {
+    "h": "Your finishes in real rooms",
+    "p": "AI room scenes with your actual wallpapers and cladding, finished by hand to look real."
+   },
+   {
+    "h": "Swatch-to-room reels",
+    "p": "Short reels that move from a sample in hand to the finished wall."
+   },
+   {
+    "h": "A fresh website",
+    "p": "A fast Arabic and English site with a finishes catalogue and a WhatsApp visit request. I design and build it myself."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes to understand your projects and who you want to reach."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel built from your own work."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "A steady flow of content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at what worked and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is SERD. I saw your page.",
+  "mail_subject": "Collaboration idea for SERD"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ سرد",
+  "eyebrow": "تعاون · محتوى الديكور",
+  "h1": "تحضرون المعرض إلى العميل. <em>دعوا الحساب يفعل ذلك أيضاً.</em>",
+  "lead": "أهلاً فريق سرد، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي لعلامات تجارية خليجية. تبيعون ورق الجدران والتكسيات والأرضيات والستائر وتحضرون العينات إلى العميل، لكن الموقع ما زال يعرض غرفاً فارغة ثلاثية الأبعاد من 2023. جهزت لكم هذه الصفحة ببعض الأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لسرد",
+  "why": [
+   {
+    "h": "تشطيباتكم داخل غرف حقيقية",
+    "p": "مشاهد غرف بالذكاء الاصطناعي بورق الجدران والتكسيات الفعلية لديكم، مكتملة يدوياً لتبدو حقيقية."
+   },
+   {
+    "h": "ريلز من العينة إلى الغرفة",
+    "p": "ريلز قصيرة تنتقل من العينة في اليد إلى الجدار المكتمل."
+   },
+   {
+    "h": "موقع جديد",
+    "p": "موقع سريع بالعربي والإنجليزي بكتالوج للتشطيبات وطلب زيارة عبر واتساب، أصممه وأبنيه بنفسي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة لنفهم مشاريعكم ومن تريدون الوصول إليه."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد مبني على أعمالكم."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "ننظر إلى ما نجح ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك سرد. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "A consistent look across a full month of posts.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "أسلوب ثابت على مدار شهر كامل من البوستات."
+  }
+ ],
+ "kind": "client"
+}
