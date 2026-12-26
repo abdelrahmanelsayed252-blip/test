@@ -97,31 +97,31 @@
  "images": [
   {
    "src": "social-1",
-   "en_title": "Social posts",
-   "en_cap": "Static posts designed by hand.",
-   "ar_title": "بوستات سوشيال",
+   "en_title": "Social posts · Gulf brands",
+   "en_cap": "Static posts, designed by hand.",
+   "ar_title": "بوستات سوشيال · علامات خليجية",
    "ar_cap": "بوستات ثابتة بتصميم يدوي."
   },
   {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela Beauty Clinic",
+   "en_cap": "A calm, premium look for a beauty brand.",
+   "ar_title": "هوية بصرية · عيادة جميلة للتجميل",
+   "ar_cap": "هوية هادئة وفخمة لعلامة تجميل."
+  },
+  {
    "src": "social-2",
+   "en_title": "Offer and campaign posts",
+   "en_cap": "Clear offers that read in one glance.",
+   "ar_title": "بوستات عروض وحملات",
+   "ar_cap": "عروض واضحة تنقرأ من أول نظرة."
+  },
+  {
+   "src": "social-3",
    "en_title": "Social series",
-   "en_cap": "One look across posts and stories.",
+   "en_cap": "One look across a whole month.",
    "ar_title": "سلسلة سوشيال",
-   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
-  },
-  {
-   "src": "skincare",
-   "en_title": "Beauty visual",
-   "en_cap": "Soft, clean scenes for beauty brands.",
-   "ar_title": "تصميم للجمال والعناية",
-   "ar_cap": "مشاهد ناعمة ونظيفة لعلامات الجمال."
-  },
-  {
-   "src": "id-ivy",
-   "en_title": "Identity · IVY",
-   "en_cap": "A brand look built to stay recognisable.",
-   "ar_title": "هوية بصرية · IVY",
-   "ar_cap": "هوية مصممة لتبقى سهلة التمييز."
+   "ar_cap": "أسلوب واحد طول الشهر."
   }
  ],
  "kind": "client"
