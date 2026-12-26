@@ -1,0 +1,128 @@
+{
+ "slug": "amarles",
+ "company": "Amarles Salon",
+ "default_lang": "ar",
+ "country_en": "Saudi Arabia",
+ "country_ar": "السعودية",
+ "en": {
+  "title": "For Amarles Salon | Abdelrahman Elsayed",
+  "tag": "Prepared for Amarles Salon",
+  "eyebrow": "Post design · Booking system",
+  "h1": "Your work already looks good. <em>Your posts should too.</em>",
+  "lead": "Hi Amarles team, I'm Abdelrahman, a graphic designer with 6+ years designing social posts for Gulf brands. I saw your post looking for a designer, went through your Instagram, your site and your reviews (4.8 from 575 is not easy), and made this page for you, plus a small free gift: a booking system in your own colours.",
+  "why_title": "What I'd do for Amarles",
+  "why": [
+   {
+    "h": "Static posts, made by hand",
+    "p": "Designed by me in Illustrator and Photoshop, no AI. Olive, cream and your yellow, with the same clean look as your logo, so every post looks like Amarles before anyone reads the name."
+   },
+   {
+    "h": "Series that are easy to keep up",
+    "p": "Fixed layouts for your offers, before/after nails, hair results, reviews and Riyadh Season, so each new post takes less time and the grid stays tidy."
+   },
+   {
+    "h": "A free booking system",
+    "p": "A booking page in your identity where taken times disappear, plus a salon dashboard to confirm, remind or cancel with one WhatsApp tap. It's yours to try, free."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "One test post",
+    "p": "You send one topic, I send the design within 24 to 48 hours."
+   },
+   {
+    "h": "Two rounds of edits",
+    "p": "Up to two revisions on every design, included in the price."
+   },
+   {
+    "h": "A fixed price",
+    "p": "Per design, within your budget, agreed before I start."
+   },
+   {
+    "h": "Monthly if you like it",
+    "p": "A steady batch of posts in the same look."
+   }
+  ],
+  "cta_h": "Shall I start with one test post?",
+  "cta_p": "Message me on WhatsApp or by email. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Amarles Salon. We saw your page.",
+  "mail_subject": "Post design for Amarles Salon"
+ },
+ "ar": {
+  "tag": "مُعدّة لصالون أمارلس",
+  "eyebrow": "تصميم بوستات · نظام حجز",
+  "h1": "شغلكم في الصالون جميل. <em>خلّوا بوستاتكم بنفس المستوى.</em>",
+  "lead": "أهلاً فريق أمارلس، معكم عبدالرحمن، مصمم جرافيك بخبرة أكثر من 6 سنوات في تصميم بوستات السوشيال لعلامات خليجية. شفت إعلانكم إنكم تدورون مصمم، وتصفحت حسابكم وموقعكم وتقييماتكم (4.8 من 575 تقييم مو شي سهل)، وجهزت لكم هذه الصفحة ومعها هدية صغيرة مجانية: نظام حجز بألوان هويتكم.",
+  "why_title": "وش أقدر أسوي لأمارلس",
+  "why": [
+   {
+    "h": "بوستات ثابتة بتصميم يدوي",
+    "p": "أصممها بنفسي على Illustrator وPhotoshop بدون ذكاء اصطناعي. بالزيتي والكريمي والأصفر حقكم، وبنفس بساطة شعاركم، عشان يعرفون إن البوست من أمارلس قبل ما يقرون الاسم."
+   },
+   {
+    "h": "قوالب ثابتة تسهّل الشغل",
+    "p": "تصميم ثابت للعروض، وقبل وبعد للأظافر، ونتائج الشعر، وآراء العميلات، وموسم الرياض. كل بوست جديد يطلع أسرع، والحساب يبقى مرتب ومتناسق."
+   },
+   {
+    "h": "نظام حجز مجاني",
+    "p": "صفحة حجز بهويتكم تختفي منها الأوقات المحجوزة، ومعها لوحة للصالون تأكدون فيها الحجز أو تذكّرون العميلة أو تلغون بضغطة واتساب. جربوه مجاناً."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، وما تلزمكم بشي.",
+  "steps": [
+   {
+    "h": "بوست تجريبي واحد",
+    "p": "ترسلون لي موضوع واحد، وأسلمكم التصميم خلال 24 إلى 48 ساعة."
+   },
+   {
+    "h": "تعديلين على كل تصميم",
+    "p": "لحد تعديلين على كل بوست، داخلين في السعر."
+   },
+   {
+    "h": "سعر ثابت",
+    "p": "لكل تصميم، ضمن ميزانيتكم، ونتفق عليه قبل ما أبدأ."
+   },
+   {
+    "h": "شهرياً إذا عجبكم",
+    "p": "دفعة منتظمة من البوستات بنفس الأسلوب."
+   }
+  ],
+  "cta_h": "أبدأ لكم ببوست تجريبي؟",
+  "cta_p": "راسلوني على الواتساب أو الإيميل، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك صالون أمارلس. شفنا صفحتك."
+ },
+ "images": [
+  {
+   "src": "social-1",
+   "en_title": "Social posts",
+   "en_cap": "Static posts designed by hand.",
+   "ar_title": "بوستات سوشيال",
+   "ar_cap": "بوستات ثابتة بتصميم يدوي."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "skincare",
+   "en_title": "Beauty visual",
+   "en_cap": "Soft, clean scenes for beauty brands.",
+   "ar_title": "تصميم للجمال والعناية",
+   "ar_cap": "مشاهد ناعمة ونظيفة لعلامات الجمال."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A brand look built to stay recognisable.",
+   "ar_title": "هوية بصرية · IVY",
+   "ar_cap": "هوية مصممة لتبقى سهلة التمييز."
+  }
+ ],
+ "kind": "client"
+}
