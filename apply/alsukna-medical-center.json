@@ -1,0 +1,128 @@
+{
+ "slug": "alsukna-medical-center",
+ "company": "ALSUKNA Medical Center",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "A few ideas for ALSUKNA Medical Center | Abdelrahman Elsayed",
+  "tag": "Prepared for ALSUKNA Medical Center",
+  "eyebrow": "Collaboration · Clinic content",
+  "h1": "Patients choose a clinic <em>they already trust online.</em>",
+  "lead": "Hi ALSUKNA team, I'm Abdelrahman, a graphic and motion designer who makes clear, calm visuals and AI video for Gulf brands. I saw that patients can reach you on WhatsApp, so I made this page with a few ideas to bring more of them to that chat.",
+  "why_title": "Ideas for ALSUKNA",
+  "why": [
+   {
+    "h": "Doctor and service posts",
+    "p": "A clean series that introduces each service and doctor in Arabic and English, in one calm look."
+   },
+   {
+    "h": "Short explainer reels",
+    "p": "Motion graphics and AI video that answer the questions patients ask most, without a film shoot."
+   },
+   {
+    "h": "A booking page",
+    "p": "A simple page where patients pick a service and a time, so the front desk spends less time on the phone."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes about the services you want more patients for."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few posts or one explainer reel."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Steady content in the same look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We look at which posts bring messages and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for ALSUKNA",
+  "mail_subject": "Ideas for ALSUKNA Medical Center"
+ },
+ "ar": {
+  "tag": "مُعدّة لمركز السكنى الطبي",
+  "eyebrow": "تعاون · محتوى للعيادة",
+  "h1": "المرضى يختارون العيادة <em>التي يثقون بها على الإنترنت.</em>",
+  "lead": "أهلاً فريق مركز السكنى، معكم عبدالرحمن، مصمم جرافيك وموشن أصنع صوراً هادئة وواضحة وفيديوهات بالذكاء الاصطناعي لعلامات خليجية. لاحظت أن المرضى يتواصلون معكم عبر الواتساب، فجهزت هذه الصفحة بأفكار لجذب المزيد منهم إلى تلك المحادثة.",
+  "why_title": "أفكار لمركز السكنى",
+  "why": [
+   {
+    "h": "بوستات الأطباء والخدمات",
+    "p": "سلسلة نظيفة تعرّف بكل خدمة وكل طبيب بالعربية والإنجليزية، بأسلوب هادئ واحد."
+   },
+   {
+    "h": "ريلز توضيحية قصيرة",
+    "p": "موشن جرافيك وفيديو بالذكاء الاصطناعي يجيب عن أكثر أسئلة المرضى، بدون تصوير."
+   },
+   {
+    "h": "صفحة حجز",
+    "p": "صفحة بسيطة يختار فيها المريض الخدمة والموعد، فيقل وقت الاستقبال على الهاتف."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الخدمات التي تريدون لها مرضى أكثر."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة بوستات أو ريل توضيحي واحد."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "محتوى منتظم بنفس الأسلوب."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "نرى أي البوستات تجلب رسائل ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لمركز السكنى"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ],
+ "kind": "client"
+}

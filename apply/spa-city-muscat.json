@@ -1,0 +1,128 @@
+{
+ "slug": "spa-city-muscat",
+ "company": "Spa City Muscat",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "A few ideas for Spa City Muscat | Abdelrahman Elsayed",
+  "tag": "Prepared for Spa City Muscat",
+  "eyebrow": "Collaboration · Spa content",
+  "h1": "Relaxation is easier to book <em>when people can feel it first.</em>",
+  "lead": "Hi Spa City team, I'm Abdelrahman, a graphic and motion designer who makes calm visuals and AI video for Gulf beauty and wellness brands. You take bookings on WhatsApp, so I made this page with a few ideas to fill more of those chats.",
+  "why_title": "Ideas for Spa City",
+  "why": [
+   {
+    "h": "Treatment visuals",
+    "p": "Soft, clean scenes for each treatment and package, finished by hand so they feel real."
+   },
+   {
+    "h": "Slow, calm reels",
+    "p": "Short motion pieces that show the mood of a visit, made for Instagram and WhatsApp status."
+   },
+   {
+    "h": "A booking page",
+    "p": "A simple Arabic and English page with your menu that opens a ready WhatsApp booking message."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes about your most booked treatments."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few visuals or one reel for one package."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Offers and posts in one calm look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We see which posts bring bookings and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Spa City",
+  "mail_subject": "Ideas for Spa City Muscat"
+ },
+ "ar": {
+  "tag": "مُعدّة لسبا سيتي مسقط",
+  "eyebrow": "تعاون · محتوى للسبا",
+  "h1": "الاسترخاء يُحجز بسهولة <em>عندما يشعر به الناس أولاً.</em>",
+  "lead": "أهلاً فريق سبا سيتي، معكم عبدالرحمن، مصمم جرافيك وموشن أصنع صوراً هادئة وفيديوهات بالذكاء الاصطناعي لعلامات الجمال والعافية في الخليج. تستقبلون الحجوزات عبر الواتساب، فجهزت هذه الصفحة بأفكار لزيادة تلك المحادثات.",
+  "why_title": "أفكار لسبا سيتي",
+  "why": [
+   {
+    "h": "صور الجلسات",
+    "p": "مشاهد ناعمة ونظيفة لكل جلسة وباقة، مكتملة يدوياً لتبدو حقيقية."
+   },
+   {
+    "h": "ريلز هادئة",
+    "p": "مقاطع موشن قصيرة تنقل أجواء الزيارة، مناسبة للإنستغرام وحالة الواتساب."
+   },
+   {
+    "h": "صفحة حجز",
+    "p": "صفحة بسيطة بالعربية والإنجليزية فيها قائمة الجلسات وتفتح رسالة حجز جاهزة على الواتساب."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن أكثر الجلسات حجزاً."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة صور أو ريل واحد لباقة واحدة."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "عروض وبوستات بأسلوب هادئ واحد."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "نرى أي البوستات تجلب حجوزات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لسبا سيتي"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "ai-zone",
+   "en_title": "AI video · Ozone International UAE",
+   "en_cap": "UGC-style AI ads made without a shoot.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · Ozone International",
+   "ar_cap": "إعلانات بأسلوب UGC بدون تصوير."
+  }
+ ],
+ "kind": "client"
+}

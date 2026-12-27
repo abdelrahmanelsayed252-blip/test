@@ -1,0 +1,128 @@
+{
+ "slug": "adam-bakery",
+ "company": "Adam Bakery",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "A few ideas for Adam Bakery | Abdelrahman Elsayed",
+  "tag": "Prepared for Adam Bakery",
+  "eyebrow": "Collaboration · Bakery content",
+  "h1": "Fresh manakish sells itself <em>when people can see it.</em>",
+  "lead": "Hi Adam Bakery team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and reels for Gulf food brands. Your customers already praise the manakish, croissants and falafel shawarma, so I made this page with a few ways to show them online.",
+  "why_title": "Ideas for Adam Bakery",
+  "why": [
+   {
+    "h": "Morning bake visuals",
+    "p": "Warm, close product scenes of your manakish, croissants and sandwiches, made in under an hour each and finished by hand."
+   },
+   {
+    "h": "Custom cake reels",
+    "p": "Short reels that show your custom cakes and catering trays, so people order before they visit."
+   },
+   {
+    "h": "An easy order page",
+    "p": "A simple Arabic and English page with your menu and delivery, so orders stop getting lost in calls and chats."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes about your best sellers and who orders them."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few product scenes of your bestsellers."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Posts and reels in one warm, recognisable look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We see which items people order most and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Adam Bakery",
+  "mail_subject": "Ideas for Adam Bakery"
+ },
+ "ar": {
+  "tag": "مُعدّة لمخبز آدم",
+  "eyebrow": "تعاون · محتوى للمخبز",
+  "h1": "المناقيش الطازجة تبيع نفسها <em>عندما يراها الناس.</em>",
+  "lead": "أهلاً فريق مخبز آدم، معكم عبدالرحمن، مصمم جرافيك وموشن أصنع مشاهد منتجات بالذكاء الاصطناعي وريلز لعلامات طعام خليجية. عملاؤكم يمتدحون المناقيش والكرواسون وشاورما الفلافل، لذلك جهزت لكم هذه الصفحة بأفكار لعرضها على الإنترنت.",
+  "why_title": "أفكار لمخبز آدم",
+  "why": [
+   {
+    "h": "صور خَبز الصباح",
+    "p": "مشاهد قريبة ودافئة للمناقيش والكرواسون والسندويشات، كل مشهد في أقل من ساعة ومكتمل يدوياً."
+   },
+   {
+    "h": "ريلز الكيك حسب الطلب",
+    "p": "ريلز قصيرة تعرض الكيك حسب الطلب وصواني الضيافة، ليطلب الناس قبل أن يزوروكم."
+   },
+   {
+    "h": "صفحة طلب سهلة",
+    "p": "صفحة بسيطة بالعربية والإنجليزية فيها القائمة والتوصيل، حتى لا تضيع الطلبات بين المكالمات والرسائل."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الأصناف الأكثر مبيعاً ومن يطلبها."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة مشاهد لأكثر أصنافكم مبيعاً."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "بوستات وريلز بأسلوب دافئ يُعرف من النظرة الأولى."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "نرى الأصناف الأكثر طلباً ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لمخبز آدم"
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social series",
+   "en_cap": "One look across posts and stories.",
+   "ar_title": "سلسلة سوشيال",
+   "ar_cap": "أسلوب واحد عبر البوستات والستوريز."
+  }
+ ],
+ "kind": "client"
+}

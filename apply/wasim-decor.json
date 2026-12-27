@@ -1,0 +1,128 @@
+{
+ "slug": "wasim-decor",
+ "company": "Wasim Decor",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "A few ideas for Wasim Decor | Abdelrahman Elsayed",
+  "tag": "Prepared for Wasim Decor",
+  "eyebrow": "Collaboration · Interior content",
+  "h1": "A finished room sells the next project <em>when it is shown well.</em>",
+  "lead": "Hi Wasim Decor team, I'm Abdelrahman, a graphic and motion designer who makes key visuals, AI scenes and reels for Gulf brands, including a villa launch. I made this page with a few ideas to show your decoration work to more clients in Oman.",
+  "why_title": "Ideas for Wasim Decor",
+  "why": [
+   {
+    "h": "Before and after reels",
+    "p": "Short motion pieces that turn your project photos into before and after stories."
+   },
+   {
+    "h": "AI concept scenes",
+    "p": "Styled room scenes that help a client picture the finish before work starts, finished by hand."
+   },
+   {
+    "h": "A project portfolio site",
+    "p": "A fast Arabic and English site with your projects by type, so clients see your range in one link."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes about the projects you want more of."
+   },
+   {
+    "h": "A first sample",
+    "p": "One reel or a few visuals from a past project."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Steady project posts in one look."
+   },
+   {
+    "h": "Review and improve",
+    "p": "We see which posts bring enquiries and adjust."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Wasim Decor",
+  "mail_subject": "Ideas for Wasim Decor"
+ },
+ "ar": {
+  "tag": "مُعدّة لوسيم ديكور",
+  "eyebrow": "تعاون · محتوى للديكور",
+  "h1": "الغرفة المنجزة تبيع المشروع التالي <em>عندما تُعرض جيداً.</em>",
+  "lead": "أهلاً فريق وسيم ديكور، معكم عبدالرحمن، مصمم جرافيك وموشن أصنع صوراً رئيسية ومشاهد بالذكاء الاصطناعي وريلز لعلامات خليجية، منها إطلاق فيلا. جهزت لكم هذه الصفحة بأفكار لعرض أعمال الديكور لعملاء أكثر في عُمان.",
+  "why_title": "أفكار لوسيم ديكور",
+  "why": [
+   {
+    "h": "ريلز قبل وبعد",
+    "p": "مقاطع موشن قصيرة تحوّل صور مشاريعكم إلى قصص قبل وبعد."
+   },
+   {
+    "h": "مشاهد تصور بالذكاء الاصطناعي",
+    "p": "مشاهد غرف منسقة تساعد العميل على تخيل النتيجة قبل بدء العمل، مكتملة يدوياً."
+   },
+   {
+    "h": "موقع لأعمالكم",
+    "p": "موقع سريع بالعربية والإنجليزية يعرض المشاريع حسب النوع، ليرى العميل تنوع أعمالكم في رابط واحد."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن نوع المشاريع التي تريدون المزيد منها."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل واحد أو عدة صور من مشروع سابق."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "بوستات مشاريع منتظمة بأسلوب واحد."
+   },
+   {
+    "h": "مراجعة وتطوير",
+    "p": "نرى أي البوستات تجلب استفسارات ونعدّل."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي جهزتها لوسيم ديكور"
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "A launch visual for a Gulf villa project.",
+   "ar_title": "صورة رئيسية · إطلاق فلل",
+   "ar_cap": "صورة إطلاق لمشروع فلل خليجي."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ],
+ "kind": "client"
+}
