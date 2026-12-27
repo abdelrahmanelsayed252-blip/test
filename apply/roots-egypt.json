@@ -1,0 +1,127 @@
+{
+ "slug": "roots-egypt",
+ "company": "Roots",
+ "default_lang": "en",
+ "country_en": "Sheikh Zayed (I live in Giza)",
+ "country_ar": "الشيخ زايد (أسكن في الجيزة)",
+ "en": {
+  "title": "For Roots | Senior Graphic Designer, Abdelrahman Elsayed",
+  "tag": "Prepared for Roots · Sheikh Zayed",
+  "eyebrow": "Application · Senior Graphic Designer",
+  "h1": "A Saudi brand opening in Egypt <em>needs a designer who knows both.</em>",
+  "lead": "Hi Roots team, I'm Abdelrahman, a graphic and motion designer with 6+ years of work for 20+ brands in Saudi Arabia, the UAE, Oman, Qatar and Egypt. I saw your post about the Saudi company opening in Sheikh Zayed and its Senior Graphic Designer role, so I made this page for it.",
+  "why_title": "What I'd bring to the new team",
+  "why": [
+   {
+    "h": "Saudi brand experience",
+    "p": "Key visuals for Saudi clients, including Saudi National Day, a villa launch and talking-character AI ads in Gulf dialect for a Saudi financing company."
+   },
+   {
+    "h": "Concepts that roll out",
+    "p": "One idea carried across posts, stories, ads and print, plus identities like Gamela, CARLY, IVY and Khayrat Al-Ahsa."
+   },
+   {
+    "h": "Motion and AI content",
+    "p": "Reels in After Effects and Premiere, and AI product scenes made in under an hour each with Midjourney, Flux Kontext, Kling and Veo 3."
+   }
+  ],
+  "steps_title": "How I'd start",
+  "steps_sub": "The first weeks, step by step.",
+  "steps": [
+   {
+    "h": "Learn the brand",
+    "p": "Understand the company, its Saudi audience and its goals in Egypt."
+   },
+   {
+    "h": "Set the look",
+    "p": "Agree on a visual system the whole team can follow."
+   },
+   {
+    "h": "Deliver",
+    "p": "Campaigns, social content and motion on a steady schedule."
+   },
+   {
+    "h": "Improve",
+    "p": "Check what performed and sharpen the next round."
+   }
+  ],
+  "cta_h": "Can we talk this week?",
+  "cta_p": "I'm in Giza, close to Sheikh Zayed, and can start within a week.",
+  "wa_text": "Hi Abdelrahman, this is Roots. I saw your page.",
+  "mail_subject": "Roots - Senior Graphic Designer"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ Roots · الشيخ زايد",
+  "eyebrow": "طلب توظيف · مصمم جرافيك أول",
+  "h1": "علامة سعودية تفتتح في مصر <em>تحتاج مصمماً يعرف السوقين.</em>",
+  "lead": "أهلاً فريق Roots، معكم عبدالرحمن، مصمم جرافيك وموشن بخبرة أكثر من 6 سنوات مع أكثر من 20 علامة تجارية في السعودية والإمارات وعُمان وقطر ومصر. اطلعت على إعلانكم عن الشركة السعودية التي تفتتح في الشيخ زايد ووظيفة مصمم الجرافيك الأول، فجهزت هذه الصفحة لها.",
+  "why_title": "ماذا أضيف للفريق الجديد",
+  "why": [
+   {
+    "h": "خبرة مع العلامات السعودية",
+    "p": "صور رئيسية لعملاء سعوديين، منها اليوم الوطني السعودي وإطلاق فيلا وإعلانات بشخصيات ناطقة باللهجة الخليجية لشركة تمويل سعودية."
+   },
+   {
+    "h": "أفكار تمتد لكل المنصات",
+    "p": "فكرة واحدة عبر البوستات والستوريز والإعلانات والمطبوعات، وهويات مثل Gamela وCARLY وIVY وخيرات الأحساء."
+   },
+   {
+    "h": "موشن ومحتوى بالذكاء الاصطناعي",
+    "p": "ريلز على أفتر إفكتس وبريمير، ومشاهد منتجات بالذكاء الاصطناعي في أقل من ساعة لكل مشهد."
+   }
+  ],
+  "steps_title": "كيف سأبدأ",
+  "steps_sub": "الأسابيع الأولى خطوة بخطوة.",
+  "steps": [
+   {
+    "h": "فهم العلامة",
+    "p": "التعرف على الشركة وجمهورها السعودي وأهدافها في مصر."
+   },
+   {
+    "h": "تحديد الأسلوب",
+    "p": "الاتفاق على نظام بصري يتبعه الفريق كله."
+   },
+   {
+    "h": "التنفيذ",
+    "p": "حملات ومحتوى سوشيال وموشن بجدول منتظم."
+   },
+   {
+    "h": "التطوير",
+    "p": "مراجعة ما نجح وتحسين الجولة التالية."
+   }
+  ],
+  "cta_h": "نتكلم هذا الأسبوع؟",
+  "cta_p": "أسكن في الجيزة قريباً من الشيخ زايد، ويمكنني البدء خلال أسبوع.",
+  "wa_text": "أهلاً عبدالرحمن، معك Roots. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "A launch visual for a Gulf villa project.",
+   "ar_title": "صورة رئيسية · إطلاق فلل",
+   "ar_cap": "صورة إطلاق لمشروع فلل خليجي."
+  },
+  {
+   "src": "id-gamela",
+   "en_title": "Identity · Gamela",
+   "en_cap": "A full brand identity, from logo to applications.",
+   "ar_title": "هوية · Gamela",
+   "ar_cap": "هوية بصرية كاملة من الشعار إلى التطبيقات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  }
+ ]
+}
