@@ -1,0 +1,129 @@
+{
+ "slug": "balance-muscat",
+ "company": "Balance Muscat",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Balance Muscat | Abdelrahman Elsayed",
+  "tag": "Prepared for Balance Muscat",
+  "eyebrow": "Collaboration · Wellness content",
+  "h1": "Make the January Open Day <em>easy to say yes to.</em>",
+  "lead": "Hi Balance Muscat team, I'm Abdelrahman, a graphic and motion designer who also makes AI visuals and video for Gulf brands. I saw your Open Day with posture, balance and body-type checks in Al Khuwair, and the next one in January 2027, so I made this page with ideas for filling it.",
+  "why_title": "What I could do for Balance Muscat",
+  "why": [
+   {
+    "h": "Short reels for each yoga format",
+    "p": "Calm 20 to 30 second reels explaining Community, Focused and Personal yoga and the sound healing sessions, so people know which one fits them."
+   },
+   {
+    "h": "An Open Day campaign",
+    "p": "A key visual, stories and a countdown in one look for the January Open Day, in Arabic and English."
+   },
+   {
+    "h": "A simple booking page",
+    "p": "One page where people pick an Ayurveda consultation or a class and send the request on WhatsApp, instead of calling during busy hours."
+   }
+  ],
+  "steps_title": "Where we would begin",
+  "steps_sub": "A small, quick first step with no commitment.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on the Open Day and the classes you want to grow."
+   },
+   {
+    "h": "A first sample",
+    "p": "One reel and a set of Open Day stories."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Regular posts and reels in the same calm look."
+   },
+   {
+    "h": "Review together",
+    "p": "We see what brings bookings and adjust."
+   }
+  ],
+  "cta_h": "15 minutes this week?",
+  "cta_p": "Choose whichever is easier for you, I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Balance Muscat",
+  "mail_subject": "Ideas for Balance Muscat"
+ },
+ "ar": {
+  "tag": "مُعدّة لبالانس مسقط",
+  "eyebrow": "تعاون · محتوى العافية",
+  "h1": "اجعلوا اليوم المفتوح في يناير <em>قراراً سهلاً.</em>",
+  "lead": "أهلاً فريق بالانس مسقط، معكم عبدالرحمن، مصمم جرافيك وموشن وأنتج صوراً وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. اطلعت على اليوم المفتوح لديكم في الخوير مع فحص القوام والتوازن ونوع الجسم، والموعد القادم في يناير 2027، فجهزت هذه الصفحة بأفكار لملء المقاعد.",
+  "why_title": "ماذا أستطيع أن أقدم لبالانس مسقط",
+  "why": [
+   {
+    "h": "ريلز قصيرة لكل نوع من اليوغا",
+    "p": "ريلز هادئة من 20 إلى 30 ثانية تشرح اليوغا الجماعية والمركّزة والفردية وجلسات العلاج بالصوت، ليعرف كل شخص ما يناسبه."
+   },
+   {
+    "h": "حملة لليوم المفتوح",
+    "p": "صورة رئيسية وستوريز وعدّ تنازلي بأسلوب واحد ليوم يناير المفتوح، بالعربية والإنجليزية."
+   },
+   {
+    "h": "صفحة حجز بسيطة",
+    "p": "صفحة واحدة يختار فيها الشخص استشارة الأيورفيدا أو الحصة ويرسل الطلب عبر واتساب، بدلاً من الاتصال في أوقات الزحام."
+   }
+  ],
+  "steps_title": "من أين نبدأ",
+  "steps_sub": "خطوة صغيرة وسريعة، دون أي التزام.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن اليوم المفتوح والحصص التي تودون تنميتها."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "ريل واحد ومجموعة ستوريز لليوم المفتوح."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "منشورات وريلز منتظمة بنفس الأسلوب الهادئ."
+   },
+   {
+    "h": "مراجعة مشتركة",
+    "p": "نرى ما يجلب الحجوزات ونعدّل."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة هذا الأسبوع؟",
+  "cta_p": "اختاروا ما يناسبكم، وعادةً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي أعددتها لبالانس مسقط",
+  "title": "لبالانس مسقط | عبدالرحمن السيد"
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Calm, clean product scenes that feel premium.",
+   "ar_title": "صورة منتج · عناية بالبشرة",
+   "ar_cap": "مشاهد منتج هادئة ونظيفة بإحساس فاخر."
+  },
+  {
+   "src": "social-2",
+   "en_title": "Social design · Wellness",
+   "en_cap": "A steady feed in one calm look.",
+   "ar_title": "تصميم سوشيال · العافية",
+   "ar_cap": "محتوى منتظم بأسلوب هادئ واحد."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  }
+ ],
+ "kind": "client"
+}

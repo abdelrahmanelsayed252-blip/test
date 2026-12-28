@@ -1,0 +1,128 @@
+{
+ "slug": "bakehouse-muscat",
+ "company": "BAKEHOUSE",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For BAKEHOUSE | Abdelrahman Elsayed",
+  "tag": "Prepared for BAKEHOUSE",
+  "eyebrow": "Collaboration · Bakery content",
+  "h1": "Fresh bread sells <em>when people can almost smell it.</em>",
+  "lead": "Hi BAKEHOUSE team, I'm Abdelrahman, a graphic and motion designer who also makes AI visuals and video for Gulf brands. I saw your bread, custom cakes, cookies and gift hampers on Al Mazoon Street, and that you are takeaway for now, so I made this page with ideas for bringing more people to the counter.",
+  "why_title": "What I could do for BAKEHOUSE",
+  "why": [
+   {
+    "h": "AI product scenes",
+    "p": "Warm, appetising scenes for your loaves, cakes and hampers, each made in under an hour and finished by hand."
+   },
+   {
+    "h": "Morning bake reels",
+    "p": "Short motion reels of what came out of the oven today, made for the first three seconds of a scroll."
+   },
+   {
+    "h": "An order pager for the counter",
+    "p": "A simple pager I built: the customer scans a QR code after ordering and their own phone rings when the order is ready, no app to install. It is in pilot at Pancakes Coffee."
+   }
+  ],
+  "steps_title": "Where we would begin",
+  "steps_sub": "A small, quick first step with no commitment.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on your best sellers and busiest hours."
+   },
+   {
+    "h": "A first sample",
+    "p": "A few product scenes and one reel for your bestseller."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Steady posts for seasonal specials and gift hampers."
+   },
+   {
+    "h": "Review together",
+    "p": "We see what brings people in and adjust."
+   }
+  ],
+  "cta_h": "15 minutes this week?",
+  "cta_p": "Choose whichever is easier for you, I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for BAKEHOUSE",
+  "mail_subject": "Ideas for BAKEHOUSE"
+ },
+ "ar": {
+  "tag": "مُعدّة لبيك هاوس",
+  "eyebrow": "تعاون · محتوى المخابز",
+  "h1": "الخبز الطازج يُباع <em>حين يكاد الناس يشمّون رائحته.</em>",
+  "lead": "أهلاً فريق بيك هاوس، معكم عبدالرحمن، مصمم جرافيك وموشن وأنتج صوراً وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. اطلعت على الخبز والكيك حسب الطلب والكوكيز وسلال الهدايا لديكم في شارع المزون، وأنكم تقدمون الاستلام فقط حالياً، فجهزت هذه الصفحة بأفكار لجلب زوار أكثر إلى المحل.",
+  "why_title": "ماذا أستطيع أن أقدم لبيك هاوس",
+  "why": [
+   {
+    "h": "مشاهد منتجات بالذكاء الاصطناعي",
+    "p": "مشاهد دافئة وشهية للخبز والكيك وسلال الهدايا، كل مشهد في أقل من ساعة ومكتمل يدوياً."
+   },
+   {
+    "h": "ريلز خبز الصباح",
+    "p": "ريلز موشن قصيرة لما خرج من الفرن اليوم، مصممة للثواني الثلاث الأولى."
+   },
+   {
+    "h": "جهاز تنبيه للطلبات عند الكاونتر",
+    "p": "نظام بسيط بنيته: يمسح العميل رمز QR بعد الطلب فيرن هاتفه هو عند جاهزية الطلب، دون تثبيت أي تطبيق. وهو في مرحلة تجريبية لدى Pancakes Coffee."
+   }
+  ],
+  "steps_title": "من أين نبدأ",
+  "steps_sub": "خطوة صغيرة وسريعة، دون أي التزام.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن الأصناف الأكثر مبيعاً وأوقات الذروة."
+   },
+   {
+    "h": "نموذج أول",
+    "p": "عدة مشاهد منتجات وريل واحد للصنف الأكثر مبيعاً."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "منشورات منتظمة للعروض الموسمية وسلال الهدايا."
+   },
+   {
+    "h": "مراجعة مشتركة",
+    "p": "نرى ما يجلب الزوار ونعدّل."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة هذا الأسبوع؟",
+  "cta_p": "اختاروا ما يناسبكم، وعادةً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي أعددتها لبيك هاوس"
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scenes · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشاهد منتجات بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  }
+ ],
+ "kind": "client"
+}

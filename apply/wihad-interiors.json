@@ -1,0 +1,128 @@
+{
+ "slug": "wihad-interiors",
+ "company": "Wihad Interiors",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Wihad Interiors | Abdelrahman Elsayed",
+  "tag": "Prepared for Wihad Interiors",
+  "eyebrow": "Collaboration · Interiors content",
+  "h1": "Show the room <em>before it is built.</em>",
+  "lead": "Hi Wihad Interiors team, I'm Abdelrahman, a graphic and motion designer who also makes AI visuals and video for Gulf brands. Your studio designs, builds the joinery in its own carpentry workshop and fits out homes, offices and government spaces across Oman, so I made this page with ideas for showing all of that in one place.",
+  "why_title": "What I could do for Wihad Interiors",
+  "why": [
+   {
+    "h": "Concept scenes for client pitches",
+    "p": "AI-built room scenes from your mood boards, finished by hand, so a client sees the finished majlis or office before work starts."
+   },
+   {
+    "h": "Workshop to finished room reels",
+    "p": "Short motion reels that follow one piece from your carpentry workshop to the installed room, in Arabic and English."
+   },
+   {
+    "h": "A portfolio site that sells",
+    "p": "A fast Arabic and English site with residential, commercial and government projects in clear sections and a WhatsApp button, designed and built by me."
+   }
+  ],
+  "steps_title": "Where we would begin",
+  "steps_sub": "One project first, then a steady rhythm.",
+  "steps": [
+   {
+    "h": "A short call",
+    "p": "15 minutes on the projects you want to show first."
+   },
+   {
+    "h": "One project story",
+    "p": "A set of visuals and one reel for a recent fit-out."
+   },
+   {
+    "h": "A monthly plan",
+    "p": "Regular posts and reels in one look for your social and site."
+   },
+   {
+    "h": "Review together",
+    "p": "We see which projects bring enquiries and adjust."
+   }
+  ],
+  "cta_h": "15 minutes this week?",
+  "cta_p": "Choose whichever is easier for you, I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, I saw the page you made for Wihad Interiors",
+  "mail_subject": "Ideas for Wihad Interiors"
+ },
+ "ar": {
+  "tag": "مُعدّة لوهاد للتصميم الداخلي",
+  "eyebrow": "تعاون · محتوى التصميم الداخلي",
+  "h1": "اعرضوا المساحة <em>قبل أن تُنفَّذ.</em>",
+  "lead": "أهلاً فريق وهاد للتصميم الداخلي، معكم عبدالرحمن، مصمم جرافيك وموشن وأنتج صوراً وفيديوهات بالذكاء الاصطناعي لعلامات تجارية خليجية. أنتم تصممون وتنفذون أعمال النجارة في ورشتكم الخاصة وتجهزون المنازل والمكاتب والمباني الحكومية في عُمان، لذلك جهزت هذه الصفحة بأفكار لعرض كل ذلك في مكان واحد.",
+  "why_title": "ماذا أستطيع أن أقدم لوهاد",
+  "why": [
+   {
+    "h": "مشاهد تصورية لعروض العملاء",
+    "p": "مشاهد غرف بالذكاء الاصطناعي من لوحات الإلهام لديكم، مكتملة يدوياً، ليرى العميل المجلس أو المكتب قبل بدء العمل."
+   },
+   {
+    "h": "ريلز من الورشة إلى المساحة",
+    "p": "ريلز موشن قصيرة تتابع قطعة واحدة من ورشة النجارة حتى تركيبها، بالعربية والإنجليزية."
+   },
+   {
+    "h": "موقع أعمال يقنع العميل",
+    "p": "موقع سريع بالعربية والإنجليزية يعرض المشاريع السكنية والتجارية والحكومية بأقسام واضحة مع زر واتساب، أصممه وأبنيه بنفسي."
+   }
+  ],
+  "steps_title": "من أين نبدأ",
+  "steps_sub": "مشروع واحد أولاً، ثم وتيرة منتظمة.",
+  "steps": [
+   {
+    "h": "مكالمة قصيرة",
+    "p": "15 دقيقة عن المشاريع التي تودون عرضها أولاً."
+   },
+   {
+    "h": "قصة مشروع واحد",
+    "p": "مجموعة صور وريل واحد لمشروع تجهيز حديث."
+   },
+   {
+    "h": "خطة شهرية",
+    "p": "منشورات وريلز منتظمة بأسلوب واحد للسوشيال والموقع."
+   },
+   {
+    "h": "مراجعة مشتركة",
+    "p": "نرى أي المشاريع تجلب استفسارات ونعدّل."
+   }
+  ],
+  "cta_h": "نتحدث 15 دقيقة هذا الأسبوع؟",
+  "cta_p": "اختاروا ما يناسبكم، وعادةً أرد في اليوم نفسه.",
+  "wa_text": "أهلاً عبدالرحمن، اطلعت على الصفحة التي أعددتها لوهاد"
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Short reels built for the first three seconds.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز قصيرة مصممة للثواني الثلاث الأولى."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}
