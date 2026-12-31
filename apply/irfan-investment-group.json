@@ -1,0 +1,128 @@
+{
+ "slug": "irfan-investment-group",
+ "company": "Irfan Investment Group",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Irfan Investment Group | Abdelrahman Elsayed",
+  "tag": "Prepared for Irfan Investment Group",
+  "eyebrow": "Collaboration · Property content",
+  "h1": "Your buyers decide from abroad. <em>Show them the life first.</em>",
+  "lead": "Hi Irfan team, I'm Abdelrahman, a graphic and motion designer who makes AI property visuals and video for Gulf brands. You sell homes in Al Mouj, Muscat Bay, Jebel Sifah and Hawana Salalah to buyers who often see them only on a screen, so I made this page with a few ideas for that.",
+  "why_title": "What I could do for Irfan Investment Group",
+  "why": [
+   {
+    "h": "Lifestyle scenes from developer renders",
+    "p": "Families, sea views and evenings placed into each project, finished by hand in Photoshop, so a buyer abroad can picture living there."
+   },
+   {
+    "h": "Short reels per project",
+    "p": "Animated renders and 20-second reels for social and ads. I made an AI podcast host for a Saudi real estate exhibition (Siredo 2026)."
+   },
+   {
+    "h": "A landing page per project",
+    "p": "Fast Arabic and English pages with the key facts, freehold and residency notes, and a WhatsApp button. I design and build them myself."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the project you push most and who buys it."
+   },
+   {
+    "h": "A first scene",
+    "p": "One lifestyle scene or short reel from that project's renders."
+   },
+   {
+    "h": "Project kit",
+    "p": "Posts, stories, ads and a landing page in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "New visuals every week for each project you sell."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Irfan Investment Group. I saw your page.",
+  "mail_subject": "Collaboration idea for Irfan Investment Group"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مجموعة عرفان للاستثمار",
+  "eyebrow": "تعاون · محتوى عقاري",
+  "h1": "مشتروكم يقررون من الخارج. <em>أروهم الحياة أولاً.</em>",
+  "lead": "أهلاً فريق عرفان، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج صوراً وفيديوهات عقارية بالذكاء الاصطناعي لعلامات تجارية خليجية. تبيعون منازل في الموج وخليج مسقط وجبل سيفة وهوانا صلالة لمشترين يرونها غالباً على الشاشة فقط، لذلك جهزت هذه الصفحة بأفكار لذلك.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مجموعة عرفان للاستثمار",
+  "why": [
+   {
+    "h": "مشاهد حياة من رندرات المطورين",
+    "p": "عائلات وإطلالات بحرية وأمسيات داخل كل مشروع، أكملها يدوياً على فوتوشوب، ليتخيل المشتري في الخارج حياته هناك."
+   },
+   {
+    "h": "ريلز قصيرة لكل مشروع",
+    "p": "تحريك الرندرات وريلز من 20 ثانية للسوشيال والإعلانات. صممت مقدّم بودكاست بالذكاء الاصطناعي لمعرض عقاري سعودي (سيريدو 2026)."
+   },
+   {
+    "h": "صفحة هبوط لكل مشروع",
+    "p": "صفحات سريعة بالعربية والإنجليزية فيها أهم المعلومات وملاحظات التملك الحر والإقامة وزر واتساب. أصممها وأبنيها بنفسي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن المشروع الأهم لديكم ومن يشتريه."
+   },
+   {
+    "h": "مشهد أول",
+    "p": "مشهد حياة واحد أو ريل قصير من رندرات ذلك المشروع."
+   },
+   {
+    "h": "حزمة المشروع",
+    "p": "بوستات وستوريز وإعلانات وصفحة هبوط بنفس الشكل."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "صور جديدة كل أسبوع لكل مشروع تبيعونه."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك مجموعة عرفان للاستثمار. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "villa",
+   "en_title": "Key visual · Villa launch",
+   "en_cap": "Sells the life inside the home, not just the building.",
+   "ar_title": "صورة رئيسية · إطلاق فيلا",
+   "ar_cap": "تبيع الحياة داخل البيت، وليس المبنى فقط."
+  },
+  {
+   "src": "ai-video-zone",
+   "en_title": "AI video · UAE brand",
+   "en_cap": "UGC-style ads with AI characters and voice.",
+   "ar_title": "فيديو بالذكاء الاصطناعي · علامة تجارية إماراتية",
+   "ar_cap": "إعلانات بأسلوب UGC بشخصيات وأصوات بالذكاء الاصطناعي."
+  },
+  {
+   "src": "ksa-day-meals",
+   "en_title": "Key visual · Riyadh skyline",
+   "en_cap": "AI-built city scene, finished by hand.",
+   "ar_title": "صورة رئيسية · أفق الرياض",
+   "ar_cap": "مشهد مدينة بالذكاء الاصطناعي، مكتمل يدوياً."
+  },
+  {
+   "src": "ai-saba",
+   "en_title": "AI campaign · Saba HomeCare",
+   "en_cap": "A consistent AI cast across a full campaign.",
+   "ar_title": "حملة بالذكاء الاصطناعي · سابا هوم كير",
+   "ar_cap": "نفس الشخصيات ثابتة على مدار الحملة كاملة."
+  }
+ ],
+ "kind": "client"
+}

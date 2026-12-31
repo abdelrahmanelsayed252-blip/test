@@ -1,0 +1,128 @@
+{
+ "slug": "manis-cafe-muscat",
+ "company": "Mani's Cafe",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Mani's Cafe | Abdelrahman Elsayed",
+  "tag": "Prepared for Mani's Cafe",
+  "eyebrow": "Collaboration · Cafe content",
+  "h1": "Vegan pancakes by the marina. <em>Make people crave them before they arrive.</em>",
+  "lead": "Hi Mani's team, I'm Abdelrahman, a graphic and motion designer who makes AI product scenes and motion menus for a Gulf coffee and pancake brand. Your vegan pancakes, shakshuka and falafel bowl at Marsa 2 in Al Mouj deserve to look as good online as they do on the table, so I made this page with a few ideas.",
+  "why_title": "What I could do for Mani's Cafe",
+  "why": [
+   {
+    "h": "Product scenes for each dish",
+    "p": "Clean, bright scenes of your pancakes, bowls and plant-milk coffees with the marina feel, each made in under an hour."
+   },
+   {
+    "h": "Short brunch reels",
+    "p": "Motion reels in After Effects for the menu, new dishes and weekend brunch, with clear vegan labels people trust."
+   },
+   {
+    "h": "A simple menu page",
+    "p": "A fast mobile menu in Arabic and English with vegan tags and a WhatsApp button. I design and build it myself."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on your best sellers and your busiest days."
+   },
+   {
+    "h": "A first scene",
+    "p": "One product scene of a dish you choose."
+   },
+   {
+    "h": "Menu kit",
+    "p": "Posts, stories and a menu page in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "New dishes and offers ready every week."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Mani's Cafe. I saw your page.",
+  "mail_subject": "Collaboration idea for Mani's Cafe"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ مقهى ماني",
+  "eyebrow": "تعاون · محتوى المقهى",
+  "h1": "بان كيك نباتي بجانب المرسى. <em>اجعلوا الناس يشتهونه قبل أن يصلوا.</em>",
+  "lead": "أهلاً فريق ماني، معكم عبدالرحمن، مصمم جرافيك وموشن أنتج مشاهد منتجات بالذكاء الاصطناعي وقوائم متحركة لعلامة خليجية للقهوة والبان كيك. البان كيك النباتي والشكشوكة وطبق الفلافل لديكم في مرسى 2 بالموج تستحق أن تظهر على الإنترنت بنفس جمالها على الطاولة، لذلك جهزت هذه الصفحة ببعض الأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لـ مقهى ماني",
+  "why": [
+   {
+    "h": "مشاهد منتجات لكل طبق",
+    "p": "مشاهد نظيفة ومشرقة للبان كيك والأطباق والقهوة بالحليب النباتي بروح المرسى، كل مشهد في أقل من ساعة."
+   },
+   {
+    "h": "ريلز قصيرة للبرنش",
+    "p": "ريلز موشن على After Effects للقائمة والأطباق الجديدة وبرنش نهاية الأسبوع، مع علامات نباتي واضحة يثق بها الناس."
+   },
+   {
+    "h": "صفحة قائمة بسيطة",
+    "p": "قائمة سريعة على الجوال بالعربية والإنجليزية مع علامات نباتي وزر واتساب. أصممها وأبنيها بنفسي."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن الأطباق الأكثر طلباً وأكثر أيامكم ازدحاماً."
+   },
+   {
+    "h": "مشهد أول",
+    "p": "مشهد منتج واحد لطبق تختارونه."
+   },
+   {
+    "h": "حزمة القائمة",
+    "p": "بوستات وستوريز وصفحة قائمة بنفس الشكل."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "أطباق وعروض جديدة جاهزة كل أسبوع."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك مقهى ماني. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "ai-pancakes",
+   "en_title": "AI product scene · Pancakes Coffee",
+   "en_cap": "Each product scene made in under an hour.",
+   "ar_title": "مشهد منتج بالذكاء الاصطناعي · Pancakes Coffee",
+   "ar_cap": "كل مشهد منتج يُنجز في أقل من ساعة."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "social-1",
+   "en_title": "Social design · Gulf brands",
+   "en_cap": "Posts and stories in Arabic and English.",
+   "ar_title": "تصميم سوشيال · علامات تجارية خليجية",
+   "ar_cap": "بوستات وستوريز بالعربي والإنجليزي."
+  },
+  {
+   "src": "delivery",
+   "en_title": "Key visual · Delivery campaign",
+   "en_cap": "One idea carried across posts, stories and ads.",
+   "ar_title": "صورة رئيسية · حملة توصيل",
+   "ar_cap": "فكرة واحدة على البوستات والستوريز والإعلانات."
+  }
+ ],
+ "kind": "client"
+}

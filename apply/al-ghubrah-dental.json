@@ -1,0 +1,128 @@
+{
+ "slug": "al-ghubrah-dental",
+ "company": "Al Ghubrah Dental Speciality Clinic",
+ "default_lang": "en",
+ "country_en": "Oman",
+ "country_ar": "عُمان",
+ "en": {
+  "title": "For Al Ghubrah Dental Speciality Clinic | Abdelrahman Elsayed",
+  "tag": "Prepared for Al Ghubrah Dental Speciality Clinic",
+  "eyebrow": "Collaboration · Clinic content",
+  "h1": "Implants, braces and smiles. <em>Let patients book them in a tap.</em>",
+  "lead": "Hi Al Ghubrah Dental team, I'm Abdelrahman, a graphic and motion designer who works with Gulf brands on content and simple web tools. Your clinic on Al Marafah Street covers implants, orthodontics and cosmetic dentistry, but patients still find you mostly by phone and Facebook, so I made this page with a few ideas.",
+  "why_title": "What I could do for Al Ghubrah Dental",
+  "why": [
+   {
+    "h": "A booking page",
+    "p": "A fast Arabic and English page with your services, hours and a simple request form or WhatsApp button, so patients book without calling. I design and build it myself."
+   },
+   {
+    "h": "Clear treatment posts",
+    "p": "Calm posts and stories that explain implants, braces and whitening in a few lines, in one clinic look."
+   },
+   {
+    "h": "Short explainer reels",
+    "p": "Motion reels that show what a visit or a treatment looks like, without stock photos of strangers."
+   }
+  ],
+  "steps_title": "How we would start",
+  "steps_sub": "Small, fast, and easy to say no to.",
+  "steps": [
+   {
+    "h": "A short chat",
+    "p": "15 minutes on the treatments you want more patients for."
+   },
+   {
+    "h": "A first draft",
+    "p": "A first version of the booking page or one explainer post."
+   },
+   {
+    "h": "Clinic kit",
+    "p": "Posts, stories and the page in one look."
+   },
+   {
+    "h": "Steady content",
+    "p": "New posts every week, ready to publish."
+   }
+  ],
+  "cta_h": "Can we talk for 15 minutes?",
+  "cta_p": "Pick whatever is easier for you. I usually reply the same day.",
+  "wa_text": "Hi Abdelrahman, this is Al Ghubrah Dental Speciality Clinic. I saw your page.",
+  "mail_subject": "Collaboration idea for Al Ghubrah Dental"
+ },
+ "ar": {
+  "tag": "مُعدّة لـ عيادة الغبرة التخصصية للأسنان",
+  "eyebrow": "تعاون · محتوى العيادة",
+  "h1": "زراعة وتقويم وابتسامات. <em>دعوا المرضى يحجزونها بلمسة.</em>",
+  "lead": "أهلاً فريق عيادة الغبرة للأسنان، معكم عبدالرحمن، مصمم جرافيك وموشن أعمل مع علامات تجارية خليجية على المحتوى وأدوات ويب بسيطة. عيادتكم في شارع المعرفة تقدم الزراعة والتقويم وتجميل الأسنان، لكن المرضى ما زالوا يصلون إليكم غالباً بالهاتف وفيسبوك، لذلك جهزت هذه الصفحة ببعض الأفكار.",
+  "why_title": "ماذا أستطيع أن أقدم لـ عيادة الغبرة للأسنان",
+  "why": [
+   {
+    "h": "صفحة حجز",
+    "p": "صفحة سريعة بالعربية والإنجليزية فيها الخدمات والمواعيد ونموذج طلب بسيط أو زر واتساب، ليحجز المريض دون اتصال. أصممها وأبنيها بنفسي."
+   },
+   {
+    "h": "بوستات علاج واضحة",
+    "p": "بوستات وستوريز هادئة تشرح الزراعة والتقويم والتبييض في أسطر قليلة، بشكل موحد للعيادة."
+   },
+   {
+    "h": "ريلز شرح قصيرة",
+    "p": "ريلز موشن توضح شكل الزيارة أو العلاج، دون صور جاهزة لأشخاص غرباء."
+   }
+  ],
+  "steps_title": "كيف نبدأ",
+  "steps_sub": "بداية صغيرة وسريعة، ولا تلزمكم بشيء.",
+  "steps": [
+   {
+    "h": "حديث قصير",
+    "p": "15 دقيقة عن العلاجات التي تريدون لها مرضى أكثر."
+   },
+   {
+    "h": "مسودة أولى",
+    "p": "نسخة أولى من صفحة الحجز أو بوست شرح واحد."
+   },
+   {
+    "h": "حزمة العيادة",
+    "p": "بوستات وستوريز والصفحة بنفس الشكل."
+   },
+   {
+    "h": "محتوى منتظم",
+    "p": "بوستات جديدة كل أسبوع جاهزة للنشر."
+   }
+  ],
+  "cta_h": "نتكلم 15 دقيقة؟",
+  "cta_p": "اختاروا الطريقة الأسهل لكم، وغالباً أرد في نفس اليوم.",
+  "wa_text": "أهلاً عبدالرحمن، معك عيادة الغبرة التخصصية للأسنان. اطلعت على صفحتك."
+ },
+ "images": [
+  {
+   "src": "skincare",
+   "en_title": "Product visual · Skincare",
+   "en_cap": "Clean product scenes for beauty and care brands.",
+   "ar_title": "صورة منتج · العناية بالبشرة",
+   "ar_cap": "مشاهد منتجات نظيفة لعلامات الجمال والعناية."
+  },
+  {
+   "src": "social-3",
+   "en_title": "Campaign posts · Gulf brands",
+   "en_cap": "Offers and launches people stop to read.",
+   "ar_title": "بوستات حملات · علامات تجارية خليجية",
+   "ar_cap": "عروض وإطلاقات تلفت الانتباه."
+  },
+  {
+   "src": "motion-pancakes",
+   "en_title": "Motion · Pancakes Coffee",
+   "en_cap": "Product and offer reels in After Effects.",
+   "ar_title": "موشن · Pancakes Coffee",
+   "ar_cap": "ريلز للمنتجات والعروض على After Effects."
+  },
+  {
+   "src": "id-ivy",
+   "en_title": "Identity · IVY",
+   "en_cap": "A calm, clear look carried across every touchpoint.",
+   "ar_title": "هوية · IVY",
+   "ar_cap": "شكل هادئ وواضح على كل نقاط التواصل."
+  }
+ ],
+ "kind": "client"
+}
